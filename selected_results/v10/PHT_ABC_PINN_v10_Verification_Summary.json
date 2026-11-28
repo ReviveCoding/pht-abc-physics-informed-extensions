@@ -1,0 +1,35 @@
+{
+  "release": "0.10.0",
+  "scope": "Synthetic standard-baseline benchmark with frozen v1-v9 history; not full C-MAPSS or BDD100K.",
+  "tests": {
+    "suites": 10,
+    "suite_counts": [47, 66, 68, 6, 3, 5, 8, 8, 4, 4],
+    "tests_total": 219,
+    "failures": 0
+  },
+  "contracts": {
+    "pde": {
+      "qoi_bound_violations": 0,
+      "uncertified_stops": 0,
+      "linear_fallbacks": 0
+    },
+    "uq": {
+      "score_dominance": 0,
+      "quantile_dominance": 0,
+      "budget": 0,
+      "first_hit": 0,
+      "replay": 0,
+      "coverage_inclusion": 0,
+      "monotone_bounds": 0,
+      "horizon_equivalence": 0
+    },
+    "operational": {
+      "harmful": 0,
+      "expired_commit": 0
+    }
+  },
+  "real_data": {
+    "cmapss": "not executed; official resource identified but data was unavailable in the isolated runtime",
+    "bdd100k": "not executed; no approved local annotation and prediction bundle was available"
+  }
+}
