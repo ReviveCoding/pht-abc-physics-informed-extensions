@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "PHT and ABC Physics-Informed Extensions"
+message: "This is a private synthetic research preview. Contact the author before external citation or redistribution."
+type: software
+authors:
+  - family-names: Bae
+    given-names: Jinwoo
+version: 0.9.0-research
+date-released: 2026-11-28
+repository-code: "https://github.com/ReviveCoding/idg-selective-correction"
+keywords:
+  - physics-informed machine learning
+  - prognostics
+  - remaining useful life
+  - object localization
+  - uncertainty quantification
+  - reliability
+license: proprietary

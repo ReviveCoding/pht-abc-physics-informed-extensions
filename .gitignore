@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.DS_Store
+.vscode/
+.idea/
+
+# Generated research outputs
+results/
+artifacts/raw/
+checkpoints/
+*.npz
+*.npy
+*.csv
+*.log
+*.stdout
+*.stderr
+
+# Keep curated summaries
+!selected_results/*.json
+!selected_results/*.md
