@@ -12,7 +12,7 @@
     "clean_clone_skip_reason": "The optional saved-result-surface contract skips when generated results are intentionally absent from the source-only clone."
   },
   "source": {
-    "manifest_files": 260,
+    "manifest_files": 261,
     "manifest": "SOURCE_MANIFEST.sha256",
     "manifest_sha256": null,
     "manifest_check": "passed after repository polish",

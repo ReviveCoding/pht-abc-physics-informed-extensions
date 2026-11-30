@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import argparse
 import hashlib
@@ -177,6 +177,8 @@ def scan_tree() -> list[str]:
     problems: list[str] = []
     for path in ROOT.rglob("*"):
         rel = path.relative_to(ROOT)
+        if ".git" in rel.parts:
+            continue
         if path.is_dir() and path.name in {"__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache"}:
             problems.append(f"Cache directory: {rel}")
         if path.is_file() and path.suffix.lower() in {".pyc", ".pyo", ".log"}:
