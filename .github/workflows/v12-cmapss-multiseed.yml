@@ -18,7 +18,8 @@ jobs:
         with:
           python-version: '3.11'
           cache: pip
-      - run: pip install numpy pandas scikit-learn torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install numpy pandas scikit-learn
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: python scripts/v12/run_cmapss_multiseed.py
       - name: Commit result
         run: |
