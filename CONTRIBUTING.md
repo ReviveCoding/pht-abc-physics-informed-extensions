@@ -1,14 +1,11 @@
 # Contributing
 
-This is a private research repository.
+This is a private research repository. Changes must satisfy all of the following:
 
-Before changing code:
-
-1. Preserve the frozen v0.9 research snapshot.
-2. Work in a named development branch.
-3. Add or update tests for behavioral changes.
-4. Keep synthetic results separate from real-data claims.
-5. Record seed pools, calibration splits, costs, and negative results.
-6. Do not weaken a certificate, fallback, or claim boundary without an explicit review note.
-
-Changes intended for later publication should use a pull request and include a reproducibility summary.
+1. Preserve frozen prior-version modules and scientific records unless a documented correction is required.
+2. Add focused tests for behavioral changes.
+3. Keep development, calibration, and confirmation partitions disjoint.
+4. Record claim boundaries, failed comparisons, and negative results.
+5. Do not commit external datasets, credentials, local paths, generated caches, checkpoints, raw traces, or distribution archives.
+6. Run `python scripts/repository_audit.py` and `python scripts/run_tests.py` before opening a pull request.
+7. Keep commit messages and documentation limited to technical research content.

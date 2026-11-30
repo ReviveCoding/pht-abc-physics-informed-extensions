@@ -1,0 +1,35 @@
+{
+  "release": "0.2.0",
+  "study_type": "follow-up exploratory synthetic mechanism study",
+  "data_seeds": [101, 202, 303],
+  "neural_initialization_seeds": [11, 29],
+  "preserve": ["pht_abc_pinn", "tests", "results/release", "protocol.json"],
+  "execution_order": ["pht", "pde", "uq", "vision", "integration", "bridge", "delay", "clock"],
+  "primary_questions": {
+    "pht": "Does sensor-trained anchored shared clock plus profiled per-unit estimation help under declared clock misspecification; how do matched posterior and event partitions behave?",
+    "pde": "Separate physics pseudo-label weighting from novelty and accept actual signed corrections using truth-free residual/stability enclosures.",
+    "uq": "Measure primary target first attainment, feasibility and actual budget with diagnostic acquisition and misspecified planners.",
+    "vision": "Complete factorial controls, learn conditional geometry fusion, calibrate after correction, and validate actual learned NMS endpoints and fresh risk gates.",
+    "integration": "Use unnormalized decision-margin LPs, bundle constraints and nested event/likelihood refinement with full computational cost.",
+    "clock": "Pre-admit feasible computations, compare cheap exact finite-law evaluation with calibrated NN selection including real overhead, and replay actual refinement traces.",
+    "bridge": "Consume a frozen trained PHT clock's actual RUL predictions in passive UQ acquisition, with matched versus mismatched calibration/test load regimes.",
+    "delay": "Use actual PHT refinement runtime and conditional survival of the fixed PHT posterior to recheck a maintenance decision at completion."
+  },
+  "implementation_amendments_before_final_run": [
+    "Add future-only PHT load shift to distinguish parameter compensation from correct clock extrapolation; no existing condition was removed.",
+    "Repair PHT failure-CDF quadrature after 128 versus 256 global-node discrepancy reached about .069; require adaptive/event-aligned accuracy checks before release.",
+    "Repair extreme-log-evidence normalization by normalizing relative weights before adding back the large log offset.",
+    "Reject duplicate evidence in the adaptive API and validate latency-monotonicity conditions for calibration.",
+    "Add two implemented cross-module checks that consume saved PHT outputs; these are exploratory extensions, not new confirmatory samples."
+  ],
+  "interpretation": {
+    "protocol_status": "Written before new result runs; exploratory implementation choices are not a preregistered confirmatory study.",
+    "units": "Data seeds, neural initialization repeats, cases, scenes and shared cohorts must be reported separately. Seed-level intervals with three seeds are descriptive and imprecise.",
+    "selection": "No test-set model or threshold selection; implementation bug fixes trigger a fresh full branch run and are disclosed.",
+    "negative_results": "Retain rejected risk gates, unresolved decisions, no improvement and slower runtimes.",
+    "references": "Strong analytical and direct-solver baselines retain matched information; generator-prior oracle is explicitly separate.",
+    "certainty": "Separate exact algebra, rational certificates for declared coefficients, numerical envelopes and empirical performance.",
+    "original_methods": "Small synthetic neural surrogates do not reproduce original PHT three-stage LSTM or ABC image detector benchmarks.",
+    "deployment": "No real maintenance intervention, field-data validation or autonomous control is performed."
+  }
+}

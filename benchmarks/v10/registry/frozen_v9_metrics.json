@@ -1,0 +1,18 @@
+{
+  "hard_router_macro_rmse": 2.1760,
+  "tri_regime_macro_rmse": 2.0310,
+  "physical_posterior_macro_rmse": 2.1760,
+  "residual_corrected_macro_rmse": 2.0755,
+  "bias_switch_macro_iou": 0.7703,
+  "rank_cost_id_success": 0.55,
+  "pde_id_anytime_1e_6_ms": 23.30,
+  "pde_id_cold_newton_ms": 57.00,
+  "q80_operational_miss": 0.0112,
+  "limitations": [
+    "Tri-regime and residual correction were not previously evaluated as one retrained end-to-end stack.",
+    "PHT error ranking was useful but noisy-OOD error upper coverage was not nominal.",
+    "ABC point IoU and NMS scene loss could disagree.",
+    "PDE speedup mixed warm-start and QoI-stopping effects.",
+    "UQ lookahead underperformed rank-cost on the full cohort generator."
+  ]
+}

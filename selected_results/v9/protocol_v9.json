@@ -1,0 +1,12 @@
+{
+  "release":"0.9.0",
+  "scope":"Synthetic v9 confirmatory implementation of tri-regime PHT, physical residual correction, bias-conditional ABC, audited sparse QoI solver, best-single UQ and UCB-SLA latency.",
+  "seed_pools":{
+    "base_training":[801,802,803,804,805],
+    "development":[901,902,903,904,905],
+    "calibration":[1001,1002,1003,1004,1005],
+    "confirmation":[1101,1102,1103,1104,1105,1106,1107,1108,1109,1110],
+    "stress":[1201,1202,1203,1204,1205]
+  },
+  "branches":["pht","vision","pde","uq","operational"]
+}

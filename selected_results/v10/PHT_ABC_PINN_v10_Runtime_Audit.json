@@ -1,0 +1,15 @@
+{
+  "branch_elapsed_seconds": {
+    "pht": 78.73471493500006,
+    "vision": 48.470425026999976,
+    "pde": 29.17866755900002,
+    "uq": 31.028035904000035,
+    "operational": 11.14711736800001
+  },
+  "total_branch_seconds": 198.5589607930001,
+  "notes": [
+    "PHT costs include baseline training and confirmation.",
+    "Vision includes baseline fitting, threshold selection, calibration, and confirmation.",
+    "PDE excludes synthetic operator generation but includes surrogate fit in offline_training_seconds."
+  ]
+}

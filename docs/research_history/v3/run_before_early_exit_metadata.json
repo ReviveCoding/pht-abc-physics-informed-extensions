@@ -1,0 +1,98 @@
+{
+  "release": "0.3.0",
+  "started_utc": "2026-11-27T09:50:50.478750+00:00",
+  "execution_order": [
+    "pht",
+    "vision",
+    "pde",
+    "uq",
+    "operational"
+  ],
+  "data_seeds": [
+    101,
+    202,
+    303
+  ],
+  "source_sha256": {
+    "pht_abc_pinn/__init__.py": "b0a294219342dade0ac9bd1c3ef0c0a378a0bf44395c4c2195dafeb0c13396da",
+    "pht_abc_pinn/clock.py": "5a4e18ce89a7b7c74402ae2ccbf2a894963fbc917c6863a44c04b0a980ff0b2d",
+    "pht_abc_pinn/integration.py": "8e46f74107eb3113ee9d50e81f9b7e04c430ca83e8f58580c5637ac127ca0050",
+    "pht_abc_pinn/nn.py": "c53dc9d4f0606db8f3ae45047a511950ec23a8583b208388729ec6e09a3e929c",
+    "pht_abc_pinn/pde.py": "fe3bb7101d6941def4635d4734672b306f9f336e227e07912321ea387f74868b",
+    "pht_abc_pinn/pht.py": "3398fcab176b64d1db04e44fca398d8ef21083e81402845c2f906fb56a44101c",
+    "pht_abc_pinn/run.py": "0c2353066bcb0810f99ef224447399addcd62c6827ca308acd481b42adeccde1",
+    "pht_abc_pinn/uq.py": "c5c03afc40f4cca3e8701c37300eb45bc1c6b3c0b04e9efcafc96324a87854c0",
+    "pht_abc_pinn/vision.py": "d758ee59ae753a9540dc3936c88e6e118e562983b934eaacc0bd5cd00f6b1a38",
+    "pht_abc_pinn_v2/__init__.py": "7c02e64b929de3019afbf7214bf3e1c869707c015e4f760380c22a2ba91a2074",
+    "pht_abc_pinn_v2/bridge.py": "85fde3a774f2e73a8ea16bfa1797564e9c779b2594abfb13b967148229e5d0b2",
+    "pht_abc_pinn_v2/clock.py": "b37645b4feb6e8c148f069c0bac6e81c2f1df3a3d00714356a948a0eae86903c",
+    "pht_abc_pinn_v2/delay.py": "f1750b582197415fc3a487f38c57282122244694168f2ad446fd3b55c41c1750",
+    "pht_abc_pinn_v2/integration.py": "d35a92d0e132481988b45a4be00877b9c6fe2dfacc64dbd24e94dc455e3dfd78",
+    "pht_abc_pinn_v2/pde.py": "de7a83d05748ffbc2749ab45c504a242e13343848c31d14516d3dc07573ba608",
+    "pht_abc_pinn_v2/pht.py": "0a17c7e73e694650b154267c3c247fc335815480161d1ef9e4190c0d08253c1f",
+    "pht_abc_pinn_v2/run.py": "fe9442e253c1269835a59a8c8ff0d9afb9de57a1ce3c668aba0191341ed9dc7c",
+    "pht_abc_pinn_v2/uq.py": "7f5863f4dac04c7455d990cd47aab9974581dd91190cad2fe3899e1ccd8c5027",
+    "pht_abc_pinn_v2/vision.py": "ce6bf82fabf55a2139e36370875c571677bb62ea2f419521c7f7bf5eb3c4023a",
+    "pht_abc_pinn_v3/__init__.py": "1ff8ca263754cbabf724a6fdbb2719999a5c659267b41e6e3a7ce7f800af0486",
+    "pht_abc_pinn_v3/operational.py": "26f6a9353f1d5e737bebf48e1505cb07d457771c129b41cc19701757407d2bf5",
+    "pht_abc_pinn_v3/pde.py": "0a983302c06ad84a2c4f03336144d35f9e30a618705fb588c2baed1ad0950792",
+    "pht_abc_pinn_v3/pht.py": "96c4bf4b74efa0b2a20c194f1dbe0525a82d7c974bba95e79a7b7357e7999cdf",
+    "pht_abc_pinn_v3/run.py": "988c7cc6288c2a00550c99e258f2591c02212458b74d8b67b0005f44d3ffa8fc",
+    "pht_abc_pinn_v3/uq.py": "ef251541b77a64992c769586de63d3e7bf50cf58caf53e421f70711ec9ead25a",
+    "pht_abc_pinn_v3/vision.py": "87d799f821e0d00bb7048eaa1293dda11a5d09b28fa38bbb6ad5a2c51eb1847f",
+    "protocol.json": "cf3f14c01053d2690b94d63cc1152a85bc2f3c2eb9868b1768e935e6692d9b16",
+    "protocol_v2.json": "45ec644d0a6bc4f0790a65091e6a124439a22675aede67ab306fe1354a1af67a",
+    "protocol_v3.json": "f82f73fd1fd58d2cf600741b50eee1a67073afd7fa8f25ca2507c8aa661d128b",
+    "requirements.txt": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+    "tests/test_integration.py": "fdad216ab24879f6dfc2cdaf259410740e87daeecf7f5c09da85298705e99ec1",
+    "tests/test_nn.py": "d7052d86cfddebdc8ce8c2d3822d88f1ada6c5219e89aeb5e31ac867cb487d1b",
+    "tests/test_pde_uq.py": "7d16bf7fff6c7e0aa25e665a9a39a26d7fe7f2c375f678182fd801ff787f7271",
+    "tests/test_pht_clock.py": "86f0e765101d8078031bc97c2b4a67202260fbf56be0fe2f9759271236ce627c",
+    "tests/test_vision.py": "766d2f43fea20a2590df966dd091c834211ef62df16c1661ff46fb475188140c",
+    "tests_v2/test_bridge_v2.py": "b6ffb1fb06c91963867bc80cdc3d34e4074bf9f5a811df5b185b53b90b3d7173",
+    "tests_v2/test_clock_integration_v2.py": "74a3c5910c0cf850ad9236b3dfaa741592d1f973a4094e25f976e53920ef19fb",
+    "tests_v2/test_delay_v2.py": "977be6413370d14550fea6bc0908236fe748ff8e27a13cb2aa1ad693958e4c81",
+    "tests_v2/test_pde_uq_v2.py": "128229a9cf818baeb9d9b34a3c629bb128fe1ee11b20d43095fa0ae3bcd9be4a",
+    "tests_v2/test_pht_v2.py": "d5b08fa03665d8e2b56212ec97f88860aa07e0994ef83fd3b6861f536cc08f12",
+    "tests_v2/test_vision_v2.py": "3c5934279572b3f39d2655bd9d4fe23da7869a7771f260cc10f14d82e33fb443",
+    "tests_v3/test_operational_v3.py": "e155c1418639fba5609169de0caa339fded488ed3d01232fa94b46c36430afef",
+    "tests_v3/test_pde_v3.py": "9125050d51e5f5b9e4259817131ba2f88981d980ef2d4ae59aae6a7977e7ad1e",
+    "tests_v3/test_pht_v3.py": "5e537841184f6940b0a1df20d847d54466d5d0459eec86fbb3aa82c0ab70c77a",
+    "tests_v3/test_uq_v3.py": "23fe0a608701ed724969a08deb45ed67e58cfcfe153323fa61b5d3790dc3ce88",
+    "tests_v3/test_vision_v3.py": "490f84764ea9859bd18747c7eef2a5185643e86927ac256049883f391f9e4e6c"
+  },
+  "baseline_before": {
+    "archived_files_checked": 418,
+    "all_preserved": true,
+    "archive_sha256": "f916cb3b9e6731fc0326ac8247413ff0f3c1fd6f9a53ee9a9705ed779b7d7a36"
+  },
+  "branch_wall_seconds": {
+    "pht": 27.803117982999538,
+    "vision": 27.10733304600035,
+    "pde": 13.8056771749998,
+    "uq": 8.296014306999496,
+    "operational": 1.397164876001625
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "logical_cpus": 9,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "study_scope": "Exploratory synthetic mechanism experiments. PHT posterior uses archived test observations for paired comparisons; alignment/PDE/vision/UQ use fresh declared splits. Original LSTM or full detector data are not reproduced.",
+  "timing_scope": "Sequential local CPU execution, fixed branch order, no other experiment launched by this study concurrently. Host scheduling noise remains.",
+  "finished_utc": "2026-11-27T09:52:09.792347+00:00",
+  "total_wall_seconds": 79.16088002499964,
+  "source_unchanged_during_run": true,
+  "baseline_after": {
+    "archived_files_checked": 418,
+    "all_preserved": true,
+    "archive_sha256": "f916cb3b9e6731fc0326ac8247413ff0f3c1fd6f9a53ee9a9705ed779b7d7a36"
+  }
+}

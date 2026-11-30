@@ -106,17 +106,49 @@ Tolerance가 느슨한 1e-6 이상에서는 cold-QoI가 가장 빠르다. ID의 
 
 ## 7. 실험 7: UQ cohort scaling
 
+| Condition | Policy | Success | Total cost | Full-info ceiling |
+|---|---|---|---|---|
+| matched_id | cheapest_first | 55.83% | 21.47 | 70.83% |
+| matched_id | random | 53.33% | 23.47 | 70.83% |
+| matched_id | largest_deficit | 49.17% | 24.63 | 70.83% |
+| matched_id | rank_cost | 55.83% | 21.47 | 70.83% |
+| matched_id | myopic_voi | 55.83% | 21.47 | 70.83% |
+| matched_shift | cheapest_first | 1.67% | 40.42 | 4.17% |
+| matched_shift | random | 1.67% | 40.53 | 4.17% |
+| matched_shift | largest_deficit | 1.67% | 40.59 | 4.17% |
+| matched_shift | rank_cost | 1.67% | 40.42 | 4.17% |
+| matched_shift | myopic_voi | 1.67% | 40.42 | 4.17% |
+
 Matched ID budget 40에서 cheapest-first, shortest-effort, rank-cost, myopic VOI가 모두 성공률 55.83%, 총비용 21.47로 완전히 동일했다. Random은 53.33%, largest-deficit은 49.17%였다. 복잡한 정책의 고유 이득이 없으므로 cheapest-first를 기본 정책으로 고정하는 것이 타당하다. Shift에서는 모든 주요 정책이 1.67%로 같고 full-information ceiling도 4.17%로 낮아 predictor가 병목이다.
 
 ## 8. 실험 1: C-MAPSS actual-data benchmark
 
-FD001 clean/noisy/missing/short는 LSTM이 가장 낮은 RMSE를 보였다. FD002 clean은 GRU, noisy는 LSTM, missing은 XGBoost, short는 noise gate가 가장 낮았다. FD003 clean·short는 noise gate, noisy는 PHT proxy, missing은 XGBoost가 가장 낮았다. FD004 clean은 noise gate, noisy는 LSTM, missing은 XGBoost, short는 GRU가 가장 낮았다. 즉 하나의 universal winner는 없었다.
+| Dataset | Condition | Best method | Best RMSE | Noise-gate RMSE |
+|---|---|---|---|---|
+| FD001 | clean | lstm | 14.058 | 14.815 |
+| FD001 | noisy | lstm | 13.943 | 14.947 |
+| FD001 | missing | lstm | 18.618 | 18.854 |
+| FD001 | short | lstm | 16.894 | 17.478 |
+| FD002 | clean | gru | 16.629 | 17.054 |
+| FD002 | noisy | lstm | 23.964 | 30.595 |
+| FD002 | missing | xgboost | 28.055 | 52.084 |
+| FD002 | short | noise_gate | 18.197 | 18.197 |
+| FD003 | clean | noise_gate | 15.293 | 15.293 |
+| FD003 | noisy | pht_proxy | 15.663 | 16.549 |
+| FD003 | missing | xgboost | 23.167 | 23.984 |
+| FD003 | short | noise_gate | 16.001 | 16.001 |
+| FD004 | clean | noise_gate | 19.630 | 19.630 |
+| FD004 | noisy | lstm | 29.163 | 30.521 |
+| FD004 | missing | xgboost | 33.321 | 45.629 |
+| FD004 | short | gru | 21.034 | 21.215 |
 
 이 benchmark는 one-fit smoke/benchmark이며 unit bootstrap interval을 제공한다. `pht_proxy`는 published PHT의 faithful reproduction이 아니므로 원 논문 재현으로 해석하지 않는다.
 
 ## 9. 실험 8: BDD100K gate
 
-상태: not_executed. 승인된 로컬 BDD100K annotation, image, detector-prediction bundle이 없어 sequence-split 성능 결과를 만들지 않았다. 따라서 BDD100K 성능 주장은 하지 않는다.
+상태: not_executed. No approved local BDD100K annotation, image, or detector-prediction bundle was found on the connected Windows device under the searched user and E: drive roots. The sequence-split protocol and code path remain gated rather than fabricating a result.
+
+따라서 BDD100K 성능 주장은 하지 않는다. Synthetic ABC 결과만 보존하고, sequence/annotation/prediction bundle이 확보된 뒤 별도 gated branch에서 실행해야 한다.
 
 ## 10. 최종 채택 구조
 

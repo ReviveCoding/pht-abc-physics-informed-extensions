@@ -1,0 +1,464 @@
+{
+  "status": "completed",
+  "scope": "Official NASA C-MAPSS FD001-FD004. One fixed training fit per subset with unit bootstrap intervals on the remote record. pht_proxy is not the published PHT reproduction.",
+  "dataset_zip_sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f",
+  "finite_metric_check": true,
+  "datasets": [
+    {
+      "dataset": "FD001",
+      "train_units": 82,
+      "dev_units": 18,
+      "test_units": 100,
+      "train_samples": 2986,
+      "best_main": "gru",
+      "gate": {
+        "quantile": 0.95,
+        "threshold": 0.631115734577179
+      },
+      "rows": [
+        {
+          "condition": "clean",
+          "method": "xgboost",
+          "rmse": 15.118521690368652
+        },
+        {
+          "condition": "clean",
+          "method": "lstm",
+          "rmse": 14.057878494262695
+        },
+        {
+          "condition": "clean",
+          "method": "gru",
+          "rmse": 14.903009414672852
+        },
+        {
+          "condition": "clean",
+          "method": "pht_proxy",
+          "rmse": 14.492803573608398
+        },
+        {
+          "condition": "clean",
+          "method": "noise_gate",
+          "rmse": 14.814634323120117
+        },
+        {
+          "condition": "noisy",
+          "method": "xgboost",
+          "rmse": 17.63642692565918
+        },
+        {
+          "condition": "noisy",
+          "method": "lstm",
+          "rmse": 13.943490982055664
+        },
+        {
+          "condition": "noisy",
+          "method": "gru",
+          "rmse": 15.156425476074219
+        },
+        {
+          "condition": "noisy",
+          "method": "pht_proxy",
+          "rmse": 14.96293830871582
+        },
+        {
+          "condition": "noisy",
+          "method": "noise_gate",
+          "rmse": 14.946952819824219
+        },
+        {
+          "condition": "missing",
+          "method": "xgboost",
+          "rmse": 21.53236198425293
+        },
+        {
+          "condition": "missing",
+          "method": "lstm",
+          "rmse": 18.617639541625977
+        },
+        {
+          "condition": "missing",
+          "method": "gru",
+          "rmse": 18.854097366333008
+        },
+        {
+          "condition": "missing",
+          "method": "pht_proxy",
+          "rmse": 23.354263305664062
+        },
+        {
+          "condition": "missing",
+          "method": "noise_gate",
+          "rmse": 18.854097366333008
+        },
+        {
+          "condition": "short",
+          "method": "xgboost",
+          "rmse": 19.28339195251465
+        },
+        {
+          "condition": "short",
+          "method": "lstm",
+          "rmse": 16.893590927124023
+        },
+        {
+          "condition": "short",
+          "method": "gru",
+          "rmse": 17.468482971191406
+        },
+        {
+          "condition": "short",
+          "method": "pht_proxy",
+          "rmse": 17.217756271362305
+        },
+        {
+          "condition": "short",
+          "method": "noise_gate",
+          "rmse": 17.478099822998047
+        }
+      ]
+    },
+    {
+      "dataset": "FD002",
+      "train_units": 213,
+      "dev_units": 47,
+      "test_units": 259,
+      "train_samples": 7737,
+      "best_main": "gru",
+      "gate": {
+        "quantile": 0.95,
+        "threshold": 1.2818139791488647
+      },
+      "rows": [
+        {
+          "condition": "clean",
+          "method": "xgboost",
+          "rmse": 19.803590774536133
+        },
+        {
+          "condition": "clean",
+          "method": "lstm",
+          "rmse": 17.702058792114258
+        },
+        {
+          "condition": "clean",
+          "method": "gru",
+          "rmse": 16.628660202026367
+        },
+        {
+          "condition": "clean",
+          "method": "pht_proxy",
+          "rmse": 18.666187286376953
+        },
+        {
+          "condition": "clean",
+          "method": "noise_gate",
+          "rmse": 17.053707122802734
+        },
+        {
+          "condition": "noisy",
+          "method": "xgboost",
+          "rmse": 43.62250900268555
+        },
+        {
+          "condition": "noisy",
+          "method": "lstm",
+          "rmse": 23.964475631713867
+        },
+        {
+          "condition": "noisy",
+          "method": "gru",
+          "rmse": 30.40938949584961
+        },
+        {
+          "condition": "noisy",
+          "method": "pht_proxy",
+          "rmse": 33.31172561645508
+        },
+        {
+          "condition": "noisy",
+          "method": "noise_gate",
+          "rmse": 30.595199584960938
+        },
+        {
+          "condition": "missing",
+          "method": "xgboost",
+          "rmse": 28.055204391479492
+        },
+        {
+          "condition": "missing",
+          "method": "lstm",
+          "rmse": 38.831939697265625
+        },
+        {
+          "condition": "missing",
+          "method": "gru",
+          "rmse": 52.08351135253906
+        },
+        {
+          "condition": "missing",
+          "method": "pht_proxy",
+          "rmse": 69.78047180175781
+        },
+        {
+          "condition": "missing",
+          "method": "noise_gate",
+          "rmse": 52.08351135253906
+        },
+        {
+          "condition": "short",
+          "method": "xgboost",
+          "rmse": 22.3907470703125
+        },
+        {
+          "condition": "short",
+          "method": "lstm",
+          "rmse": 20.84619903564453
+        },
+        {
+          "condition": "short",
+          "method": "gru",
+          "rmse": 18.274812698364258
+        },
+        {
+          "condition": "short",
+          "method": "pht_proxy",
+          "rmse": 20.931730270385742
+        },
+        {
+          "condition": "short",
+          "method": "noise_gate",
+          "rmse": 18.197385787963867
+        }
+      ]
+    },
+    {
+      "dataset": "FD003",
+      "train_units": 82,
+      "dev_units": 18,
+      "test_units": 100,
+      "train_samples": 3663,
+      "best_main": "pht_proxy",
+      "gate": {
+        "quantile": 0.925,
+        "threshold": 0.5008739233016968
+      },
+      "rows": [
+        {
+          "condition": "clean",
+          "method": "xgboost",
+          "rmse": 18.37688636779785
+        },
+        {
+          "condition": "clean",
+          "method": "lstm",
+          "rmse": 20.026968002319336
+        },
+        {
+          "condition": "clean",
+          "method": "gru",
+          "rmse": 20.256256103515625
+        },
+        {
+          "condition": "clean",
+          "method": "pht_proxy",
+          "rmse": 15.461597442626953
+        },
+        {
+          "condition": "clean",
+          "method": "noise_gate",
+          "rmse": 15.293129920959473
+        },
+        {
+          "condition": "noisy",
+          "method": "xgboost",
+          "rmse": 18.111478805541992
+        },
+        {
+          "condition": "noisy",
+          "method": "lstm",
+          "rmse": 19.98107147216797
+        },
+        {
+          "condition": "noisy",
+          "method": "gru",
+          "rmse": 20.183612823486328
+        },
+        {
+          "condition": "noisy",
+          "method": "pht_proxy",
+          "rmse": 15.662620544433594
+        },
+        {
+          "condition": "noisy",
+          "method": "noise_gate",
+          "rmse": 16.549482345581055
+        },
+        {
+          "condition": "missing",
+          "method": "xgboost",
+          "rmse": 23.167484283447266
+        },
+        {
+          "condition": "missing",
+          "method": "lstm",
+          "rmse": 24.23459243774414
+        },
+        {
+          "condition": "missing",
+          "method": "gru",
+          "rmse": 23.94463348388672
+        },
+        {
+          "condition": "missing",
+          "method": "pht_proxy",
+          "rmse": 24.215539932250977
+        },
+        {
+          "condition": "missing",
+          "method": "noise_gate",
+          "rmse": 23.98423194885254
+        },
+        {
+          "condition": "short",
+          "method": "xgboost",
+          "rmse": 17.344633102416992
+        },
+        {
+          "condition": "short",
+          "method": "lstm",
+          "rmse": 21.33226776123047
+        },
+        {
+          "condition": "short",
+          "method": "gru",
+          "rmse": 20.999813079833984
+        },
+        {
+          "condition": "short",
+          "method": "pht_proxy",
+          "rmse": 16.236087799072266
+        },
+        {
+          "condition": "short",
+          "method": "noise_gate",
+          "rmse": 16.000511169433594
+        }
+      ]
+    },
+    {
+      "dataset": "FD004",
+      "train_units": 204,
+      "dev_units": 45,
+      "test_units": 248,
+      "train_samples": 8000,
+      "best_main": "gru",
+      "gate": {
+        "quantile": 0.95,
+        "threshold": 1.2999651432037354
+      },
+      "rows": [
+        {
+          "condition": "clean",
+          "method": "xgboost",
+          "rmse": 21.571109771728516
+        },
+        {
+          "condition": "clean",
+          "method": "lstm",
+          "rmse": 20.50038719177246
+        },
+        {
+          "condition": "clean",
+          "method": "gru",
+          "rmse": 20.128568649291992
+        },
+        {
+          "condition": "clean",
+          "method": "pht_proxy",
+          "rmse": 21.427392959594727
+        },
+        {
+          "condition": "clean",
+          "method": "noise_gate",
+          "rmse": 19.629974365234375
+        },
+        {
+          "condition": "noisy",
+          "method": "xgboost",
+          "rmse": 49.01744842529297
+        },
+        {
+          "condition": "noisy",
+          "method": "lstm",
+          "rmse": 29.162681579589844
+        },
+        {
+          "condition": "noisy",
+          "method": "gru",
+          "rmse": 29.276809692382812
+        },
+        {
+          "condition": "noisy",
+          "method": "pht_proxy",
+          "rmse": 36.1691780090332
+        },
+        {
+          "condition": "noisy",
+          "method": "noise_gate",
+          "rmse": 30.52126693725586
+        },
+        {
+          "condition": "missing",
+          "method": "xgboost",
+          "rmse": 33.321475982666016
+        },
+        {
+          "condition": "missing",
+          "method": "lstm",
+          "rmse": 42.1059455871582
+        },
+        {
+          "condition": "missing",
+          "method": "gru",
+          "rmse": 45.6293830871582
+        },
+        {
+          "condition": "missing",
+          "method": "pht_proxy",
+          "rmse": 87.4960708618164
+        },
+        {
+          "condition": "missing",
+          "method": "noise_gate",
+          "rmse": 45.6293830871582
+        },
+        {
+          "condition": "short",
+          "method": "xgboost",
+          "rmse": 24.652002334594727
+        },
+        {
+          "condition": "short",
+          "method": "lstm",
+          "rmse": 21.102304458618164
+        },
+        {
+          "condition": "short",
+          "method": "gru",
+          "rmse": 21.03438949584961
+        },
+        {
+          "condition": "short",
+          "method": "pht_proxy",
+          "rmse": 22.176307678222656
+        },
+        {
+          "condition": "short",
+          "method": "noise_gate",
+          "rmse": 21.215499877929688
+        }
+      ]
+    }
+  ]
+}

@@ -2,19 +2,117 @@
   "release": "0.11.0",
   "scope": "Ten-study v11 confirmatory program. Synthetic experiments 2-7, official NASA C-MAPSS proxy benchmark for experiment 1, BDD100K availability gate for experiment 8, reproducibility audit for experiment 9, and private GitHub review preparation for experiment 10.",
   "experiments": {
-    "1_cmapss": {"status": "completed", "datasets": ["FD001", "FD002", "FD003", "FD004"], "dataset_zip_sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f", "finite_metric_check": true, "boundary": "One fixed fit per subset; pht_proxy is not the published PHT reproduction."},
-    "2_noise_specialist": {"status": "completed"},
-    "3_nms_aware_tuning": {"status": "completed"},
-    "4_scene_selector": {"status": "completed"},
-    "5_outer_region": {"status": "completed"},
-    "6_pde_operating_map": {"status": "completed"},
-    "7_uq_scaling": {"status": "completed"},
-    "8_bdd100k": {"status": "not_executed", "reason": "No approved local BDD100K annotation, image, or detector-prediction bundle was found on the connected Windows device under the searched user and E: drive roots."},
-    "9_reproducibility": {"status": "completed"},
-    "10_private_github": {"status": "partial", "branch": "experiment/v0.11.0-confirmatory", "local_clean_clone": "passed", "remote_extracted_source_ci": "not_completed", "reason": "Full-source archive is supplied separately; available connector did not transfer the binary bundle into the remote checkout."}
+    "1_cmapss": {
+      "status": "completed",
+      "datasets": [
+        "FD001",
+        "FD002",
+        "FD003",
+        "FD004"
+      ],
+      "dataset_zip_sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f",
+      "finite_metric_check": true,
+      "boundary": "One fixed fit per subset; pht_proxy is not the published PHT reproduction."
+    },
+    "2_noise_specialist": {
+      "status": "completed"
+    },
+    "3_nms_aware_tuning": {
+      "status": "completed"
+    },
+    "4_scene_selector": {
+      "status": "completed"
+    },
+    "5_outer_region": {
+      "status": "completed"
+    },
+    "6_pde_operating_map": {
+      "status": "completed"
+    },
+    "7_uq_scaling": {
+      "status": "completed"
+    },
+    "8_bdd100k": {
+      "status": "not_executed",
+      "reason": "No approved local BDD100K annotation, image, or detector-prediction bundle was found on the connected Windows device under the searched user and E: drive roots. The sequence-split protocol and code path remain gated rather than fabricating a result."
+    },
+    "9_reproducibility": {
+      "status": "completed"
+    },
+    "10_private_github": {
+      "status": "partial",
+      "branch": "experiment/v0.11.0-confirmatory",
+      "local_clean_clone": "passed",
+      "remote_extracted_source_ci": "not_completed",
+      "reason": "Binary source bundle could not be transferred into the remote checkout through the available connector; full-source archive is supplied separately.",
+      "review_branch": "experiment/v0.11.0-confirmatory",
+      "draft_pr": "https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/pull/2",
+      "review_docs_committed": true,
+      "full_source_archive_prepared": true
+    }
   },
-  "tests": {"suites": 11, "suite_counts": [47,66,68,6,3,5,8,8,4,4,4], "tests_total": 223, "failures": 0, "current_tree_rerun": "passed", "clean_clone_rerun": "passed"},
-  "source": {"manifest_files": 228, "manifest": "SOURCE_MANIFEST.sha256", "manifest_sha256": "5e151194abfd1cd6141a4513a2f3d995c8e84ac88dc865d99a488f8381ba1ccf", "manifest_check": "passed", "secret_findings": [], "current_path_findings": []},
-  "contracts": {"pde": {"qoi_bound_violations": 0, "uncertified_stops": 105, "linear_fallbacks": 0}, "uq": {"score_dominance": 0, "quantile_dominance": 0, "budget": 0, "first_hit": 0, "replay": 0, "coverage_inclusion": 0, "monotone_bounds": 0, "horizon_equivalence": 0}, "cmapss": {"finite_metrics": true}, "operational": {"harmful": 0, "expired_commit": 0}},
-  "claim_boundaries": ["Synthetic specialist and selector results do not establish arbitrary-shift guarantees.", "Declared-regime ABC methods are diagnostic, not unknown-shift primary results.", "C-MAPSS pht_proxy is not a faithful reproduction of the published PHT model.", "BDD100K was not executed.", "The PDE operating map applies only to the declared manufactured 16,384-DOF family.", "Strict 1e-12 PDE endpoints include 105 explicit uncertified terminal cases and are excluded from automatic method selection."]
+  "tests": {
+    "suites": 11,
+    "suite_counts": [
+      47,
+      66,
+      68,
+      6,
+      3,
+      5,
+      8,
+      8,
+      4,
+      4,
+      4
+    ],
+    "tests_total": 223,
+    "failures": 0,
+    "current_tree_rerun": "passed",
+    "clean_clone_rerun": "passed"
+  },
+  "source": {
+    "manifest_files": 228,
+    "manifest": "SOURCE_MANIFEST.sha256",
+    "manifest_sha256": "5e151194abfd1cd6141a4513a2f3d995c8e84ac88dc865d99a488f8381ba1ccf",
+    "manifest_check": "passed",
+    "secret_findings": [],
+    "current_path_findings": []
+  },
+  "contracts": {
+    "pde": {
+      "qoi_bound_violations": 0,
+      "uncertified_stops": 105,
+      "linear_fallbacks": 0
+    },
+    "uq": {
+      "score_dominance": 0,
+      "quantile_dominance": 0,
+      "budget": 0,
+      "first_hit": 0,
+      "replay": 0,
+      "coverage_inclusion": 0,
+      "monotone_bounds": 0,
+      "horizon_equivalence": 0
+    },
+    "cmapss": {
+      "finite_metrics": true
+    },
+    "operational": {
+      "harmful": 0,
+      "expired_commit": 0
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "claim_boundaries": [
+    "Synthetic specialist and selector results do not establish arbitrary-shift guarantees.",
+    "Declared-regime ABC methods are diagnostic, not unknown-shift primary results.",
+    "C-MAPSS pht_proxy is not a faithful reproduction of the published PHT model.",
+    "BDD100K was not executed.",
+    "The PDE operating map applies only to the declared manufactured 16,384-DOF family.",
+    "Strict 1e-12 PDE endpoints include 105 explicit uncertified terminal cases and are excluded from automatic method selection."
+  ]
 }

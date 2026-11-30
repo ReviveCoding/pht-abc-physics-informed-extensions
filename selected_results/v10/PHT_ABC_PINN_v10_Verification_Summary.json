@@ -3,9 +3,25 @@
   "scope": "Synthetic standard-baseline benchmark with frozen v1-v9 history; not full C-MAPSS or BDD100K.",
   "tests": {
     "suites": 10,
-    "suite_counts": [47, 66, 68, 6, 3, 5, 8, 8, 4, 4],
+    "suite_counts": [
+      47,
+      66,
+      68,
+      6,
+      3,
+      5,
+      8,
+      8,
+      4,
+      4
+    ],
     "tests_total": 219,
     "failures": 0
+  },
+  "source": {
+    "files_manifested": 207,
+    "manifest": "SOURCE_MANIFEST.sha256",
+    "manifest_sha256": "57aa6e4aeea4f521b013b00e66c5a4f820cdc610259a9bd58ff4cef114f3e953"
   },
   "contracts": {
     "pde": {
@@ -28,8 +44,26 @@
       "expired_commit": 0
     }
   },
+  "branch_elapsed_seconds": {
+    "pht": 78.73471493500006,
+    "vision": 48.470425026999976,
+    "pde": 29.17866755900002,
+    "uq": 31.028035904000035,
+    "operational": 11.14711736800001
+  },
   "real_data": {
-    "cmapss": "not executed; official resource identified but data was unavailable in the isolated runtime",
-    "bdd100k": "not executed; no approved local annotation and prediction bundle was available"
+    "cmapss": {
+      "status": "not_executed",
+      "reason": "Official NASA dataset resource was identified, but direct download was unavailable in the isolated runtime and no local train_FD001.txt was found on the connected device during the availability check."
+    },
+    "bdd100k": {
+      "status": "not_executed",
+      "reason": "No approved local BDD100K annotation/prediction bundle was available in the runtime or at the checked connected-device paths."
+    },
+    "scope": "Synthetic v10 benchmark completed; real-data smoke remains a gated follow-up and no real-data performance claim is made."
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
   }
 }

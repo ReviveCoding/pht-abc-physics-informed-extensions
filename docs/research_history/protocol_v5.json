@@ -1,0 +1,26 @@
+{
+  "release": "0.5.0",
+  "scope": "Fresh synthetic mechanism follow-up on v4 bottlenecks",
+  "data_seeds": [101, 202, 303],
+  "branches": ["pht", "vision", "pde", "uq", "operational"],
+  "primary_questions": {
+    "pht": "Can observable uncertainty diagnostics improve expert routing without replacing strong parametric and neural baselines?",
+    "vision": "Can an independently trained scene-bias cue reduce geometry-bias failures and can heteroscedastic scales reduce outer-box area?",
+    "pde": "Can a certified multi-radius Newton proposal reduce joint-correction latency at a controlled accuracy cost?",
+    "uq": "Does diversity/cost-aware family selection outperform strong single and all-family controls?",
+    "operational": "Does latency-quantile screening reduce deadline misses and what expected-value cost does it impose?"
+  },
+  "independent_units": {
+    "pht": "synthetic units nested within three independent data seeds",
+    "vision": "scenes, with three matched objects per scene",
+    "pde": "paths; queries and initializations are repeated within path",
+    "uq": "cohorts",
+    "operational": "finite-law cases; thresholds are repeated within case"
+  },
+  "limitations": [
+    "No original PHT LSTM or RGB detector reproduction",
+    "Development-labeled routers are target-population-specific challengers",
+    "No arbitrary distribution-shift coverage claim",
+    "PDE remains a four-coefficient manufactured family"
+  ]
+}

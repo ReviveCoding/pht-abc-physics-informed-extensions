@@ -1,0 +1,8 @@
+{
+  "experiment": 8,
+  "name": "bdd100k_sequence_split_evaluation",
+  "status": "not_executed",
+  "reason": "No approved local BDD100K annotation, image, or detector-prediction bundle was found on the connected Windows device under the searched user and E: drive roots. The sequence-split protocol and code path remain gated rather than fabricating a result.",
+  "searched_patterns": ["bdd100k", "bdd100k_labels_images_val.json", "det_v2_val_release.json"],
+  "claim_boundary": "No BDD100K performance claim is made."
+}

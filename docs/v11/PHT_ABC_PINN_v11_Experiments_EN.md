@@ -8,4 +8,5 @@ The practical PDE policy is tolerance-dependent: cold for loose tolerances, lear
 
 BDD100K was not executed and no real-data detection claim is made.
 
+
 The private review branch and reproducible full-source archive were prepared. Extracted-source remote CI was not completed because the connector could not transfer the binary source bundle into the Git checkout; local clean-clone installation and 223 tests passed.
