@@ -5,6 +5,11 @@ on:
     paths:
       - scripts/v12/run_cmapss_multiseed.py
       - .github/workflows/v12-cmapss-multiseed.yml
+  pull_request:
+    branches: [benchmark/v0.10.0-standard-baselines]
+    paths:
+      - scripts/v12/run_cmapss_multiseed.py
+      - .github/workflows/v12-cmapss-multiseed.yml
   workflow_dispatch:
 permissions:
   contents: write
