@@ -1,0 +1,4658 @@
+{
+  "scope": "Official C-MAPSS mirror; three training seeds per subset; PHT proxy is not faithful published PHT reproduction. Corruptions are injected stress tests.",
+  "seeds": [
+    1201,
+    1202,
+    1203
+  ],
+  "rows": [
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 15.39459813444452,
+      "mae": 10.848886522258113,
+      "nasa_mean": 5.691785994059213
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 17.29349136352539,
+      "mae": 11.772241592407227,
+      "nasa_mean": 9.24135971069336
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 14.950535774230957,
+      "mae": 10.412219047546387,
+      "nasa_mean": 4.88990592956543
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 15.912110328674316,
+      "mae": 11.093819618225098,
+      "nasa_mean": 7.050876617431641
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 15.17489549170333,
+      "mae": 10.55501548479691,
+      "nasa_mean": 5.164578409863598
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 11.437166104313805,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 23.038829992634124,
+      "mae": 17.71631125838679,
+      "nasa_mean": 7.585537695605005
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 17.436208724975586,
+      "mae": 11.815869331359863,
+      "nasa_mean": 9.59996509552002
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 15.137497901916504,
+      "mae": 10.403883934020996,
+      "nasa_mean": 5.051978588104248
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 15.577801704406738,
+      "mae": 11.19869613647461,
+      "nasa_mean": 4.83198356628418
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 16.640951847386454,
+      "mae": 11.582470240004014,
+      "nasa_mean": 5.811270775101594
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 10.184663300367616,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 21.252522040425678,
+      "mae": 16.870868540482153,
+      "nasa_mean": 12.226456379398874
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 20.622331619262695,
+      "mae": 15.673107147216797,
+      "nasa_mean": 37.957759857177734
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 18.622352600097656,
+      "mae": 15.139073371887207,
+      "nasa_mean": 6.113569736480713
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 26.020183563232422,
+      "mae": 20.96416473388672,
+      "nasa_mean": 28.039199829101562
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 18.62235053527866,
+      "mae": 15.139074516296386,
+      "nasa_mean": 6.113569670208886
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 12.715699320205722,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 18.912228460391354,
+      "mae": 14.270850194766394,
+      "nasa_mean": 10.03643275325951
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 21.531869888305664,
+      "mae": 14.944144248962402,
+      "nasa_mean": 45.755409240722656
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 19.34779930114746,
+      "mae": 14.480182647705078,
+      "nasa_mean": 15.983463287353516
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 19.689966201782227,
+      "mae": 14.473017692565918,
+      "nasa_mean": 20.820741653442383
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 19.222055759572267,
+      "mae": 14.876037668033213,
+      "nasa_mean": 18.754598547533057
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 14.519192395190995,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 14.908022551969182,
+      "mae": 11.025524597581812,
+      "nasa_mean": 4.00541811181635
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 18.933080673217773,
+      "mae": 14.012840270996094,
+      "nasa_mean": 13.503022193908691
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 17.32805061340332,
+      "mae": 12.79601764678955,
+      "nasa_mean": 4.562448978424072
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 15.836193084716797,
+      "mae": 11.84984016418457,
+      "nasa_mean": 4.378823757171631
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 17.498419743017717,
+      "mae": 13.043269004821777,
+      "nasa_mean": 4.620860877660062
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 10.169073740214731,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 16.147532016675058,
+      "mae": 11.728944118717298,
+      "nasa_mean": 6.02326167055682
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 16.003398895263672,
+      "mae": 11.418244361877441,
+      "nasa_mean": 4.91439962387085
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 16.413869857788086,
+      "mae": 12.2166748046875,
+      "nasa_mean": 6.14083194732666
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 15.736839294433594,
+      "mae": 11.374580383300781,
+      "nasa_mean": 5.620304107666016
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 16.003398895263672,
+      "mae": 11.418244361877441,
+      "nasa_mean": 4.91439962387085
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 11.205945230403222,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 19.624667801179392,
+      "mae": 15.11044840775187,
+      "nasa_mean": 5.658784902091941
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 16.209880828857422,
+      "mae": 11.344775199890137,
+      "nasa_mean": 5.124594211578369
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 16.629955291748047,
+      "mae": 12.251770973205566,
+      "nasa_mean": 6.431118011474609
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 15.41252613067627,
+      "mae": 10.986454963684082,
+      "nasa_mean": 4.408308029174805
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 16.209880828857422,
+      "mae": 11.344775199890137,
+      "nasa_mean": 5.124594211578369
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 9.792792235865061,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 21.049349153378575,
+      "mae": 17.03308227064219,
+      "nasa_mean": 10.669868220705014
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 17.764135360717773,
+      "mae": 14.598536491394043,
+      "nasa_mean": 5.292068004608154
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 20.2108211517334,
+      "mae": 16.730270385742188,
+      "nasa_mean": 9.909687042236328
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 26.46845817565918,
+      "mae": 22.81238555908203,
+      "nasa_mean": 24.279573440551758
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 17.764135360717773,
+      "mae": 14.598536491394043,
+      "nasa_mean": 5.292068004608154
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 12.976935313610493,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 19.22065620718256,
+      "mae": 14.577845924713811,
+      "nasa_mean": 9.893544529475808
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 19.749250411987305,
+      "mae": 14.992916107177734,
+      "nasa_mean": 14.713434219360352
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 19.714841842651367,
+      "mae": 14.650433540344238,
+      "nasa_mean": 13.814565658569336
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 20.391313552856445,
+      "mae": 15.084890365600586,
+      "nasa_mean": 20.3607120513916
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 19.749250411987305,
+      "mae": 14.992916107177734,
+      "nasa_mean": 14.713434219360352
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 13.989306935139057,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 15.922754880598879,
+      "mae": 11.62003108937092,
+      "nasa_mean": 5.538880409007694
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 21.828195571899414,
+      "mae": 15.954132080078125,
+      "nasa_mean": 23.494924545288086
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 18.838876724243164,
+      "mae": 13.870506286621094,
+      "nasa_mean": 11.229513168334961
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 18.544837951660156,
+      "mae": 13.764512062072754,
+      "nasa_mean": 12.073891639709473
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 21.828195571899414,
+      "mae": 15.954132080078125,
+      "nasa_mean": 23.494924545288086
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 12.315248111092139,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 14.814435083725844,
+      "mae": 11.033533633812544,
+      "nasa_mean": 4.34069075101587
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 15.37011432647705,
+      "mae": 11.087237358093262,
+      "nasa_mean": 5.094717025756836
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 16.38759994506836,
+      "mae": 11.623164176940918,
+      "nasa_mean": 8.075139999389648
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 15.884214401245117,
+      "mae": 11.27876091003418,
+      "nasa_mean": 5.588108539581299
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 15.118014765759458,
+      "mae": 11.1268571752523,
+      "nasa_mean": 4.881082755707193
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 11.302642811090271,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 18.525839372509857,
+      "mae": 13.955382436632076,
+      "nasa_mean": 4.580038838790166
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 15.355406761169434,
+      "mae": 11.0328369140625,
+      "nasa_mean": 5.343594551086426
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 16.349761962890625,
+      "mae": 11.581777572631836,
+      "nasa_mean": 8.454595565795898
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 15.920119285583496,
+      "mae": 11.52950668334961,
+      "nasa_mean": 5.1543426513671875
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 15.060100174597284,
+      "mae": 10.8521378259008,
+      "nasa_mean": 5.239201210119921
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 9.466322378236567,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 20.876112254525356,
+      "mae": 17.540434111343078,
+      "nasa_mean": 9.836004835518587
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 18.249902725219727,
+      "mae": 15.000683784484863,
+      "nasa_mean": 5.704003810882568
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 19.037857055664062,
+      "mae": 15.7033109664917,
+      "nasa_mean": 7.411744594573975
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 27.269371032714844,
+      "mae": 23.011301040649414,
+      "nasa_mean": 42.71092224121094
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 19.037857914599833,
+      "mae": 15.703310852050782,
+      "nasa_mean": 7.411744340281742
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 13.660146777558014,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 18.936560462224556,
+      "mae": 14.34322219411974,
+      "nasa_mean": 8.983375450752057
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 19.415510177612305,
+      "mae": 14.18922233581543,
+      "nasa_mean": 32.967350006103516
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 19.822525024414062,
+      "mae": 13.669788360595703,
+      "nasa_mean": 24.517683029174805
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 20.769723892211914,
+      "mae": 15.300894737243652,
+      "nasa_mean": 30.473796844482422
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 19.188400297097882,
+      "mae": 14.6126249917478,
+      "nasa_mean": 15.045446401046147
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 13.844117405508227,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 14.617848818408136,
+      "mae": 10.826062083278684,
+      "nasa_mean": 4.341716569489278
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 24.512237548828125,
+      "mae": 19.743518829345703,
+      "nasa_mean": 28.732101440429688
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 20.446063995361328,
+      "mae": 15.224642753601074,
+      "nasa_mean": 16.274856567382812
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 16.263172149658203,
+      "mae": 11.517617225646973,
+      "nasa_mean": 5.815993785858154
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 24.291504751041522,
+      "mae": 19.672670402526855,
+      "nasa_mean": 27.931360013142722
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 10.458035679805242,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 18.978197536673324,
+      "mae": 14.932447275563483,
+      "nasa_mean": 10.125009133787527
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 19.64837646484375,
+      "mae": 15.539128303527832,
+      "nasa_mean": 8.63048267364502
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 20.201459884643555,
+      "mae": 15.907334327697754,
+      "nasa_mean": 8.357057571411133
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 19.157482147216797,
+      "mae": 15.085846900939941,
+      "nasa_mean": 8.119087219238281
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 19.713397979736328,
+      "mae": 15.721269607543945,
+      "nasa_mean": 7.8868818283081055
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 13.530497234291422,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 48.556759145718196,
+      "mae": 39.56990665749278,
+      "nasa_mean": 415.8003016740385
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 21.73675537109375,
+      "mae": 16.546274185180664,
+      "nasa_mean": 14.139235496520996
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 23.119157791137695,
+      "mae": 17.607973098754883,
+      "nasa_mean": 15.735599517822266
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 34.46044921875,
+      "mae": 27.045602798461914,
+      "nasa_mean": 353.3360900878906
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 26.38911247253418,
+      "mae": 20.089509963989258,
+      "nasa_mean": 138.29415893554688
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 15.398209145701257,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 25.99667330716569,
+      "mae": 20.80765143374296,
+      "nasa_mean": 46.7978488174706
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 28.730924606323242,
+      "mae": 22.823909759521484,
+      "nasa_mean": 89.8185806274414
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 32.66614532470703,
+      "mae": 25.067195892333984,
+      "nasa_mean": 185.27491760253906
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 61.35654830932617,
+      "mae": 48.83223342895508,
+      "nasa_mean": 1561800.0
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 28.730924606323242,
+      "mae": 22.823909759521484,
+      "nasa_mean": 89.8185806274414
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 15.288747159756898,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 20.795917848219926,
+      "mae": 16.16111742953293,
+      "nasa_mean": 21.843483258761964
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 22.61103057861328,
+      "mae": 18.159692764282227,
+      "nasa_mean": 25.465436935424805
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 23.112239837646484,
+      "mae": 18.87305450439453,
+      "nasa_mean": 20.737356185913086
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 21.56484031677246,
+      "mae": 17.144685745239258,
+      "nasa_mean": 16.78016471862793
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 22.827232360839844,
+      "mae": 18.24795913696289,
+      "nasa_mean": 19.777385711669922
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 15.836967400423426,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 19.266888639794185,
+      "mae": 15.255921477103106,
+      "nasa_mean": 11.215649418219906
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 28.856464385986328,
+      "mae": 23.932188034057617,
+      "nasa_mean": 16.09044647216797
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 40.7122917175293,
+      "mae": 33.18614959716797,
+      "nasa_mean": 56.998844146728516
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 73.28201293945312,
+      "mae": 63.91305923461914,
+      "nasa_mean": 1280.3759765625
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 36.44142150878906,
+      "mae": 29.215160369873047,
+      "nasa_mean": 90.09004211425781
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 12.498079953629228,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 18.22661358316764,
+      "mae": 13.958865633980698,
+      "nasa_mean": 10.179963204014992
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 21.158763885498047,
+      "mae": 16.535640716552734,
+      "nasa_mean": 9.389293670654297
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 19.915666580200195,
+      "mae": 15.704975128173828,
+      "nasa_mean": 8.147908210754395
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 18.866958618164062,
+      "mae": 14.633131980895996,
+      "nasa_mean": 7.901275634765625
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 19.030004501342773,
+      "mae": 15.059139251708984,
+      "nasa_mean": 6.831853866577148
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 12.979992612374303,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 43.64451175121773,
+      "mae": 34.60684828574311,
+      "nasa_mean": 291.0708475123433
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 22.94179344177246,
+      "mae": 17.861825942993164,
+      "nasa_mean": 14.911389350891113
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 22.98137855529785,
+      "mae": 17.55230712890625,
+      "nasa_mean": 17.799072265625
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 35.00715255737305,
+      "mae": 27.66005516052246,
+      "nasa_mean": 263.94000244140625
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 31.9832820892334,
+      "mae": 23.78428077697754,
+      "nasa_mean": 136.07254028320312
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 15.111336382893041,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 26.6690454907759,
+      "mae": 20.954710787165936,
+      "nasa_mean": 58.49609619654408
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 30.63423728942871,
+      "mae": 24.974382400512695,
+      "nasa_mean": 77.54886627197266
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 33.9556999206543,
+      "mae": 26.465377807617188,
+      "nasa_mean": 80.90109252929688
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 49.85948944091797,
+      "mae": 39.75358963012695,
+      "nasa_mean": 21242.517578125
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 26.669044494628906,
+      "mae": 20.9547119140625,
+      "nasa_mean": 58.49610137939453
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 13.241722756309516,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 21.198345065881625,
+      "mae": 16.26350185273838,
+      "nasa_mean": 29.50233511879226
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 23.93418312072754,
+      "mae": 19.54236602783203,
+      "nasa_mean": 28.578691482543945
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 22.704315185546875,
+      "mae": 18.378477096557617,
+      "nasa_mean": 20.655363082885742
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 21.195608139038086,
+      "mae": 16.649616241455078,
+      "nasa_mean": 21.986080169677734
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 21.948686599731445,
+      "mae": 17.3471736907959,
+      "nasa_mean": 22.869443893432617
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 15.697688896746408,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 18.455168943469968,
+      "mae": 14.178370955505688,
+      "nasa_mean": 10.685622354618364
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 72.61840057373047,
+      "mae": 62.15325927734375,
+      "nasa_mean": 1247.193359375
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 55.397010803222656,
+      "mae": 47.552433013916016,
+      "nasa_mean": 232.93492126464844
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 37.383872985839844,
+      "mae": 31.586462020874023,
+      "nasa_mean": 40.97316360473633
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 37.91407775878906,
+      "mae": 27.286285400390625,
+      "nasa_mean": 105.35820007324219
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 14.222746899108456,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 18.819248330160967,
+      "mae": 14.722354752296098,
+      "nasa_mean": 8.619868806845478
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 19.90118408203125,
+      "mae": 15.372243881225586,
+      "nasa_mean": 10.413190841674805
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 19.698486328125,
+      "mae": 15.365201950073242,
+      "nasa_mean": 9.832287788391113
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 18.888904571533203,
+      "mae": 14.871070861816406,
+      "nasa_mean": 7.37566614151001
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 19.423686981201172,
+      "mae": 15.3890380859375,
+      "nasa_mean": 8.859759330749512
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 13.716277940164398,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 46.31968857224755,
+      "mae": 36.48480465498629,
+      "nasa_mean": 291.2502278578778
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 22.889657974243164,
+      "mae": 16.96546173095703,
+      "nasa_mean": 19.713104248046875
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 23.320781707763672,
+      "mae": 17.375417709350586,
+      "nasa_mean": 19.26484489440918
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 35.3509521484375,
+      "mae": 27.6934757232666,
+      "nasa_mean": 4127.0205078125
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 26.336801528930664,
+      "mae": 19.651090621948242,
+      "nasa_mean": 35.163814544677734
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 15.170623599302525,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 26.388202213002764,
+      "mae": 21.202631436994544,
+      "nasa_mean": 41.192219011706264
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 29.23685646057129,
+      "mae": 23.363290786743164,
+      "nasa_mean": 42.788177490234375
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 28.927461624145508,
+      "mae": 23.69021224975586,
+      "nasa_mean": 36.41021728515625
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 61.83725357055664,
+      "mae": 48.933956146240234,
+      "nasa_mean": 96357.7578125
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 28.927461624145508,
+      "mae": 23.69021224975586,
+      "nasa_mean": 36.41021728515625
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 15.57525552334703,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 21.63585778253524,
+      "mae": 16.84906536190657,
+      "nasa_mean": 22.169838395252008
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 22.798336029052734,
+      "mae": 17.80839729309082,
+      "nasa_mean": 32.73426055908203
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 22.42388916015625,
+      "mae": 17.71804428100586,
+      "nasa_mean": 27.929697036743164
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 21.507251739501953,
+      "mae": 17.10732078552246,
+      "nasa_mean": 19.81795310974121
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 22.009010314941406,
+      "mae": 17.10443115234375,
+      "nasa_mean": 26.319766998291016
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 15.993068444270275,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 20.024576936707412,
+      "mae": 15.776268373383742,
+      "nasa_mean": 8.927800894699589
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 23.70306396484375,
+      "mae": 19.22182273864746,
+      "nasa_mean": 9.312967300415039
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 29.868560791015625,
+      "mae": 23.586181640625,
+      "nasa_mean": 18.567533493041992
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 56.99559783935547,
+      "mae": 48.66065216064453,
+      "nasa_mean": 274.18359375
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 23.70306396484375,
+      "mae": 19.22182273864746,
+      "nasa_mean": 9.312967300415039
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 14.354621504590487,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 15.97108869342086,
+      "mae": 11.444816627559888,
+      "nasa_mean": 11.088801116890297
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 18.24872589111328,
+      "mae": 13.36909294128418,
+      "nasa_mean": 13.265946388244629
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 18.512924194335938,
+      "mae": 13.570162773132324,
+      "nasa_mean": 13.770411491394043
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 17.307357788085938,
+      "mae": 13.777505874633789,
+      "nasa_mean": 6.329021453857422
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 17.472331543937702,
+      "mae": 12.64097389029807,
+      "nasa_mean": 12.651585828085219
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 12.124784228845215,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 21.78455978041951,
+      "mae": 16.3416432804843,
+      "nasa_mean": 8.419781570791294
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 18.433839797973633,
+      "mae": 13.409934997558594,
+      "nasa_mean": 14.026646614074707
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 18.806577682495117,
+      "mae": 13.645447731018066,
+      "nasa_mean": 14.911142349243164
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 19.178422927856445,
+      "mae": 15.320517539978027,
+      "nasa_mean": 6.189326763153076
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 18.843433742985333,
+      "mae": 13.615693980957658,
+      "nasa_mean": 14.887899472249282
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 10.180821800262525,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 22.05690357388477,
+      "mae": 17.20388859878364,
+      "nasa_mean": 16.650928446501226
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 21.601659774780273,
+      "mae": 17.469926834106445,
+      "nasa_mean": 15.615985870361328
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 20.77510643005371,
+      "mae": 16.691194534301758,
+      "nasa_mean": 13.357303619384766
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 22.84807586669922,
+      "mae": 18.48859405517578,
+      "nasa_mean": 17.287866592407227
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 20.77510674204325,
+      "mae": 16.691195373535155,
+      "nasa_mean": 13.357304754132459
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 14.868959694377104,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 15.604943886730679,
+      "mae": 10.920386807714213,
+      "nasa_mean": 7.630417197955717
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 19.86183738708496,
+      "mae": 13.853501319885254,
+      "nasa_mean": 16.564876556396484
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 20.15585708618164,
+      "mae": 14.17747688293457,
+      "nasa_mean": 15.081181526184082
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 19.106544494628906,
+      "mae": 14.36694049835205,
+      "nasa_mean": 10.645748138427734
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 18.72553337317113,
+      "mae": 13.124372160018497,
+      "nasa_mean": 11.403513889267677
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 13.149529198689097,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 15.86757727042391,
+      "mae": 11.424740439971695,
+      "nasa_mean": 10.849282576722896
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 21.705522537231445,
+      "mae": 15.692161560058594,
+      "nasa_mean": 21.7202091217041
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 18.994361877441406,
+      "mae": 13.913470268249512,
+      "nasa_mean": 15.30729866027832
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 17.496639251708984,
+      "mae": 13.985886573791504,
+      "nasa_mean": 6.323127269744873
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 18.9943624804385,
+      "mae": 13.913469886779785,
+      "nasa_mean": 15.307297813050418
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 12.149987043863156,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 17.065506171563353,
+      "mae": 12.423555380005867,
+      "nasa_mean": 11.469757020906426
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 18.982410430908203,
+      "mae": 13.661190032958984,
+      "nasa_mean": 15.841992378234863
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 19.024450302124023,
+      "mae": 14.260183334350586,
+      "nasa_mean": 14.105555534362793
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 17.398681640625,
+      "mae": 13.924246788024902,
+      "nasa_mean": 6.175039291381836
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 18.368792853632836,
+      "mae": 13.221426345441921,
+      "nasa_mean": 15.52034708165963
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 11.787800411271341,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 22.27947476287545,
+      "mae": 17.080869745162087,
+      "nasa_mean": 7.8102222980782905
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 18.93492889404297,
+      "mae": 13.70745849609375,
+      "nasa_mean": 15.511877059936523
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 18.8551025390625,
+      "mae": 14.131387710571289,
+      "nasa_mean": 14.068645477294922
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 17.85686492919922,
+      "mae": 14.035713195800781,
+      "nasa_mean": 4.495959281921387
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 21.817877130687325,
+      "mae": 15.956861438740939,
+      "nasa_mean": 16.201339702032836
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 9.467755237563248,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 23.187146469352896,
+      "mae": 18.06866476190437,
+      "nasa_mean": 20.373368878077773
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 20.97666358947754,
+      "mae": 16.51642417907715,
+      "nasa_mean": 15.381165504455566
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 20.56627082824707,
+      "mae": 16.306102752685547,
+      "nasa_mean": 12.676403045654297
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 23.916994094848633,
+      "mae": 19.017393112182617,
+      "nasa_mean": 24.54181480407715
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 20.976663506089466,
+      "mae": 16.516424407958983,
+      "nasa_mean": 15.38116439388564
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 14.66581778209072,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 16.19723769700646,
+      "mae": 11.249193007456002,
+      "nasa_mean": 7.872800646025601
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 20.713605880737305,
+      "mae": 14.194392204284668,
+      "nasa_mean": 20.892955780029297
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 20.32622528076172,
+      "mae": 14.437893867492676,
+      "nasa_mean": 15.248003959655762
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 18.436357498168945,
+      "mae": 14.253211975097656,
+      "nasa_mean": 9.262113571166992
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 18.81482616081024,
+      "mae": 13.104257126230397,
+      "nasa_mean": 11.422861364561898
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 12.830542399268682,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 16.622449440824518,
+      "mae": 12.285980161699735,
+      "nasa_mean": 10.26258300431197
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 20.292190551757812,
+      "mae": 14.763469696044922,
+      "nasa_mean": 19.170042037963867
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 18.934818267822266,
+      "mae": 14.194868087768555,
+      "nasa_mean": 14.420751571655273
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 17.087406158447266,
+      "mae": 13.606938362121582,
+      "nasa_mean": 4.0751447677612305
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 20.29219018589297,
+      "mae": 14.763468399047852,
+      "nasa_mean": 19.170042336079362
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 9.112946938424582,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 16.544128057389365,
+      "mae": 12.24509670158158,
+      "nasa_mean": 8.921158289408293
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 18.293935775756836,
+      "mae": 13.443900108337402,
+      "nasa_mean": 12.216446876525879
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 19.716970443725586,
+      "mae": 14.594511985778809,
+      "nasa_mean": 16.677295684814453
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 17.660205841064453,
+      "mae": 13.834702491760254,
+      "nasa_mean": 6.327412128448486
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 17.61833957204195,
+      "mae": 13.163915627295607,
+      "nasa_mean": 10.783808178718086
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 12.063498669432931,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 20.920365450254362,
+      "mae": 15.957381875430904,
+      "nasa_mean": 9.110938512859578
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 18.039108276367188,
+      "mae": 13.225790023803711,
+      "nasa_mean": 12.045310020446777
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 19.77336311340332,
+      "mae": 14.63824462890625,
+      "nasa_mean": 16.57720947265625
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 18.170047760009766,
+      "mae": 14.475067138671875,
+      "nasa_mean": 4.730885982513428
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 18.430363470763357,
+      "mae": 13.555557688686092,
+      "nasa_mean": 11.910223537676831
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 9.114432950349508,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 22.24380828086659,
+      "mae": 17.340532975691126,
+      "nasa_mean": 16.90327152468326
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 20.556705474853516,
+      "mae": 16.795066833496094,
+      "nasa_mean": 12.072441101074219
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 21.25092315673828,
+      "mae": 16.96925926208496,
+      "nasa_mean": 14.69348430633545
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 24.023534774780273,
+      "mae": 19.521791458129883,
+      "nasa_mean": 21.128503799438477
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 21.250922686660296,
+      "mae": 16.969260864257812,
+      "nasa_mean": 14.693483604738804
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 13.486408022279523,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 16.506854834737815,
+      "mae": 11.55030174431868,
+      "nasa_mean": 10.244850360749034
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 20.37543296813965,
+      "mae": 14.711994171142578,
+      "nasa_mean": 17.4930419921875
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 20.202810287475586,
+      "mae": 14.077757835388184,
+      "nasa_mean": 19.97247886657715
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 18.347354888916016,
+      "mae": 13.775930404663086,
+      "nasa_mean": 9.789139747619629
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 19.061627923119175,
+      "mae": 13.692180288627048,
+      "nasa_mean": 13.088347067926591
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 13.370578631303898,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 16.334316967592155,
+      "mae": 12.074009240061962,
+      "nasa_mean": 8.605102559489112
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 18.547809600830078,
+      "mae": 13.552123069763184,
+      "nasa_mean": 11.443127632141113
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 19.097965240478516,
+      "mae": 14.3375244140625,
+      "nasa_mean": 13.857461929321289
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 17.630268096923828,
+      "mae": 13.814109802246094,
+      "nasa_mean": 6.447948455810547
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 18.547809489640336,
+      "mae": 13.55212459564209,
+      "nasa_mean": 11.443126521557488
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 11.927864960990933,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 20.298543812279718,
+      "mae": 15.380116755899731,
+      "nasa_mean": 14.604428543738354
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 25.082128524780273,
+      "mae": 19.402591705322266,
+      "nasa_mean": 48.259029388427734
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 22.778011322021484,
+      "mae": 17.594884872436523,
+      "nasa_mean": 19.441457748413086
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 24.0231990814209,
+      "mae": 18.46015739440918,
+      "nasa_mean": 30.869487762451172
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 22.778011322021484,
+      "mae": 17.594884872436523,
+      "nasa_mean": 19.441457748413086
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 15.303801584169062,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 49.717312870126555,
+      "mae": 38.96407412450795,
+      "nasa_mean": 406.86614118156183
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 27.7440128326416,
+      "mae": 21.273889541625977,
+      "nasa_mean": 94.69233703613281
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 26.661359786987305,
+      "mae": 19.969379425048828,
+      "nasa_mean": 39.64003372192383
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 35.52397537231445,
+      "mae": 28.180522918701172,
+      "nasa_mean": 362.49810791015625
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 26.661359786987305,
+      "mae": 19.969379425048828,
+      "nasa_mean": 39.64003372192383
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 16.814467564657065,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 30.248375695514117,
+      "mae": 22.580375512290015,
+      "nasa_mean": 185.07593154350903
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 35.59414291381836,
+      "mae": 27.771121978759766,
+      "nasa_mean": 598.0480346679688
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 43.9307861328125,
+      "mae": 33.42781066894531,
+      "nasa_mean": 2347.222900390625
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 69.43487548828125,
+      "mae": 49.606998443603516,
+      "nasa_mean": 8051699200.0
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 35.59414291381836,
+      "mae": 27.771121978759766,
+      "nasa_mean": 598.0480346679688
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 14.638718620772554,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 23.74938502602016,
+      "mae": 17.570918237123966,
+      "nasa_mean": 32.290678094802125
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 26.07956314086914,
+      "mae": 20.203927993774414,
+      "nasa_mean": 52.29703140258789
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 24.445594787597656,
+      "mae": 19.2425537109375,
+      "nasa_mean": 34.92783737182617
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 24.358783721923828,
+      "mae": 19.174320220947266,
+      "nasa_mean": 24.89255714416504
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 24.445594787597656,
+      "mae": 19.2425537109375,
+      "nasa_mean": 34.92783737182617
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 17.616197277938735,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 20.467414926162675,
+      "mae": 15.483118589952326,
+      "nasa_mean": 15.011965262345516
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 65.92849731445312,
+      "mae": 55.98226547241211,
+      "nasa_mean": 637.2565307617188
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 79.80903625488281,
+      "mae": 70.18769073486328,
+      "nasa_mean": 2301.68798828125
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 70.8817367553711,
+      "mae": 60.86917495727539,
+      "nasa_mean": 989.7839965820312
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 79.80903625488281,
+      "mae": 70.18769073486328,
+      "nasa_mean": 2301.68798828125
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 17.907981661399674,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 21.256660510282238,
+      "mae": 16.18410049596708,
+      "nasa_mean": 11.639163562326434
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 25.17967414855957,
+      "mae": 19.212890625,
+      "nasa_mean": 41.35423278808594
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 25.18792724609375,
+      "mae": 19.516307830810547,
+      "nasa_mean": 45.5855827331543
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 23.516555786132812,
+      "mae": 18.078649520874023,
+      "nasa_mean": 26.08770751953125
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 23.285617303184853,
+      "mae": 17.608602114668173,
+      "nasa_mean": 27.83758890829248
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 15.098585225932364,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 52.71450954830486,
+      "mae": 42.70873029213891,
+      "nasa_mean": 588.0373503226737
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 27.587608337402344,
+      "mae": 20.973438262939453,
+      "nasa_mean": 62.48506164550781
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 28.380813598632812,
+      "mae": 21.645397186279297,
+      "nasa_mean": 68.26488494873047
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 35.579872131347656,
+      "mae": 28.98445701599121,
+      "nasa_mean": 114.17317199707031
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 40.25703808332716,
+      "mae": 30.158118141346012,
+      "nasa_mean": 303.02787319376677
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 17.819812779090615,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 31.717575410861944,
+      "mae": 23.724248045074894,
+      "nasa_mean": 193.99372042270727
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 38.832645416259766,
+      "mae": 29.650609970092773,
+      "nasa_mean": 817.6614379882812
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 39.65031051635742,
+      "mae": 30.192371368408203,
+      "nasa_mean": 1068.92041015625
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 67.26765441894531,
+      "mae": 48.31584548950195,
+      "nasa_mean": 2056971776.0
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 38.83264434755277,
+      "mae": 29.650608339617328,
+      "nasa_mean": 817.6614032299968
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 15.910765798899341,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 24.59876846143635,
+      "mae": 18.31214583274222,
+      "nasa_mean": 45.61399466046621
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 26.742353439331055,
+      "mae": 20.41010284423828,
+      "nasa_mean": 74.10002136230469
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 26.82274055480957,
+      "mae": 20.216012954711914,
+      "nasa_mean": 64.10438537597656
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 24.106870651245117,
+      "mae": 19.151288986206055,
+      "nasa_mean": 24.154800415039062
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 26.148053151830474,
+      "mae": 19.996042867047482,
+      "nasa_mean": 46.59268956853095
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 16.918998493111967,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 22.00698557684183,
+      "mae": 16.843259230543687,
+      "nasa_mean": 11.254375608166946
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 82.28783416748047,
+      "mae": 71.8453598022461,
+      "nasa_mean": 2839.1123046875
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 77.9050521850586,
+      "mae": 68.32464599609375,
+      "nasa_mean": 1908.4744873046875
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 49.38376235961914,
+      "mae": 40.145931243896484,
+      "nasa_mean": 144.88038635253906
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 77.12540870346137,
+      "mae": 66.74438356957423,
+      "nasa_mean": 1997.6409335548299
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 19.03794274618101,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 20.09288527145613,
+      "mae": 15.032746845280638,
+      "nasa_mean": 12.868364757218483
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 23.47381591796875,
+      "mae": 18.062692642211914,
+      "nasa_mean": 32.6840705871582
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 24.90567970275879,
+      "mae": 19.109861373901367,
+      "nasa_mean": 41.80278015136719
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 23.694751739501953,
+      "mae": 18.276844024658203,
+      "nasa_mean": 27.48909568786621
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 21.730186721665984,
+      "mae": 16.384005274735813,
+      "nasa_mean": 22.60208155688789
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 15.316766599417711,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 49.11763441564423,
+      "mae": 39.722510202970554,
+      "nasa_mean": 493.1433302015218
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 25.099912643432617,
+      "mae": 18.85955810546875,
+      "nasa_mean": 64.85271453857422
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 26.077472686767578,
+      "mae": 20.038705825805664,
+      "nasa_mean": 50.57118606567383
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 33.47737503051758,
+      "mae": 26.74374771118164,
+      "nasa_mean": 146.40879821777344
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 41.95864612226404,
+      "mae": 32.10064495021024,
+      "nasa_mean": 360.17342748919503
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 16.808185221362027,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 30.951167758502923,
+      "mae": 22.853664521301692,
+      "nasa_mean": 235.7791784353295
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 37.725135803222656,
+      "mae": 28.814027786254883,
+      "nasa_mean": 952.3191528320312
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 36.406986236572266,
+      "mae": 28.08574867248535,
+      "nasa_mean": 1019.4110107421875
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 61.17472839355469,
+      "mae": 45.65590286254883,
+      "nasa_mean": 13316050.0
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 36.40698896511004,
+      "mae": 28.085748749394572,
+      "nasa_mean": 1019.4109758609828
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 15.463073053050456,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 23.950952432508828,
+      "mae": 17.658026436385846,
+      "nasa_mean": 35.52378625050615
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 25.209102630615234,
+      "mae": 19.833852767944336,
+      "nasa_mean": 39.6175422668457
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "short",
+      "method": "gru",
+      "rmse": 26.42568016052246,
+      "mae": 20.54549789428711,
+      "nasa_mean": 59.865604400634766
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 23.789989471435547,
+      "mae": 18.87021255493164,
+      "nasa_mean": 24.169654846191406
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 24.793430533487758,
+      "mae": 18.802081855788533,
+      "nasa_mean": 35.82217096945082
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 17.17646859040646,
+      "mae": NaN,
+      "nasa_mean": NaN
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 20.26680604306063,
+      "mae": 15.4156623631618,
+      "nasa_mean": 11.924574876073741
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 75.31405639648438,
+      "mae": 65.50364685058594,
+      "nasa_mean": 1459.2239990234375
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 50.151851654052734,
+      "mae": 41.29345703125,
+      "nasa_mean": 166.42701721191406
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 65.33159637451172,
+      "mae": 55.21629333496094,
+      "nasa_mean": 560.646484375
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 46.505190139329365,
+      "mae": 32.13779595188197,
+      "nasa_mean": 546.2635479566774
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 16.536591281145167,
+      "mae": NaN,
+      "nasa_mean": NaN
+    }
+  ],
+  "summary": [
+    {
+      "dataset": "FD001",
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 15.917335192362467,
+      "rmse_sd": 0.8373758793117616,
+      "mae": 11.417352676391602,
+      "nasa_mean": 6.368625958760579,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 15.45218841161514,
+      "rmse_sd": 0.6684118028417008,
+      "mae": 11.203788091595984,
+      "nasa_mean": 5.351912805210635,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 16.22233486175537,
+      "rmse_sd": 0.9802012674593691,
+      "mae": 11.425907770792643,
+      "nasa_mean": 6.416825453440349,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 15.432103050908822,
+      "rmse_sd": 0.4955734663789191,
+      "mae": 11.033372340642217,
+      "nasa_mean": 4.986686929813881,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 11.315251381935767,
+      "rmse_sd": 0.11612495501427712,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 15.844388008117676,
+      "rmse_sd": 0.09417850101328476,
+      "mae": 11.249053637186686,
+      "nasa_mean": 6.086429754892985,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 19.29034360249837,
+      "rmse_sd": 0.8237840597712325,
+      "mae": 15.857551574707031,
+      "nasa_mean": 7.811667124430339,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 21.05932781610987,
+      "rmse_sd": 0.18840319002822198,
+      "mae": 17.14812830748914,
+      "nasa_mean": 10.910776478540825,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 18.8787899017334,
+      "rmse_sd": 1.5293612306049709,
+      "mae": 15.090775807698568,
+      "nasa_mean": 16.317943890889484,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 18.474781270198758,
+      "rmse_sd": 0.6495573893538018,
+      "mae": 15.14697395324707,
+      "nasa_mean": 6.272460671699594,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 13.11759380379141,
+      "rmse_sd": 0.4876821281016799,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 26.58600425720215,
+      "rmse_sd": 0.6328350057025558,
+      "mae": 22.262617111206055,
+      "nasa_mean": 31.676565170288086,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 16.039071718851726,
+      "rmse_sd": 0.7932550572933075,
+      "mae": 11.412477493286133,
+      "nasa_mean": 6.645897388458252,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 20.39644572210779,
+      "rmse_sd": 2.3534022082416834,
+      "mae": 15.594047367590244,
+      "nasa_mean": 5.941453812162371,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 16.333832105000813,
+      "rmse_sd": 1.0459240614347036,
+      "mae": 11.3978271484375,
+      "nasa_mean": 6.6893846193949384,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 15.970310950280387,
+      "rmse_sd": 0.8172015038417029,
+      "mae": 11.25979442193165,
+      "nasa_mean": 5.391688732266627,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 9.814592638156414,
+      "rmse_sd": 0.35966632210573923,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 15.636815706888834,
+      "rmse_sd": 0.2588912746576943,
+      "mae": 11.238219261169434,
+      "nasa_mean": 4.798211415608724,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 18.870997111002605,
+      "rmse_sd": 1.5592548386814402,
+      "mae": 13.963722229003906,
+      "nasa_mean": 10.688939571380615,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 15.149542083658732,
+      "rmse_sd": 0.6851596317108826,
+      "mae": 11.157205923410473,
+      "nasa_mean": 4.628671696771107,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 21.757837931315105,
+      "rmse_sd": 2.790243808139175,
+      "mae": 16.57016372680664,
+      "nasa_mean": 21.91001605987549,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 21.206040021986215,
+      "rmse_sd": 3.4390128129705015,
+      "mae": 16.223357162475583,
+      "nasa_mean": 18.68238181203029,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 10.980785843704036,
+      "rmse_sd": 1.1646745931567846,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 16.88140106201172,
+      "rmse_sd": 1.4563119497061783,
+      "mae": 12.377323150634766,
+      "nasa_mean": 7.422903060913086,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "short",
+      "method": "gru",
+      "rmse": 19.62838872273763,
+      "rmse_sd": 0.24889100935924524,
+      "mae": 14.266801516215006,
+      "nasa_mean": 18.10523732503255,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 19.02314837659949,
+      "rmse_sd": 0.17147891688054753,
+      "mae": 14.397306104533314,
+      "nasa_mean": 9.63778424449579,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 20.232210159301758,
+      "rmse_sd": 1.1378410233446719,
+      "mae": 14.708760897318522,
+      "nasa_mean": 31.145397822062176,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 19.386568822885817,
+      "rmse_sd": 0.3145419270041372,
+      "mae": 14.827192922319583,
+      "nasa_mean": 16.171159722646518,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 14.117538911946093,
+      "rmse_sd": 0.3553366577355593,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD001",
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 20.283667882283527,
+      "rmse_sd": 0.5478684698952234,
+      "mae": 14.952934265136719,
+      "nasa_mean": 23.8850835164388,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 19.93853759765625,
+      "rmse_sd": 0.25226555892320557,
+      "mae": 15.659170468648275,
+      "nasa_mean": 8.77908452351888,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 18.674686483333975,
+      "rmse_sd": 0.3960974696464637,
+      "mae": 14.537889220613428,
+      "nasa_mean": 9.641613714882666,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 20.236108144124348,
+      "rmse_sd": 0.808979688029552,
+      "mae": 15.81567096710205,
+      "nasa_mean": 9.477655728658041,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 19.38902982076009,
+      "rmse_sd": 0.34301239140166584,
+      "mae": 15.38981564839681,
+      "nasa_mean": 7.859498341878255,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 13.408922595610042,
+      "rmse_sd": 0.38290248831474427,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 18.971115112304688,
+      "rmse_sd": 0.1617711655202146,
+      "mae": 14.863349914550781,
+      "nasa_mean": 7.798676331837972,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 31.849768956502277,
+      "rmse_sd": 2.6116370101033923,
+      "mae": 25.074261983235676,
+      "nasa_mean": 100.86207580566406,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 26.351307003648117,
+      "rmse_sd": 0.337701096649363,
+      "mae": 20.98833121930115,
+      "nasa_mean": 48.82872134190698,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 29.534006118774414,
+      "rmse_sd": 0.9858363109285487,
+      "mae": 23.72052764892578,
+      "nasa_mean": 70.05187479654948,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 28.10914357503255,
+      "rmse_sd": 1.2510278657480767,
+      "mae": 22.48961130777995,
+      "nasa_mean": 61.57496643066406,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 14.701908479804482,
+      "rmse_sd": 1.272646267006532,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 57.68443044026693,
+      "rmse_sd": 6.780858767111498,
+      "mae": 45.839926401774086,
+      "nasa_mean": 559800.091796875,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 23.14043935139974,
+      "rmse_sd": 0.17069945395731248,
+      "mae": 17.51189931233724,
+      "nasa_mean": 17.599838892618816,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 46.173653156394494,
+      "rmse_sd": 2.459377639405281,
+      "mae": 36.88718653274073,
+      "nasa_mean": 332.7071256814199,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 22.522735595703125,
+      "rmse_sd": 0.6811778122130647,
+      "mae": 17.124520619710285,
+      "nasa_mean": 16.254576365152996,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 28.236398696899414,
+      "rmse_sd": 3.24500161410073,
+      "mae": 21.174960454305012,
+      "nasa_mean": 103.17683792114258,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 15.226723042632274,
+      "rmse_sd": 0.15144093293008828,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 34.939517974853516,
+      "rmse_sd": 0.4490876245343982,
+      "mae": 27.46637789408366,
+      "nasa_mean": 1581.4322001139324,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 41.992621103922524,
+      "rmse_sd": 12.812293803596795,
+      "mae": 34.77492141723633,
+      "nasa_mean": 102.83376630147298,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 19.248878173323856,
+      "rmse_sd": 0.7848589968817673,
+      "mae": 15.070186935330845,
+      "nasa_mean": 10.276357555845953,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 41.72597630818685,
+      "rmse_sd": 26.877421597447167,
+      "mae": 35.102423350016274,
+      "nasa_mean": 424.19892438252765,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 32.686187744140625,
+      "rmse_sd": 7.814381852283183,
+      "mae": 25.24108950297038,
+      "nasa_mean": 68.25373649597168,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 13.69181611910939,
+      "rmse_sd": 1.0359064882865738,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 55.88716125488281,
+      "rmse_sd": 17.974720770533533,
+      "mae": 48.05339113871256,
+      "nasa_mean": 531.8442446390787,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "short",
+      "method": "gru",
+      "rmse": 22.746814727783203,
+      "rmse_sd": 0.3461377213162981,
+      "mae": 18.323191960652668,
+      "nasa_mean": 23.107472101847332,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 21.210040232212265,
+      "rmse_sd": 0.42009208038360885,
+      "mae": 16.42456154805929,
+      "nasa_mean": 24.505218924268746,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 23.114516576131184,
+      "rmse_sd": 0.7160033283365215,
+      "mae": 18.503485361735027,
+      "nasa_mean": 28.926129659016926,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 22.261643091837566,
+      "rmse_sd": 0.4907424513551709,
+      "mae": 17.566521326700848,
+      "nasa_mean": 22.98886553446452,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 15.84257491381337,
+      "rmse_sd": 0.1477695923682032,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD002",
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 21.422566731770832,
+      "rmse_sd": 0.19864985066551702,
+      "mae": 16.967207590738933,
+      "nasa_mean": 19.528065999348957,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 19.084781646728516,
+      "rmse_sd": 0.6042861458147616,
+      "mae": 14.141619364420572,
+      "nasa_mean": 14.85108757019043,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 16.526907640791194,
+      "rmse_sd": 0.5474119209304866,
+      "mae": 12.037822903049111,
+      "nasa_mean": 10.49323880906834,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 18.508357365926106,
+      "rmse_sd": 0.4111638538728331,
+      "mae": 13.49139436086019,
+      "nasa_mean": 13.774795214335123,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 17.819821323204163,
+      "rmse_sd": 0.4809957296937495,
+      "mae": 13.0087719543452,
+      "nasa_mean": 12.985247029487645,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 11.992027769849829,
+      "rmse_sd": 0.1795009483041214,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 17.45541508992513,
+      "rmse_sd": 0.1831377905425321,
+      "mae": 13.845485051472982,
+      "nasa_mean": 6.277157624562581,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 20.864100138346355,
+      "rmse_sd": 0.350894731812642,
+      "mae": 16.655518849690754,
+      "nasa_mean": 13.575730323791504,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 22.49595277470142,
+      "rmse_sd": 0.6058422938500256,
+      "mae": 17.53769544545971,
+      "nasa_mean": 17.97585628308742,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 21.04500961303711,
+      "rmse_sd": 0.5258191290131609,
+      "mae": 16.927139282226562,
+      "nasa_mean": 14.356530825297037,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 21.000897644931005,
+      "rmse_sd": 0.2388318936030029,
+      "mae": 16.725626881917318,
+      "nasa_mean": 14.4773175842523,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 14.340395166249115,
+      "rmse_sd": 0.7465167048906862,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 23.596201578776043,
+      "rmse_sd": 0.6500821409044504,
+      "mae": 19.009259541829426,
+      "nasa_mean": 20.986061731974285,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 19.14501444498698,
+      "rmse_sd": 0.544706528556123,
+      "mae": 14.138360023498535,
+      "nasa_mean": 15.185665766398111,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 21.66146666451644,
+      "rmse_sd": 0.6878651519741241,
+      "mae": 16.459964967025766,
+      "nasa_mean": 8.446980793909722,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 18.469292322794598,
+      "rmse_sd": 0.4489613634828622,
+      "mae": 13.447727839152018,
+      "nasa_mean": 13.86127789815267,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 19.69722478147867,
+      "rmse_sd": 1.8481156760607602,
+      "mae": 14.376037702794896,
+      "nasa_mean": 14.333154237319649,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 9.587669996058427,
+      "rmse_sd": 0.5432135462075848,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 18.40177853902181,
+      "rmse_sd": 0.6905818209378741,
+      "mae": 14.610432624816895,
+      "nasa_mean": 5.138724009195964,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 19.009048461914062,
+      "rmse_sd": 0.08255910303733409,
+      "mae": 14.14862092336019,
+      "nasa_mean": 14.528504053751627,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 16.274781226280194,
+      "rmse_sd": 0.38094143484465576,
+      "mae": 11.928243280577798,
+      "nasa_mean": 9.905656046841326,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 20.181840896606445,
+      "rmse_sd": 1.5817460390255937,
+      "mae": 14.669251441955566,
+      "nasa_mean": 17.444459597269695,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 19.278120718657267,
+      "rmse_sd": 0.9061484738620215,
+      "mae": 14.076354293823243,
+      "nasa_mean": 15.306822223562422,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 11.063599647759558,
+      "rmse_sd": 1.6929616207261708,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 17.40477116902669,
+      "rmse_sd": 0.2828508078889351,
+      "mae": 13.802311579386393,
+      "nasa_mean": 5.61540683110555,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "short",
+      "method": "gru",
+      "rmse": 20.22829755147298,
+      "rmse_sd": 0.0879973346225528,
+      "mae": 14.231042861938477,
+      "nasa_mean": 16.767221450805664,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 16.103012139491653,
+      "rmse_sd": 0.45827904305184686,
+      "mae": 11.239960519829632,
+      "nasa_mean": 8.582689401576785,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 20.316958745320637,
+      "rmse_sd": 0.4288843873882695,
+      "mae": 14.2532958984375,
+      "nasa_mean": 18.31695810953776,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 18.86732915236685,
+      "rmse_sd": 0.1740899472054301,
+      "mae": 13.30693652495865,
+      "nasa_mean": 11.971574107252055,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 13.11688340975389,
+      "rmse_sd": 0.27149418710001855,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD003",
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 18.630085627237957,
+      "rmse_sd": 0.41501825905622297,
+      "mae": 14.132027626037598,
+      "nasa_mean": 9.899000485738119,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "clean",
+      "method": "gru",
+      "rmse": 24.290539423624676,
+      "rmse_sd": 1.317467974007022,
+      "mae": 18.74035135904948,
+      "nasa_mean": 35.60994021097819,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 20.54936319800603,
+      "rmse_sd": 0.6211086658695754,
+      "mae": 15.532321365715816,
+      "nasa_mean": 13.037318954427755,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "clean",
+      "method": "lstm",
+      "rmse": 24.5785395304362,
+      "rmse_sd": 0.9579611067976456,
+      "mae": 18.892724990844727,
+      "nasa_mean": 40.765777587890625,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 22.59793844895744,
+      "rmse_sd": 0.7931965413383909,
+      "mae": 17.195830753946836,
+      "nasa_mean": 23.293709404531153,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "clean",
+      "method": "oracle",
+      "rmse": 15.239717803173045,
+      "rmse_sd": 0.12239618529205536,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "clean",
+      "method": "pht_proxy",
+      "rmse": 23.744835535685223,
+      "rmse_sd": 0.25700806824920513,
+      "mae": 18.271883646647137,
+      "nasa_mean": 28.14876365661621,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "missing",
+      "method": "gru",
+      "rmse": 39.99602762858073,
+      "rmse_sd": 3.773795365534431,
+      "mae": 30.56864356994629,
+      "nasa_mean": 1478.5181070963542,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 30.972372954959663,
+      "rmse_sd": 0.7348293653373622,
+      "mae": 23.052762692888866,
+      "nasa_mean": 204.9496101338486,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "missing",
+      "method": "lstm",
+      "rmse": 37.38397471110026,
+      "rmse_sd": 1.645985353113272,
+      "mae": 28.74525324503581,
+      "nasa_mean": 789.3428751627604,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 36.94459207549372,
+      "rmse_sd": 1.6848548045145084,
+      "mae": 28.502493022590556,
+      "nasa_mean": 811.7068045863161,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "missing",
+      "method": "oracle",
+      "rmse": 15.337519157574116,
+      "rmse_sd": 0.6452509909694388,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "missing",
+      "method": "pht_proxy",
+      "rmse": 65.95908610026042,
+      "rmse_sd": 4.282729362232605,
+      "mae": 47.8595822652181,
+      "nasa_mean": 3373995675.3333335,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "noisy",
+      "method": "gru",
+      "rmse": 27.03988202412923,
+      "rmse_sd": 1.1974156137600005,
+      "mae": 20.55116081237793,
+      "nasa_mean": 52.82536824544271,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 50.51648561135855,
+      "rmse_sd": 1.9270146555577354,
+      "mae": 40.4651048732058,
+      "nasa_mean": 496.01560723525245,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "noisy",
+      "method": "lstm",
+      "rmse": 26.810511271158855,
+      "rmse_sd": 1.4834845265175256,
+      "mae": 20.368961970011394,
+      "nasa_mean": 74.01003774007161,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 36.29234799752617,
+      "rmse_sd": 8.383961946072848,
+      "mae": 27.40938083886836,
+      "nasa_mean": 234.28044480162853,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "noisy",
+      "method": "oracle",
+      "rmse": 17.147488521703234,
+      "rmse_sd": 0.582258359547493,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "noisy",
+      "method": "pht_proxy",
+      "rmse": 34.86040751139323,
+      "rmse_sd": 1.198067295390954,
+      "mae": 27.969575881958008,
+      "nasa_mean": 207.693359375,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "opshift",
+      "method": "gru",
+      "rmse": 69.28864669799805,
+      "rmse_sd": 16.600270547494503,
+      "mae": 59.935264587402344,
+      "nasa_mean": 1458.8631642659504,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 20.913735515355047,
+      "rmse_sd": 0.9520807495693357,
+      "mae": 15.914013394552605,
+      "nasa_mean": 12.730305248862066,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "opshift",
+      "method": "lstm",
+      "rmse": 74.51012929280598,
+      "rmse_sd": 8.209244767865446,
+      "mae": 64.44375737508138,
+      "nasa_mean": 1645.1976114908855,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 67.81321169922451,
+      "rmse_sd": 18.502008034437903,
+      "mae": 56.356623418773154,
+      "nasa_mean": 1615.1974899309191,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "opshift",
+      "method": "oracle",
+      "rmse": 17.827505229575284,
+      "rmse_sd": 1.2526161143657015,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "opshift",
+      "method": "pht_proxy",
+      "rmse": 61.86569849650065,
+      "rmse_sd": 11.160199902138979,
+      "mae": 52.07713317871094,
+      "nasa_mean": 565.1036224365234,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "short",
+      "method": "gru",
+      "rmse": 25.89800516764323,
+      "rmse_sd": 1.2733955289798815,
+      "mae": 20.001354853312176,
+      "nasa_mean": 52.9659423828125,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 24.099701973321782,
+      "rmse_sd": 0.44379936289825805,
+      "mae": 17.847030168750678,
+      "nasa_mean": 37.809486335258164,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "short",
+      "method": "lstm",
+      "rmse": 26.010339736938477,
+      "rmse_sd": 0.7689658122086704,
+      "mae": 20.14929453531901,
+      "nasa_mean": 55.33819834391276,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 25.12902615763863,
+      "rmse_sd": 0.8994773136096768,
+      "mae": 19.346892811257838,
+      "nasa_mean": 39.11423263660265,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "short",
+      "method": "oracle",
+      "rmse": 17.237221453819057,
+      "rmse_sd": 0.35254747084697985,
+      "mae": NaN,
+      "nasa_mean": NaN,
+      "n": 3
+    },
+    {
+      "dataset": "FD004",
+      "condition": "short",
+      "method": "pht_proxy",
+      "rmse": 24.085214614868164,
+      "rmse_sd": 0.2850148465971577,
+      "mae": 19.065273920694988,
+      "nasa_mean": 24.405670801798504,
+      "n": 3
+    }
+  ],
+  "metadata": [
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "specialists": {
+        "clean": "hgb",
+        "noisy": "pht_proxy",
+        "missing": "gru",
+        "short": "gru",
+        "opshift": "gru"
+      },
+      "thresholds": {
+        "missing": 0.16666666666666669,
+        "noise": 0.5970341175794601,
+        "short": 0.8333333333333333,
+        "op": 1.3165726542472838
+      }
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "specialists": {
+        "clean": "lstm",
+        "noisy": "lstm",
+        "missing": "lstm",
+        "short": "lstm",
+        "opshift": "lstm"
+      },
+      "thresholds": {
+        "missing": 0.16666666666666669,
+        "noise": 0.5747438803315162,
+        "short": 0.8333333333333333,
+        "op": 1.3490534216165542
+      }
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "specialists": {
+        "clean": "hgb",
+        "noisy": "gru",
+        "missing": "gru",
+        "short": "lstm",
+        "opshift": "lstm"
+      },
+      "thresholds": {
+        "missing": 0.16666666666666669,
+        "noise": 0.5676088586449624,
+        "short": 0.8333333333333333,
+        "op": 1.2928969085216517
+      }
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "specialists": {
+        "clean": "pht_proxy",
+        "noisy": "gru",
+        "missing": "lstm",
+        "short": "pht_proxy",
+        "opshift": "lstm"
+      },
+      "thresholds": {
+        "missing": 0.125,
+        "noise": 1.051798729598522,
+        "short": 0.8333333333333333,
+        "op": 1.5702316239476204
+      }
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "specialists": {
+        "clean": "pht_proxy",
+        "noisy": "gru",
+        "missing": "hgb",
+        "short": "pht_proxy",
+        "opshift": "hgb"
+      },
+      "thresholds": {
+        "missing": 0.125,
+        "noise": 1.068637454509735,
+        "short": 0.8333333333333333,
+        "op": 1.572621601819992
+      }
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "specialists": {
+        "clean": "pht_proxy",
+        "noisy": "lstm",
+        "missing": "gru",
+        "short": "lstm",
+        "opshift": "lstm"
+      },
+      "thresholds": {
+        "missing": 0.125,
+        "noise": 1.055500227212906,
+        "short": 0.8333333333333333,
+        "op": 1.5707703530788422
+      }
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "specialists": {
+        "clean": "hgb",
+        "noisy": "gru",
+        "missing": "gru",
+        "short": "gru",
+        "opshift": "gru"
+      },
+      "thresholds": {
+        "missing": 0.15789473684210525,
+        "noise": 0.43294620513916016,
+        "short": 0.8333333333333333,
+        "op": 1.2846165150403976
+      }
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "specialists": {
+        "clean": "hgb",
+        "noisy": "lstm",
+        "missing": "lstm",
+        "short": "lstm",
+        "opshift": "lstm"
+      },
+      "thresholds": {
+        "missing": 0.15789473684210525,
+        "noise": 0.5184520110487938,
+        "short": 0.8333333333333333,
+        "op": 1.2847111970186234
+      }
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "specialists": {
+        "clean": "hgb",
+        "noisy": "lstm",
+        "missing": "gru",
+        "short": "lstm",
+        "opshift": "lstm"
+      },
+      "thresholds": {
+        "missing": 0.15789473684210525,
+        "noise": 0.44217008352279663,
+        "short": 0.8333333333333333,
+        "op": 1.2783055305480957
+      }
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "specialists": {
+        "clean": "gru",
+        "noisy": "gru",
+        "missing": "lstm",
+        "short": "gru",
+        "opshift": "gru"
+      },
+      "thresholds": {
+        "missing": 0.125,
+        "noise": 1.0655234858393667,
+        "short": 0.8333333333333333,
+        "op": 1.5686803951859474
+      }
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "specialists": {
+        "clean": "hgb",
+        "noisy": "lstm",
+        "missing": "lstm",
+        "short": "hgb",
+        "opshift": "gru"
+      },
+      "thresholds": {
+        "missing": 0.125,
+        "noise": 1.0620979100465775,
+        "short": 0.8333333333333333,
+        "op": 1.5676685869693756
+      }
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "specialists": {
+        "clean": "hgb",
+        "noisy": "lstm",
+        "missing": "gru",
+        "short": "hgb",
+        "opshift": "hgb"
+      },
+      "thresholds": {
+        "missing": 0.125,
+        "noise": 1.0660781309008598,
+        "short": 0.8333333333333333,
+        "op": 1.5692322626709938
+      }
+    }
+  ]
+}

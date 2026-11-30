@@ -1,0 +1,48 @@
+name: v12 C-MAPSS multiseed
+on:
+  push:
+    branches: [experiment/v0.12.0-bottleneck-fixes]
+    paths:
+      - scripts/v12/run_cmapss_multiseed.py
+      - .github/workflows/v12-cmapss-multiseed.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: pip install numpy pandas scikit-learn
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Patch pandas dtype compatibility
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('scripts/v12/run_cmapss_multiseed.py')
+          s=p.read_text()
+          old="def transform(df,f,sc):\n    x=df.copy();x.loc[:,f]=sc.transform(x[f].astype(float));return x"
+          new="def transform(df,f,sc):\n    x=df.copy(); x[f]=x[f].astype(float); x.loc[:,f]=sc.transform(x[f]); return x"
+          if old not in s:
+              raise SystemExit('transform patch target not found')
+          p.write_text(s.replace(old,new))
+          PY
+      - name: Run benchmark
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p selected_results/v12
+          python scripts/v12/run_cmapss_multiseed.py 2>&1 | tee selected_results/v12/cmapss_multiseed.log
+      - name: Commit result
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -f selected_results/v12/cmapss_multiseed.log selected_results/v12/cmapss_multiseed.json
+          git diff --cached --quiet || git commit -m "Record v12 C-MAPSS multiseed result"
+          git push
