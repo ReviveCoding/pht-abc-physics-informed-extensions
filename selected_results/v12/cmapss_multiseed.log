@@ -1,0 +1,43 @@
+FD001 1201
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2860, in _setitem_single_column
+    self.obj._mgr.column_setitem(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/internals/managers.py", line 1566, in column_setitem
+    col_mgr.setitem_inplace(idx, value)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/internals/managers.py", line 2278, in setitem_inplace
+    value = np_can_hold_element(arr.dtype, value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/dtypes/cast.py", line 1753, in np_can_hold_element
+    raise LossySetitemError
+pandas.errors.LossySetitemError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 178, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 175, in main
+    print(fd,seed,flush=True);r,m=run_one(root,fd,seed);allrows+=r;meta.append(m)
+                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 164, in run_one
+    seed_all(seed);tr,te,rul=read_subset(root,fd);f,sc,preds,spec,th,ten=fit_models(tr,te,rul,fd,seed);rows=[]
+                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 136, in fit_models
+    train_u,dev_u=split_units(tr,seed+int(fd[-1]));f,sc=prep(tr,train_u);trn=transform(tr,f,sc);ten=transform(te,f,sc)
+                                                                             ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 46, in transform
+    x=df.copy();x.loc[:,f]=sc.transform(x[f].astype(float));return x
+                ~~~~~^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 1010, in __setitem__
+    iloc._setitem_with_indexer(indexer, value, self.name)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2651, in _setitem_with_indexer
+    self._setitem_with_indexer_split_path(indexer, value, name)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2689, in _setitem_with_indexer_split_path
+    self._setitem_with_indexer_2d_value(indexer, value)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2775, in _setitem_with_indexer_2d_value
+    self._setitem_single_column(loc, value_col, pi)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2879, in _setitem_single_column
+    raise TypeError(
+TypeError: Invalid value '[-0.83174483 -0.83174483 -2.14147174 ...  3.0974359   1.13284554
+  1.78770899]' for dtype 'int64'
