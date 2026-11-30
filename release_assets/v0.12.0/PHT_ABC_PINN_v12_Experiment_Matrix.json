@@ -1,0 +1,65 @@
+{
+  "release": "0.12.0",
+  "experiments": [
+    {
+      "id": 1,
+      "name": "PHT multi-axis failure-mode gate",
+      "status": "completed",
+      "primary": "macro RMSE, unsafe switch rate, OOD shield"
+    },
+    {
+      "id": 2,
+      "name": "C-MAPSS multi-seed and faithful PHT reproduction",
+      "status": "architecture_scaffold_completed_training_data_gated",
+      "primary": "faithful three-stage PHT contracts completed; multi-seed C-MAPSS training gated"
+    },
+    {
+      "id": 3,
+      "name": "ABC NMS influence-graph applicability selector",
+      "status": "completed",
+      "primary": "leave-one-shift-family-out NMS scene loss"
+    },
+    {
+      "id": 4,
+      "name": "Metric-depth hierarchical outer calibration",
+      "status": "completed",
+      "primary": "coverage-area trade-off"
+    },
+    {
+      "id": 5,
+      "name": "PDE pre-solve cost/certification router",
+      "status": "completed",
+      "primary": "certified wall time versus cold and oracle"
+    },
+    {
+      "id": 6,
+      "name": "PDE certificate-reachability fallback",
+      "status": "completed",
+      "primary": "uncertified after fallback and bound violations"
+    },
+    {
+      "id": 7,
+      "name": "UQ richer observation-action benchmark",
+      "status": "completed",
+      "primary": "success, validity, and cost"
+    },
+    {
+      "id": 8,
+      "name": "BDD100K sequence benchmark",
+      "status": "gated_no_approved_data",
+      "primary": "sequence NMS and coverage"
+    },
+    {
+      "id": 9,
+      "name": "v1-v12 regression and reproducibility audit",
+      "status": "completed",
+      "primary": "229 tests, manifest, clean clone"
+    },
+    {
+      "id": 10,
+      "name": "Private GitHub release checkpoint",
+      "status": "release_branch_prepared_asset_upload_pending",
+      "primary": "private release branch, corrected docs, and verified archive checksums"
+    }
+  ]
+}
