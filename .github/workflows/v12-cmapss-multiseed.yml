@@ -1,0 +1,29 @@
+name: v12 C-MAPSS multiseed
+on:
+  push:
+    branches: [experiment/v0.12.0-bottleneck-fixes]
+    paths:
+      - scripts/v12/run_cmapss_multiseed.py
+      - .github/workflows/v12-cmapss-multiseed.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: pip install numpy pandas scikit-learn torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python scripts/v12/run_cmapss_multiseed.py
+      - name: Commit result
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add selected_results/v12/cmapss_multiseed.json
+          git diff --cached --quiet || git commit -m "Add v12 C-MAPSS multiseed result"
+          git push
