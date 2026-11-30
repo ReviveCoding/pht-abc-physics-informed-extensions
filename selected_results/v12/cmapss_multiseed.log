@@ -1,43 +1,133 @@
 FD001 1201
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2860, in _setitem_single_column
-    self.obj._mgr.column_setitem(
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/internals/managers.py", line 1566, in column_setitem
-    col_mgr.setitem_inplace(idx, value)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/internals/managers.py", line 2278, in setitem_inplace
-    value = np_can_hold_element(arr.dtype, value)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/dtypes/cast.py", line 1753, in np_can_hold_element
-    raise LossySetitemError
-pandas.errors.LossySetitemError
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 178, in <module>
-    if __name__=='__main__':main()
-                            ^^^^^^
-  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 175, in main
-    print(fd,seed,flush=True);r,m=run_one(root,fd,seed);allrows+=r;meta.append(m)
-                                  ^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 164, in run_one
-    seed_all(seed);tr,te,rul=read_subset(root,fd);f,sc,preds,spec,th,ten=fit_models(tr,te,rul,fd,seed);rows=[]
-                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 136, in fit_models
-    train_u,dev_u=split_units(tr,seed+int(fd[-1]));f,sc=prep(tr,train_u);trn=transform(tr,f,sc);ten=transform(te,f,sc)
-                                                                             ^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/pht-abc-physics-informed-extensions/pht-abc-physics-informed-extensions/scripts/v12/run_cmapss_multiseed.py", line 46, in transform
-    x=df.copy();x.loc[:,f]=sc.transform(x[f].astype(float));return x
-                ~~~~~^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 1010, in __setitem__
-    iloc._setitem_with_indexer(indexer, value, self.name)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2651, in _setitem_with_indexer
-    self._setitem_with_indexer_split_path(indexer, value, name)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2689, in _setitem_with_indexer_split_path
-    self._setitem_with_indexer_2d_value(indexer, value)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2775, in _setitem_with_indexer_2d_value
-    self._setitem_single_column(loc, value_col, pi)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexing.py", line 2879, in _setitem_single_column
-    raise TypeError(
-TypeError: Invalid value '[-0.83174483 -0.83174483 -2.14147174 ...  3.0974359   1.13284554
-  1.78770899]' for dtype 'int64'
+FD001 1202
+FD001 1203
+FD002 1201
+FD002 1202
+FD002 1203
+FD003 1201
+FD003 1202
+FD003 1203
+FD004 1201
+FD004 1202
+FD004 1203
+dataset condition          method      rmse   rmse_sd       mae    nasa_mean  n
+  FD001     clean             gru 15.917335  0.837376 11.417353 6.368626e+00  3
+  FD001     clean             hgb 15.452188  0.668412 11.203788 5.351913e+00  3
+  FD001     clean            lstm 16.222335  0.980201 11.425908 6.416825e+00  3
+  FD001     clean multi_axis_gate 15.432103  0.495573 11.033372 4.986687e+00  3
+  FD001     clean          oracle 11.315251  0.116125       NaN          NaN  3
+  FD001     clean       pht_proxy 15.844388  0.094179 11.249054 6.086430e+00  3
+  FD001   missing             gru 19.290344  0.823784 15.857552 7.811667e+00  3
+  FD001   missing             hgb 21.059328  0.188403 17.148128 1.091078e+01  3
+  FD001   missing            lstm 18.878790  1.529361 15.090776 1.631794e+01  3
+  FD001   missing multi_axis_gate 18.474781  0.649557 15.146974 6.272461e+00  3
+  FD001   missing          oracle 13.117594  0.487682       NaN          NaN  3
+  FD001   missing       pht_proxy 26.586004  0.632835 22.262617 3.167657e+01  3
+  FD001     noisy             gru 16.039072  0.793255 11.412477 6.645897e+00  3
+  FD001     noisy             hgb 20.396446  2.353402 15.594047 5.941454e+00  3
+  FD001     noisy            lstm 16.333832  1.045924 11.397827 6.689385e+00  3
+  FD001     noisy multi_axis_gate 15.970311  0.817202 11.259794 5.391689e+00  3
+  FD001     noisy          oracle  9.814593  0.359666       NaN          NaN  3
+  FD001     noisy       pht_proxy 15.636816  0.258891 11.238219 4.798211e+00  3
+  FD001   opshift             gru 18.870997  1.559255 13.963722 1.068894e+01  3
+  FD001   opshift             hgb 15.149542  0.685160 11.157206 4.628672e+00  3
+  FD001   opshift            lstm 21.757838  2.790244 16.570164 2.191002e+01  3
+  FD001   opshift multi_axis_gate 21.206040  3.439013 16.223357 1.868238e+01  3
+  FD001   opshift          oracle 10.980786  1.164675       NaN          NaN  3
+  FD001   opshift       pht_proxy 16.881401  1.456312 12.377323 7.422903e+00  3
+  FD001     short             gru 19.628389  0.248891 14.266802 1.810524e+01  3
+  FD001     short             hgb 19.023148  0.171479 14.397306 9.637784e+00  3
+  FD001     short            lstm 20.232210  1.137841 14.708761 3.114540e+01  3
+  FD001     short multi_axis_gate 19.386569  0.314542 14.827193 1.617116e+01  3
+  FD001     short          oracle 14.117539  0.355337       NaN          NaN  3
+  FD001     short       pht_proxy 20.283668  0.547868 14.952934 2.388508e+01  3
+  FD002     clean             gru 19.938538  0.252266 15.659170 8.779085e+00  3
+  FD002     clean             hgb 18.674686  0.396097 14.537889 9.641614e+00  3
+  FD002     clean            lstm 20.236108  0.808980 15.815671 9.477656e+00  3
+  FD002     clean multi_axis_gate 19.389030  0.343012 15.389816 7.859498e+00  3
+  FD002     clean          oracle 13.408923  0.382902       NaN          NaN  3
+  FD002     clean       pht_proxy 18.971115  0.161771 14.863350 7.798676e+00  3
+  FD002   missing             gru 31.849769  2.611637 25.074262 1.008621e+02  3
+  FD002   missing             hgb 26.351307  0.337701 20.988331 4.882872e+01  3
+  FD002   missing            lstm 29.534006  0.985836 23.720528 7.005187e+01  3
+  FD002   missing multi_axis_gate 28.109144  1.251028 22.489611 6.157497e+01  3
+  FD002   missing          oracle 14.701908  1.272646       NaN          NaN  3
+  FD002   missing       pht_proxy 57.684430  6.780859 45.839926 5.598001e+05  3
+  FD002     noisy             gru 23.140439  0.170699 17.511899 1.759984e+01  3
+  FD002     noisy             hgb 46.173653  2.459378 36.887187 3.327071e+02  3
+  FD002     noisy            lstm 22.522736  0.681178 17.124521 1.625458e+01  3
+  FD002     noisy multi_axis_gate 28.236399  3.245002 21.174960 1.031768e+02  3
+  FD002     noisy          oracle 15.226723  0.151441       NaN          NaN  3
+  FD002     noisy       pht_proxy 34.939518  0.449088 27.466378 1.581432e+03  3
+  FD002   opshift             gru 41.992621 12.812294 34.774921 1.028338e+02  3
+  FD002   opshift             hgb 19.248878  0.784859 15.070187 1.027636e+01  3
+  FD002   opshift            lstm 41.725976 26.877422 35.102423 4.241989e+02  3
+  FD002   opshift multi_axis_gate 32.686188  7.814382 25.241090 6.825374e+01  3
+  FD002   opshift          oracle 13.691816  1.035906       NaN          NaN  3
+  FD002   opshift       pht_proxy 55.887161 17.974721 48.053391 5.318442e+02  3
+  FD002     short             gru 22.746815  0.346138 18.323192 2.310747e+01  3
+  FD002     short             hgb 21.210040  0.420092 16.424562 2.450522e+01  3
+  FD002     short            lstm 23.114517  0.716003 18.503485 2.892613e+01  3
+  FD002     short multi_axis_gate 22.261643  0.490742 17.566521 2.298887e+01  3
+  FD002     short          oracle 15.842575  0.147770       NaN          NaN  3
+  FD002     short       pht_proxy 21.422567  0.198650 16.967208 1.952807e+01  3
+  FD003     clean             gru 19.084782  0.604286 14.141619 1.485109e+01  3
+  FD003     clean             hgb 16.526908  0.547412 12.037823 1.049324e+01  3
+  FD003     clean            lstm 18.508357  0.411164 13.491394 1.377480e+01  3
+  FD003     clean multi_axis_gate 17.819821  0.480996 13.008772 1.298525e+01  3
+  FD003     clean          oracle 11.992028  0.179501       NaN          NaN  3
+  FD003     clean       pht_proxy 17.455415  0.183138 13.845485 6.277158e+00  3
+  FD003   missing             gru 20.864100  0.350895 16.655519 1.357573e+01  3
+  FD003   missing             hgb 22.495953  0.605842 17.537695 1.797586e+01  3
+  FD003   missing            lstm 21.045010  0.525819 16.927139 1.435653e+01  3
+  FD003   missing multi_axis_gate 21.000898  0.238832 16.725627 1.447732e+01  3
+  FD003   missing          oracle 14.340395  0.746517       NaN          NaN  3
+  FD003   missing       pht_proxy 23.596202  0.650082 19.009260 2.098606e+01  3
+  FD003     noisy             gru 19.145014  0.544707 14.138360 1.518567e+01  3
+  FD003     noisy             hgb 21.661467  0.687865 16.459965 8.446981e+00  3
+  FD003     noisy            lstm 18.469292  0.448961 13.447728 1.386128e+01  3
+  FD003     noisy multi_axis_gate 19.697225  1.848116 14.376038 1.433315e+01  3
+  FD003     noisy          oracle  9.587670  0.543214       NaN          NaN  3
+  FD003     noisy       pht_proxy 18.401779  0.690582 14.610433 5.138724e+00  3
+  FD003   opshift             gru 19.009048  0.082559 14.148621 1.452850e+01  3
+  FD003   opshift             hgb 16.274781  0.380941 11.928243 9.905656e+00  3
+  FD003   opshift            lstm 20.181841  1.581746 14.669251 1.744446e+01  3
+  FD003   opshift multi_axis_gate 19.278121  0.906148 14.076354 1.530682e+01  3
+  FD003   opshift          oracle 11.063600  1.692962       NaN          NaN  3
+  FD003   opshift       pht_proxy 17.404771  0.282851 13.802312 5.615407e+00  3
+  FD003     short             gru 20.228298  0.087997 14.231043 1.676722e+01  3
+  FD003     short             hgb 16.103012  0.458279 11.239961 8.582689e+00  3
+  FD003     short            lstm 20.316959  0.428884 14.253296 1.831696e+01  3
+  FD003     short multi_axis_gate 18.867329  0.174090 13.306937 1.197157e+01  3
+  FD003     short          oracle 13.116883  0.271494       NaN          NaN  3
+  FD003     short       pht_proxy 18.630086  0.415018 14.132028 9.899000e+00  3
+  FD004     clean             gru 24.290539  1.317468 18.740351 3.560994e+01  3
+  FD004     clean             hgb 20.549363  0.621109 15.532321 1.303732e+01  3
+  FD004     clean            lstm 24.578540  0.957961 18.892725 4.076578e+01  3
+  FD004     clean multi_axis_gate 22.597938  0.793197 17.195831 2.329371e+01  3
+  FD004     clean          oracle 15.239718  0.122396       NaN          NaN  3
+  FD004     clean       pht_proxy 23.744836  0.257008 18.271884 2.814876e+01  3
+  FD004   missing             gru 39.996028  3.773795 30.568644 1.478518e+03  3
+  FD004   missing             hgb 30.972373  0.734829 23.052763 2.049496e+02  3
+  FD004   missing            lstm 37.383975  1.645985 28.745253 7.893429e+02  3
+  FD004   missing multi_axis_gate 36.944592  1.684855 28.502493 8.117068e+02  3
+  FD004   missing          oracle 15.337519  0.645251       NaN          NaN  3
+  FD004   missing       pht_proxy 65.959086  4.282729 47.859582 3.373996e+09  3
+  FD004     noisy             gru 27.039882  1.197416 20.551161 5.282537e+01  3
+  FD004     noisy             hgb 50.516486  1.927015 40.465105 4.960156e+02  3
+  FD004     noisy            lstm 26.810511  1.483485 20.368962 7.401004e+01  3
+  FD004     noisy multi_axis_gate 36.292348  8.383962 27.409381 2.342804e+02  3
+  FD004     noisy          oracle 17.147489  0.582258       NaN          NaN  3
+  FD004     noisy       pht_proxy 34.860408  1.198067 27.969576 2.076934e+02  3
+  FD004   opshift             gru 69.288647 16.600271 59.935265 1.458863e+03  3
+  FD004   opshift             hgb 20.913736  0.952081 15.914013 1.273031e+01  3
+  FD004   opshift            lstm 74.510129  8.209245 64.443757 1.645198e+03  3
+  FD004   opshift multi_axis_gate 67.813212 18.502008 56.356623 1.615197e+03  3
+  FD004   opshift          oracle 17.827505  1.252616       NaN          NaN  3
+  FD004   opshift       pht_proxy 61.865698 11.160200 52.077133 5.651036e+02  3
+  FD004     short             gru 25.898005  1.273396 20.001355 5.296594e+01  3
+  FD004     short             hgb 24.099702  0.443799 17.847030 3.780949e+01  3
+  FD004     short            lstm 26.010340  0.768966 20.149295 5.533820e+01  3
+  FD004     short multi_axis_gate 25.129026  0.899477 19.346893 3.911423e+01  3
+  FD004     short          oracle 17.237221  0.352547       NaN          NaN  3
+  FD004     short       pht_proxy 24.085215  0.285015 19.065274 2.440567e+01  3
