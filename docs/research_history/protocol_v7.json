@@ -1,0 +1,13 @@
+{
+  "release": "0.7.0",
+  "scope": "Synthetic gap-directed asymmetric physics experiments",
+  "data_seeds": [101, 202, 303],
+  "branches": ["pht", "vision", "pde", "uq", "operational"],
+  "primary_changes": {
+    "pht": "compact-support clock, local adaptation, direct calibrated expert selection, error ranking",
+    "vision": "independent synthetic physical cues, learned-primary fusion with veto, group outer calibration",
+    "pde": "4096-DOF sparse reaction-diffusion, learned warm start and anytime QoI certificate",
+    "uq": "confidence-bounded lower-tail rescue, ceiling audit, inference cost",
+    "operational": "group-conditional SLA latency quantiles and final expiry recheck"
+  }
+}

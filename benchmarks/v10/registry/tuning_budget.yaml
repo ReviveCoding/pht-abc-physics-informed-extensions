@@ -1,0 +1,5 @@
+trials_per_trainable_baseline: 2
+initialization_seeds: [17]
+early_stopping_patience: 5
+max_epochs: 35
+primary_validation_metric: macro_rmse

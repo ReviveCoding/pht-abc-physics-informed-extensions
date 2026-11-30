@@ -1,0 +1,24 @@
+{
+  "release": "0.1.0",
+  "study_type": "exploratory synthetic mechanism pilot",
+  "seed_list": [11, 29, 47],
+  "execution_order": ["pht", "clock", "pde", "uq", "vision", "integration"],
+  "trainable_network_branches": ["pht", "clock", "pde", "vision"],
+  "analytic_model_branches": ["uq", "integration"],
+  "primary_questions": {
+    "pht": "Separate health-coordinate, physical-loss, and joint-posterior-bound effects against a simple physical estimator.",
+    "clock": "Account for correlated gain/runtime, verification and commit latency, common-policy robustness, timeout, and blocking risk.",
+    "pde": "Evaluate certified feasible directional corrections in a finite spectral family and reproduce nonlinear failure/repair examples.",
+    "uq": "Test frozen-score coverage contracts and acquisition cost on shared exchangeable synthetic cohorts; test duration planning separately.",
+    "vision": "Separate ABC and physical-loss effects, verify NMS identities over a declared correction family, and apply fresh paired risk gates.",
+    "integration": "Preserve normalized order priors and single-use evidence; compare independent mass, selective flow, and full flow posterior bounds."
+  },
+  "interpretation": {
+    "config_selection": "Implementation-stage exploratory configurations; no claim of preregistration or independent replication.",
+    "test_selection": "No reported model or hyperparameter is selected by test performance. Validation selection is explicit where used.",
+    "negative_results": "Retain failed improvements, unresolved decisions, and slower methods.",
+    "certainty": "Distinguish analytic identities in restricted models, floating-point checks, numerical enclosures, and empirical neural accuracy.",
+    "deployment": "No deployment, field-data claim, or universal solver-speed claim.",
+    "novelty": "Initial experiments do not establish novelty; prior-art comparison remains necessary."
+  }
+}

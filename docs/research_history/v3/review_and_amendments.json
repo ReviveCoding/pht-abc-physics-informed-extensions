@@ -1,0 +1,48 @@
+[
+  {
+    "stage": "before first full run",
+    "issue": "PHT numerical rank and covariance used inconsistent SVD cutoffs",
+    "initial": "rank from design singular values at 1e-10; covariance from information-matrix pinv at 1e-12",
+    "correction": "use the same retained design SVD for rank, target range and target variance",
+    "regression": "weak identifiable direction test"
+  },
+  {
+    "stage": "before first full run",
+    "issue": "PDE exact witness could truncate malformed coefficient vector using zip before no-op branch",
+    "initial": "dimension validation only at joint solver entry",
+    "correction": "standalone exact verifier validates finite length-four initial/endpoint/centers before all branches",
+    "regression": "short, long, NaN, Inf coefficients rejected"
+  },
+  {
+    "stage": "before first full run",
+    "issue": "cached best-ball selector overhead fell outside method latency",
+    "initial": "argmin outside recertification timer",
+    "correction": "include selector inside recertification timing"
+  },
+  {
+    "stage": "first full run",
+    "issue": "legacy synthetic candidate generator can draw nonpositive box width or height",
+    "initial": "large-batch v2 generator raised before v3 support rejection could run",
+    "correction": "deterministic per-scene draws with explicit invalid-geometry rejection followed by the unchanged normalized support rejection; no old source edits or label clipping",
+    "failed_run": "docs_v3/first_run_failure.log",
+    "protocol_effect": "sample sizes, support constants, losses and method choices unchanged; v3 scene streams and explicit geometry-valid conditional population revised before full rerun"
+  },
+  {
+    "stage": "documentation",
+    "issue": "current conformal model-selection paper title differs from earlier title",
+    "correction": "use Conformal prediction after data-dependent model selection, arXiv 2408.07066v4, verified 2026-11-27"
+  },
+  {
+    "stage": "before final rerun",
+    "issue": "Finite-law event membership at decimal boundary used float multiplication",
+    "initial": "integer_atom_time <= float(t)*100",
+    "correction": "compare integer_atom_time*t.denominator <= 100*t.numerator exactly",
+    "regression": "time just below an atom differs from time at the atom"
+  },
+  {
+    "stage": "after first successful full pilot, before release rerun",
+    "finding": "All 148 iteration-limit cases were mathematically known no-op cases with v in C",
+    "change": "Add exact early no-op gate and gate-disabled same-query comparator; retain fixed datasets and unchanged non-noop optimizer",
+    "interpretation": "Exploratory implementation refinement after observing diagnostics; not preregistered performance discovery."
+  }
+]

@@ -1,26 +1,38 @@
 # Changelog
 
-## v0.9.0-research
+## 0.12.0-private - Bottleneck Resolution and Repository Release
 
-Private research staging release.
+- Added multi-axis PHT quality diagnostics, specialist routing, and hard load-OOD shields.
+- Added the paper-specified three-stage PHT architecture scaffold and temporal re-indexing contracts.
+- Added cross-family ABC applicability experiments and observable-group metric-depth calibration.
+- Added a pre-solve PDE time and certification router with certified cold fallback.
+- Added heterogeneous observation actions and value-aware UQ policies.
+- Added cumulative v1-v12 verification with 229 tests.
+- Added repository-wide path, secret, cache, provenance, and source-manifest auditing.
+- Added Python 3.12 and 3.13 CI, package build verification, release notes, and proprietary licensing.
 
-Highlights:
+## 0.11.0 - Confirmatory and Real-Data Program
 
-- Tri-regime physical-health clock routing
-- Physical-posterior residual correction for RUL prediction
-- Group-aware selective error ranking
-- Bias-conditional ABC localization correction
-- Matched-group outer localization calibration
-- Learned sparse-PDE warm starts with QoI certificates
-- Ceiling-aware follow-up policies
-- Deadline-aware operational routing with final expiry checks
+- Added a load-OOD-shielded GBDT noise-specialist gate.
+- Added NMS-aware ABC candidate tuning, selectors, and metric-depth outer scaling.
+- Added a tolerance and query-continuity PDE operating map with cold, learned, POD, and previous-query starts.
+- Expanded UQ cohort comparisons and preserved cheapest-first as the simplest equivalent policy.
+- Executed an official NASA C-MAPSS FD001-FD004 proxy benchmark.
+- Gated BDD100K rather than fabricating a result when no approved local bundle was available.
+- Added v11 manifest, clean-clone, secret and path, and private-CI verification.
 
-Validation snapshot:
+## 0.10.0 - Standard Baseline Benchmark
 
-- 215 cumulative tests passed
-- Source unchanged during the integrated run
-- Zero PDE QoI-bound violations and uncertified stops
-- Zero UQ contract violations
-- Zero harmful or expired operational commits
+- Added XGBoost, LSTM, GRU, CNN1D, Transformer, and PHT-style proxy baselines.
+- Added raw, fixed, WBF, box-voting, and generic residual box baselines.
+- Added cold and warm by full and QoI PDE factorial comparisons.
+- Added standard observation-policy baselines.
+- Preserved ID-only primary comparisons and separately labeled declared-shift references.
 
-This release remains synthetic and is not a full C-MAPSS, BDD100K, or general PDE benchmark.
+## 0.9.0-research
+
+- Added independent confirmation pools for PHT, vision, sparse PDE, UQ, and operational experiments.
+- Added tri-regime PHT clock and bounded physical-posterior residual correction.
+- Added grouped error ranking and selective prediction audits.
+- Added bias-conditional ABC point correction and matched-group outer calibration.
+- Added q80 and q90 operational routing with final expiry rechecks.

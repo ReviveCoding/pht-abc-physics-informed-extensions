@@ -1,0 +1,20 @@
+{
+  "release": "0.4.0",
+  "status": "exploratory targeted follow-up",
+  "seeds": [101, 202, 303],
+  "modules": {
+    "pht": "guard neural extrapolation, development shrinkage, and ablate actual health-feature use",
+    "vision": "robust observable gate and independent point/outer-box calibration",
+    "pde": "certify projected Newton proposals before expensive joint optimization",
+    "uq": "select model subset on independent development data before calibration",
+    "operational": "choose the maximum safe expiry once from a predeclared deadline grid"
+  },
+  "primary_rule": "retain strong simple baselines and report negative results",
+  "independent_unit": {
+    "pht": "generated unit, grouped by data seed",
+    "vision": "scene of three matched objects",
+    "pde": "query paths; queries and initializations are repeated within path",
+    "uq": "cohort",
+    "operational": "finite lifetime law"
+  }
+}

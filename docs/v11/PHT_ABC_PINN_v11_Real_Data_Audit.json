@@ -1,0 +1,20 @@
+{
+  "release": "0.11.0",
+  "cmapss": {
+    "status": "completed",
+    "datasets": [
+      "FD001",
+      "FD002",
+      "FD003",
+      "FD004"
+    ],
+    "dataset_zip_sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f",
+    "finite_metric_check": true,
+    "boundary": "One fixed fit per subset; pht_proxy is not the published PHT reproduction."
+  },
+  "bdd100k": {
+    "status": "not_executed",
+    "reason": "No approved local BDD100K annotation, image, or detector-prediction bundle was found on the connected Windows device under the searched user and E: drive roots. The sequence-split protocol and code path remain gated rather than fabricating a result."
+  },
+  "scope": "C-MAPSS was executed from the official NASA archive on the connected Windows host. BDD100K remains gated and no BDD100K performance claim is made."
+}

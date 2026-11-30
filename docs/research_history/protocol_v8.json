@@ -1,0 +1,18 @@
+{
+  "release": "0.8.0",
+  "scope": "Synthetic gap-directed asymmetric experiments with direct PHT expert selection, sequential geometry-bias correction, sparse QoI-certified PDE stopping, ceiling-directed UQ and SLA latency routing",
+  "seed_pools": {
+    "base_training": [401, 402, 403, 404, 405],
+    "selector_development": [501, 502, 503, 504, 505],
+    "calibration": [601, 602, 603, 604, 605],
+    "final_confirmation": [701, 702, 703, 704, 705, 706, 707, 708, 709, 710]
+  },
+  "branches": ["pht", "vision", "pde", "uq", "operational"],
+  "primary_changes": {
+    "pht": "physical-posterior incumbent, pairwise midpoint-margin expert selector, ID shield, compact-support clock diagnostic, group error ranking",
+    "vision": "sequential latent geometry-bias estimation, bias-corrected edge-wise fusion, dynamic asymmetric scale and coverage-area Pareto",
+    "pde": "large sparse repeated-query reaction-diffusion, learned warm start and absolute QoI-certified stopping",
+    "uq": "final PHT family, lower-tail rescue with fresh calibration, ceiling-directed rank-cost and exact diagnostic",
+    "operational": "group-shrunk SLA latency quantiles and final expiry recheck"
+  }
+}

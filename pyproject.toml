@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pht-abc-physics-informed-extensions"
+version = "0.12.0"
+description = "Reliability-first research code for PHT prognostics, ABC localization, calibrated uncertainty, certified PDE routing, and value-aware decisions."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{name = "Jinwoo Bae"}]
+license = "LicenseRef-Proprietary"
+keywords = [
+  "physics-informed machine learning",
+  "prognostics",
+  "remaining useful life",
+  "object localization",
+  "uncertainty quantification",
+  "reliability engineering",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+  "numpy>=2.0,<3",
+  "scipy>=1.13,<2",
+  "scikit-learn>=1.5,<2",
+  "pandas>=2.2,<3",
+  "torch>=2.2,<3",
+  "xgboost>=2.1,<4",
+]
+
+[project.urls]
+Repository = "https://github.com/ReviveCoding/pht-abc-physics-informed-extensions"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pht_abc_pinn*"]
+

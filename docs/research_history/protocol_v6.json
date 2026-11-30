@@ -1,0 +1,7 @@
+{
+  "release": "0.6.0",
+  "data_seeds": [101, 202, 303],
+  "comparison": ["rule_only", "learned_only", "hierarchical", "oracle_or_strong_control"],
+  "principle": "Physical rules define feasibility and clear decisions; learned baseline-relative regret is used only in ambiguous regions; exact certificate or fresh calibration remains final.",
+  "scope": "Synthetic mechanism experiments; not original C-MAPSS/BDD100K reproduction."
+}

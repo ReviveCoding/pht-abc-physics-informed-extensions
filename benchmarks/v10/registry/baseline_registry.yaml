@@ -1,0 +1,20 @@
+release: 0.10.0
+pht:
+  sanity: [mean_rul, linear_trend]
+  standard: [xgboost, vanilla_lstm, gru, cnn1d, transformer, pht_proxy_lstm]
+  internal: [parametric_posterior, neural_posterior, guarded_posterior, hard_router, tri_regime]
+  proposed: [tri_residual_idonly, tri_residual_selective]
+  shift_assisted_reference: [tri_residual_declared]
+  upper_reference: [oracle_expert]
+abc:
+  sanity: [raw_box, fixed_symmetric_margin, fixed_asymmetric_margin]
+  standard: [confidence_margin, box_voting, weighted_box_fusion, residual_gbr_idonly]
+  shift_assisted_reference: [residual_gbr_declared]
+  internal: [abc, geometry_residual, global_fusion, bias_switch]
+  proposed: [range_bias_switch]
+  upper_reference: [scene_oracle]
+pde:
+  factorial: [cold_full, cold_qoi, warm_full, warm_qoi]
+  standard: [previous_query_qoi, low_rank_warm_qoi]
+uq:
+  policies: [random, cheapest_first, largest_deficit, shortest_effort, rank_cost]

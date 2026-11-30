@@ -1,0 +1,186 @@
+{
+  "release": "0.3.0",
+  "written_before_final_run": true,
+  "study_type": "exploratory synthetic mechanism implementation and paired pilot",
+  "data_seeds": [
+    101,
+    202,
+    303
+  ],
+  "execution_order": [
+    "pht",
+    "vision",
+    "pde",
+    "uq",
+    "operational"
+  ],
+  "preservation": "All 418 files in the restored v2 archive retain their original hashes; v3 is additive.",
+  "pht": {
+    "posterior_units": 2400,
+    "posterior_evaluation": "Same first 80 of the v2 evaluation units in each seed/law/condition for matched controls; reused test data, not a fresh confirmatory study.",
+    "laws": [
+      "known_correct",
+      "nonlinear_clock"
+    ],
+    "conditions": [
+      "id",
+      "noisy",
+      "heldout_load",
+      "heldout_noisy",
+      "future_load_shift"
+    ],
+    "initializations": [
+      11,
+      29
+    ],
+    "prior": "One normalized truncated Gaussian training-population prior fit with nominal clock, shared by all hypotheses; no test-history refit of prior.",
+    "controls": [
+      "nominal LS",
+      "parametric LS",
+      "neural LS",
+      "nominal posterior",
+      "parametric posterior",
+      "neural posterior",
+      "fixed mixture",
+      "evidence mixture"
+    ],
+    "quadrature": "128-node target with independent 256-node accuracy checks for every case/component; reference costs recorded separately.",
+    "alignment": "Fresh A320/Avalidation120 encoder, B320/Bvalidation120 heads, C159 final calibration, E160 per condition; two init repeats, 600 gradient steps per network. Teacher exposure is a privileged synthetic proxy label only.",
+    "plan_comparison": "Paired nuisance/model draws, constant load scenarios; no equal-service optimization or causal coverage claim. Probe damage and failure branch are explicit."
+  },
+  "vision": {
+    "training_scenes_per_seed": 200,
+    "validation_scenes_per_seed": 86,
+    "risk_scenes_per_seed": 2048,
+    "calibration_scenes_per_seed": 399,
+    "evaluation_scenes_per_seed_regime": 600,
+    "objects_per_scene": 3,
+    "initialization": 11,
+    "gradient_steps": 600,
+    "population": "Original synthetic generator conditioned on valid candidate geometry and complete-scene normalized endpoint-error/inflation-span support. Draw one three-object scene per deterministic SeedSequence([split_seed, attempt]); record geometry and support rejection separately. Raw labels are not clipped.",
+    "support": {
+      "max_span": 0.6,
+      "max_endpoint_label_error": 1.0
+    },
+    "joint_risk_delta_all_seeds": 0.05,
+    "risk_scope": "ID bounded-population normalized squared corner loss, fixed input basis with nonnegative bounded coefficients, 56 simultaneous scalar moment events per seed.",
+    "calibration_scope": "Fresh scene-max conformal for each prespecified method separately; fixed matching, no missed detections or arbitrary method selection guarantee.",
+    "controls": [
+      "raw",
+      "inflation",
+      "legacy v2 ABC",
+      "bounded ABC",
+      "projected geometry",
+      "raw-GT bounded NN",
+      "clipped-GT bounded NN",
+      "per-edge scalar geometry",
+      "empirical multi-expert QP",
+      "robust multi-expert QP"
+    ]
+  },
+  "pde": {
+    "independent_paths": 24,
+    "distinct_queries": 96,
+    "initializations": [
+      11,
+      29
+    ],
+    "model_query_rows": 192,
+    "queries_per_path": 4,
+    "cache_centers": 2,
+    "output_dimension": 4,
+    "correction_coefficient_radius": 0.18,
+    "optimizer": "SLSQP proposal, no solver optimality guarantee; exact rational verification of final stored endpoint and witness.",
+    "controls": [
+      "NN",
+      "one Newton",
+      "full Newton",
+      "fresh v2 single-ball",
+      "cache recertification only",
+      "cache single-ball",
+      "cached single-ball joint optimizer",
+      "cached multi-ball joint optimizer",
+      "fresh multi-ball joint optimizer",
+      "cached multi-ball joint optimizer with exact early no-op disabled"
+    ],
+    "certificate": "Continuous L2 residual and coercivity for the declared polynomial semilinear Dirichlet problem. Each center is recertified against current parameters and forcing. Truth enclosure is distinct from allowed output envelope.",
+    "cost": "Record offline construction and per-query inference, recertification, solve and exact verification; amortize separately over four queries.",
+    "early_exit": "Exact v in every recertified ball implies no universally improving nonzero correction based on C; return an exact zero-witness no-op before numerical optimization. Same-query disabled-gate comparator retains original optimizer path."
+  },
+  "uq": {
+    "unique_cohorts": 360,
+    "n_calibration": 39,
+    "test_units_per_cohort": 1,
+    "cohorts_per_seed_condition": 40,
+    "alpha": 0.1,
+    "required_positive_physical_horizon": 10.0,
+    "absolute_followup_budgets": [
+      0.0,
+      10.0,
+      40.0
+    ],
+    "setup_per_query": 0.02,
+    "scale_fit_units": 240,
+    "independent_model_selection_units": 240,
+    "initial_followup": "Common fraction Uniform(0.45,0.85) of frozen neural prediction; actual observations censored by true failure. Supplied initial cost excluded consistently.",
+    "families": [
+      "neural single",
+      "duplicate neural",
+      "independent-development selected single",
+      "max family3",
+      "Bonferroni3",
+      "max family4 with weak model"
+    ],
+    "policies": [
+      "rank_cost",
+      "random"
+    ],
+    "conditions": [
+      "matched ID",
+      "matched future-only load shift",
+      "ID calibration with future-only shifted test"
+    ],
+    "claim": "Fixed signed max-score family, common target and plan, full-score exchangeability, passive score dominance give all-time/all-family marginal lower coverage. No guarantee for mismatched calibration/test."
+  },
+  "operational": {
+    "independent_finite_laws": 300,
+    "atoms_per_law": 48,
+    "horizon": 20.0,
+    "thresholds": [
+      0.2,
+      0.5,
+      0.8
+    ],
+    "deadlines": [
+      1.0,
+      5.0,
+      10.0,
+      19.0
+    ],
+    "claim": "Exact rational shared-mass survival-only expiry and state-version invalidation. A synthetic algebra replay, not physical-world timing or autonomous maintenance."
+  },
+  "interpretation": {
+    "original_methods": "No original PHT LSTM battery/C-MAPSS rerun or ABC full image detector BDD/KITTI reproduction is available in these code/data artifacts.",
+    "selection": "No evaluation-tuned model, risk threshold, horizon, budget or stopping-rule selection. Development smoke outputs do not enter final evidence.",
+    "unit": "Init repeats and reused method/budget rows are paired, not additional independent samples; path/scene/cohort units remain explicit.",
+    "negative_results": "Retain no-op gates, missed improvements, posterior failures under misspecification, calibration failure under shift and slower certified solvers.",
+    "newton_controls_added_before_final": "Fresh joint balls and cached one-ball joint optimizer isolate reuse from the extra enclosure and the optimizer itself.",
+    "numerical_scope": "PDE and finite-law operational certificates use exact rational stored values. Posterior quadrature and ABC statistical objective are numerical and have no outward-rounded transcendental proof."
+  },
+  "implementation_amendments_before_final_rerun": [
+    {
+      "stage": "first full run",
+      "issue": "legacy synthetic candidate generator can draw nonpositive box width or height",
+      "initial": "large-batch v2 generator raised before v3 support rejection could run",
+      "correction": "deterministic per-scene draws with explicit invalid-geometry rejection followed by the unchanged normalized support rejection; no old source edits or label clipping",
+      "failed_run": "docs_v3/first_run_failure.log",
+      "protocol_effect": "sample sizes, support constants, losses and method choices unchanged; v3 scene streams and explicit geometry-valid conditional population revised before full rerun"
+    },
+    {
+      "stage": "after first successful full pilot, before release rerun",
+      "finding": "All 148 iteration-limit cases were mathematically known no-op cases with v in C",
+      "change": "Add exact early no-op gate and gate-disabled same-query comparator; retain fixed datasets and unchanged non-noop optimizer",
+      "interpretation": "Exploratory implementation refinement after observing diagnostics; not preregistered performance discovery."
+    }
+  ]
+}

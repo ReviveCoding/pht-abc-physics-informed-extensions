@@ -1,0 +1,15 @@
+{
+  "release": "0.12.0",
+  "cmapss_multi_seed": {
+    "status": "not_reexecuted",
+    "reason": "The connected Windows device was offline and the approved raw C-MAPSS bundle was not mounted in the isolated runtime. The prior v11 one-fit official-data benchmark is preserved unchanged.",
+    "prior_v11_status": "completed_one_fixed_fit_per_subset",
+    "faithful_pht_reproduction": "scaffold_completed_training_not_executed",
+    "faithful_pht_reason": "The paper-specified three-network architecture, reference selection, temporal re-indexing, engine hidden sizes, and RUL cap are implemented and unit-tested. Numerical reproduction remains gated by the approved raw dataset and original repeated-training protocol."
+  },
+  "bdd100k": {
+    "status": "not_executed",
+    "reason": "No approved local BDD100K sequence, annotation, and detector-prediction bundle was available."
+  },
+  "scope": "All independent synthetic bottleneck-resolution experiments were completed. Real-data gates are reported rather than fabricated."
+}

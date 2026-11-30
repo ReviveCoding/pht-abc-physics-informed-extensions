@@ -1,14 +1,24 @@
 # Claim Boundaries
 
-This repository documents synthetic confirmation experiments.
+## Supported within the declared v0.12 research benchmarks
 
-Do not claim that it:
+- Multi-axis failure-mode diagnosis can materially improve specialist routing under the declared synthetic PHT corruption mechanisms.
+- Hard load-OOD shields preserve the declared physics branches by preventing unsupported specialist switching.
+- A conservative cross-family ABC challenger can improve detection-range NMS loss in the declared synthetic scene family.
+- Observable-group metric-depth calibration improves the declared coverage-area trade-off.
+- A pre-solve router can reduce certified solve time on the declared 4,096-DOF manufactured PDE family while retaining cold fallback.
+- Heterogeneous observation actions can make value-aware selection useful in the declared synthetic decision model.
 
-- Reproduces the complete published three-stage PHT LSTM benchmark
-- Establishes state-of-the-art C-MAPSS performance
-- Reproduces the complete ABC detector and BDD100K benchmark
-- Guarantees localization coverage under arbitrary distribution shift
-- Replaces Newton-Krylov or finite-element solvers generally
-- Certifies a production autonomous or maintenance system
+## Not established
 
-Every reported result must identify the dataset generator, seed split, baseline, metric, calibration scope, and compute scope.
+- Numerical reproduction of the published PHT C-MAPSS results.
+- Superiority on C-MAPSS under repeated training seeds.
+- Superiority on BDD100K or arbitrary real-world camera shift.
+- Universal generalization of the ABC applicability selector across unseen shift families.
+- Production-grade conditional coverage for outer regions.
+- General acceleration across arbitrary PDE operators, meshes, or tolerances.
+- Safety certification for real maintenance, perception, or control decisions.
+
+## Evidence policy
+
+Primary results use declared development, calibration, and confirmation partitions. Diagnostic results that use known shift labels or oracle information are identified separately and are not presented as unknown-shift evidence.

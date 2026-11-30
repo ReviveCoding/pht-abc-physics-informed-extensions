@@ -1,0 +1,404 @@
+{
+  "experiment": "vision_graph_selector_and_outer",
+  "nms": [
+    {
+      "regime": "detection_range_shift",
+      "method": "declared",
+      "n": 10,
+      "scene_loss": 0.02633333333333333,
+      "scene_loss_sd": 0.008581490273177613,
+      "usage": 0.02,
+      "usage_sd": 0.015811388300841896,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "detection_range_shift",
+      "method": "id_only",
+      "n": 10,
+      "scene_loss": 0.033166666666666664,
+      "scene_loss_sd": 0.008791129086601101,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "detection_range_shift",
+      "method": "leave_range",
+      "n": 10,
+      "scene_loss": 0.027166666666666665,
+      "scene_loss_sd": 0.008968394436320923,
+      "usage": 0.0175,
+      "usage_sd": 0.013437096247164248,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "detection_range_shift",
+      "method": "oracle",
+      "n": 10,
+      "scene_loss": 0.010249999999999999,
+      "scene_loss_sd": 0.006939442643147276,
+      "usage": 0.06875,
+      "usage_sd": 0.02517301244498869,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "detection_range_shift",
+      "method": "physics",
+      "n": 10,
+      "scene_loss": 0.05199999999999999,
+      "scene_loss_sd": 0.01557637495664904,
+      "usage": 1.0,
+      "usage_sd": 0.0,
+      "selection_precision": 0.06875,
+      "selection_precision_sd": 0.02517301244498869
+    },
+    {
+      "regime": "detection_range_shift",
+      "method": "residual",
+      "n": 10,
+      "scene_loss": 0.033166666666666664,
+      "scene_loss_sd": 0.008791129086601101,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "geometry_bias",
+      "method": "declared",
+      "n": 10,
+      "scene_loss": 0.00275,
+      "scene_loss_sd": 0.003425800798515745,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "geometry_bias",
+      "method": "id_only",
+      "n": 10,
+      "scene_loss": 0.00275,
+      "scene_loss_sd": 0.003425800798515745,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "geometry_bias",
+      "method": "leave_bias",
+      "n": 10,
+      "scene_loss": 0.00275,
+      "scene_loss_sd": 0.003425800798515745,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "geometry_bias",
+      "method": "oracle",
+      "n": 10,
+      "scene_loss": 0.00275,
+      "scene_loss_sd": 0.003425800798515745,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "geometry_bias",
+      "method": "physics",
+      "n": 10,
+      "scene_loss": 0.00925,
+      "scene_loss_sd": 0.004991505129396354,
+      "usage": 1.0,
+      "usage_sd": 0.0,
+      "selection_precision": 0.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "geometry_bias",
+      "method": "residual",
+      "n": 10,
+      "scene_loss": 0.00275,
+      "scene_loss_sd": 0.003425800798515745,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "id",
+      "method": "declared",
+      "n": 10,
+      "scene_loss": 0.00475,
+      "scene_loss_sd": 0.0036228441865473597,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "id",
+      "method": "id_only",
+      "n": 10,
+      "scene_loss": 0.00475,
+      "scene_loss_sd": 0.0036228441865473597,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "id",
+      "method": "oracle",
+      "n": 10,
+      "scene_loss": 0.0037500000000000007,
+      "scene_loss_sd": 0.003385016001931651,
+      "usage": 0.005,
+      "usage_sd": 0.006454972243679028,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "id",
+      "method": "physics",
+      "n": 10,
+      "scene_loss": 0.004416666666666668,
+      "scene_loss_sd": 0.004479893351905204,
+      "usage": 1.0,
+      "usage_sd": 0.0,
+      "selection_precision": 0.005,
+      "selection_precision_sd": 0.006454972243679028
+    },
+    {
+      "regime": "id",
+      "method": "residual",
+      "n": 10,
+      "scene_loss": 0.00475,
+      "scene_loss_sd": 0.0036228441865473597,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "joint_shift",
+      "method": "declared",
+      "n": 10,
+      "scene_loss": 0.0305,
+      "scene_loss_sd": 0.011474609652039003,
+      "usage": 0.06500000000000002,
+      "usage_sd": 0.021889875894272826,
+      "selection_precision": 0.9355555555555556,
+      "selection_precision_sd": 0.11639297703418647
+    },
+    {
+      "regime": "joint_shift",
+      "method": "id_only",
+      "n": 10,
+      "scene_loss": 0.051000000000000004,
+      "scene_loss_sd": 0.007326174957382114,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "joint_shift",
+      "method": "leave_joint",
+      "n": 10,
+      "scene_loss": 0.051000000000000004,
+      "scene_loss_sd": 0.007326174957382114,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "joint_shift",
+      "method": "oracle",
+      "n": 10,
+      "scene_loss": 0.014833333333333332,
+      "scene_loss_sd": 0.007513362581690745,
+      "usage": 0.1025,
+      "usage_sd": 0.02024159633581854,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    },
+    {
+      "regime": "joint_shift",
+      "method": "physics",
+      "n": 10,
+      "scene_loss": 0.08591666666666667,
+      "scene_loss_sd": 0.015547865162494531,
+      "usage": 1.0,
+      "usage_sd": 0.0,
+      "selection_precision": 0.1025,
+      "selection_precision_sd": 0.02024159633581854
+    },
+    {
+      "regime": "joint_shift",
+      "method": "residual",
+      "n": 10,
+      "scene_loss": 0.051000000000000004,
+      "scene_loss_sd": 0.007326174957382114,
+      "usage": 0.0,
+      "usage_sd": 0.0,
+      "selection_precision": 1.0,
+      "selection_precision_sd": 0.0
+    }
+  ],
+  "coverage": [
+    {
+      "regime": "detection_range_shift",
+      "method": "global_metric",
+      "n": 10,
+      "coverage": 0.8450000000000001,
+      "coverage_sd": 0.035453412310304404,
+      "area": 2.6529372168432435,
+      "area_sd": 0.04627606358070298
+    },
+    {
+      "regime": "detection_range_shift",
+      "method": "observable_group_metric",
+      "n": 10,
+      "coverage": 0.8949999999999999,
+      "coverage_sd": 0.030161601784756426,
+      "area": 2.8765023462059864,
+      "area_sd": 0.05081231174027047
+    },
+    {
+      "regime": "geometry_bias",
+      "method": "global_metric",
+      "n": 10,
+      "coverage": 0.99875,
+      "coverage_sd": 0.003952847075210461,
+      "area": 3.766272084831712,
+      "area_sd": 0.04701833213984437
+    },
+    {
+      "regime": "geometry_bias",
+      "method": "observable_group_metric",
+      "n": 10,
+      "coverage": 0.9325000000000001,
+      "coverage_sd": 0.02058181505871411,
+      "area": 2.490481853439225,
+      "area_sd": 0.026879632638439288
+    },
+    {
+      "regime": "id",
+      "method": "global_metric",
+      "n": 10,
+      "coverage": 1.0,
+      "coverage_sd": 0.0,
+      "area": 3.6845996842364364,
+      "area_sd": 0.037239943502868966
+    },
+    {
+      "regime": "id",
+      "method": "observable_group_metric",
+      "n": 10,
+      "coverage": 0.9275,
+      "coverage_sd": 0.024152294576982397,
+      "area": 1.8545088491322528,
+      "area_sd": 0.013439982188767994
+    },
+    {
+      "regime": "joint_shift",
+      "method": "global_metric",
+      "n": 10,
+      "coverage": 0.82125,
+      "coverage_sd": 0.049318269096417684,
+      "area": 2.814002302865175,
+      "area_sd": 0.07178666714944233
+    },
+    {
+      "regime": "joint_shift",
+      "method": "observable_group_metric",
+      "n": 10,
+      "coverage": 0.885,
+      "coverage_sd": 0.040311288741492736,
+      "area": 3.091732647626578,
+      "area_sd": 0.08144120082123456
+    }
+  ],
+  "calibration": {
+    "id_only": {
+      "q": 0.0,
+      "level": 0.5
+    },
+    "leave_range": {
+      "q": 0.0,
+      "level": 0.5
+    },
+    "leave_bias": {
+      "q": 0.0,
+      "level": 0.5
+    },
+    "leave_joint": {
+      "q": 0.0,
+      "level": 0.5
+    },
+    "declared": {
+      "q": 0.0,
+      "level": 0.5
+    }
+  },
+  "variance_edges": [
+    0.0007384536275,
+    0.001260994804
+  ],
+  "group_q": {
+    "global": 23.748410397645326,
+    "v0": 12.002539082671072,
+    "v1": 28.78943393458788,
+    "v2": 29.243694022825732,
+    "v0_b0": 9.24891863599104,
+    "v0_b1": 14.299496690058252,
+    "v1_b0": 26.24143327936144,
+    "v2_b1": 26.511200918633236,
+    "targets": {
+      "v0_b0": 0.9,
+      "v0_b1": 0.95,
+      "v1_b0": 0.9,
+      "v1_b1": 0.95,
+      "v2_b0": 0.9,
+      "v2_b1": 0.9
+    }
+  },
+  "gap_recovery": [
+    {
+      "regime": "id",
+      "method": "id_only",
+      "gap_recovery": 0.0
+    },
+    {
+      "regime": "detection_range_shift",
+      "method": "leave_range",
+      "gap_recovery": 0.2618181818181818
+    },
+    {
+      "regime": "geometry_bias",
+      "method": "leave_bias",
+      "gap_recovery": 0.0
+    },
+    {
+      "regime": "joint_shift",
+      "method": "leave_joint",
+      "gap_recovery": 0.0
+    }
+  ],
+  "elapsed_seconds": 19.950416144999963,
+  "limitations": [
+    "Synthetic fixed-density matched-box benchmark.",
+    "Leave-one-shift-family-out folds are cross-family diagnostics, not a single production router.",
+    "Outer calibration uses observable depth/bias groups but fixed scene size."
+  ]
+}

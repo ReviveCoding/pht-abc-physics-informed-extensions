@@ -1,0 +1,65 @@
+{
+  "release": "0.11.0",
+  "experiments": [
+    {
+      "id": 1,
+      "name": "C-MAPSS real-data benchmark",
+      "status": "completed",
+      "primary": "official FD001-FD004 final-cycle RMSE and NASA score"
+    },
+    {
+      "id": 2,
+      "name": "PHT explicit noise specialist gate",
+      "status": "completed",
+      "primary": "macro and worst-regime RMSE with load-OOD shield"
+    },
+    {
+      "id": 3,
+      "name": "ABC NMS-aware candidate tuning",
+      "status": "completed",
+      "primary": "greedy-NMS scene loss"
+    },
+    {
+      "id": 4,
+      "name": "Generic residual versus physics selector",
+      "status": "completed",
+      "primary": "NMS regret and oracle-gap recovery"
+    },
+    {
+      "id": 5,
+      "name": "Metric-depth outer region",
+      "status": "completed",
+      "primary": "90% scene coverage and area ratio"
+    },
+    {
+      "id": 6,
+      "name": "PDE tolerance operating map",
+      "status": "completed",
+      "primary": "certified time by tolerance and query continuity"
+    },
+    {
+      "id": 7,
+      "name": "UQ cohort scaling",
+      "status": "completed",
+      "primary": "success and total cost versus cheapest-first"
+    },
+    {
+      "id": 8,
+      "name": "BDD100K sequence-split evaluation",
+      "status": "gated_no_local_data",
+      "primary": "sequence-level NMS and coverage metrics"
+    },
+    {
+      "id": 9,
+      "name": "Manifest and reproducibility audit",
+      "status": "completed",
+      "primary": "clean tests, secret scan, manifest verification"
+    },
+    {
+      "id": 10,
+      "name": "Private GitHub full-source and CI",
+      "status": "in_progress",
+      "primary": "clean-clone tests and private PR"
+    }
+  ]
+}

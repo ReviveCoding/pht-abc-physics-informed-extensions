@@ -1,0 +1,11 @@
+{
+  "cmapss": {
+    "status": "not_executed",
+    "reason": "Official NASA dataset resource was identified, but direct download was unavailable in the isolated runtime and no local train_FD001.txt was found on the connected device during the availability check."
+  },
+  "bdd100k": {
+    "status": "not_executed",
+    "reason": "No approved local BDD100K annotation/prediction bundle was available in the runtime or at the checked connected-device paths."
+  },
+  "scope": "Synthetic v10 benchmark completed; real-data smoke remains a gated follow-up and no real-data performance claim is made."
+}

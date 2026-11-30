@@ -1,0 +1,81 @@
+{
+  "release": "0.12.0",
+  "scope": "Priority bottleneck-resolution experiments with frozen v1-v11 history. Synthetic PHT/ABC/UQ and manufactured 4,096-DOF PDE only; real-data gates are explicit.",
+  "tests": {
+    "suites": 12,
+    "tests_total": 229,
+    "failures": 0,
+    "current_tree_rerun": "passed",
+    "current_tree_skips": 0,
+    "clean_clone_rerun": "passed",
+    "clean_clone_skips": 1,
+    "clean_clone_skip_reason": "The optional saved-result-surface contract skips when generated results are intentionally absent from the source-only clone."
+  },
+  "source": {
+    "manifest_files": 261,
+    "manifest": "SOURCE_MANIFEST.sha256",
+    "manifest_sha256": null,
+    "manifest_check": "passed after repository polish",
+    "secret_findings": [],
+    "current_path_findings": []
+  },
+  "contracts": {
+    "pht": {
+      "macro_gate_vs_tri_relative_improvement": 0.5625267195256209,
+      "oracle_gap_recovery": 0.7933947973692236,
+      "load_ood_shield_switch_rate": 0.0
+    },
+    "vision": {
+      "leave_range_gap_recovery": 0.2618181818181818,
+      "leave_bias_gap_recovery": 0.0,
+      "leave_joint_gap_recovery": 0.0,
+      "joint_observable_group_coverage": 0.885,
+      "joint_observable_group_area": 3.091732647626578
+    },
+    "pde": {
+      "bound_violations": 0,
+      "linear_fallbacks": 0,
+      "uncertified_after_fallback": 0,
+      "router_fallback_rate": 0.0125,
+      "certified_rate": 1.0
+    },
+    "uq": {
+      "minimum_validity_rate": 0.9495,
+      "shift_budget10_myopic_success_gain": 0.341,
+      "shift_budget20_myopic_success_gain": 0.388
+    }
+  },
+  "experiments": {
+    "pht_multi_axis_gate": "completed",
+    "abc_nms_graph_selector": "completed",
+    "outer_group_calibration": "completed",
+    "pde_pre_solve_router": "completed",
+    "uq_richer_actions": "completed",
+    "cmapss_multi_seed": "not_reexecuted_external_data_gate",
+    "faithful_pht_reproduction": "architecture_scaffold_completed_training_not_executed",
+    "bdd100k": "not_executed_data_gate",
+    "private_github": "private_release_prepared"
+  },
+  "runner": {
+    "module_level_runs": "completed",
+    "integrated_run": "partial_due_interactive_timeout",
+    "deterministic_recheck": "PHT and vision reruns matched exactly except elapsed time; PDE safety contracts matched and timing effect remained in the same direction."
+  },
+  "packages": {
+    "source_first_zip_crc": "passed",
+    "code_results_zip_crc": "passed",
+    "sha256_list": "PHT_ABC_PINN_v12_SHA256SUMS.txt",
+    "private_release_workflow": "configured"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "claim_boundaries": [
+    "No C-MAPSS multi-seed performance reproduction claim is made; the faithful PHT architecture scaffold is implemented and unit-tested only.",
+    "No BDD100K performance claim is made.",
+    "ABC leave-one-shift-family-out selection generalized only to detection-range shift.",
+    "The PDE router was evaluated on a declared manufactured 4,096-DOF family.",
+    "The UQ richer-action result is a synthetic proof-of-mechanism with a 100% full-information ceiling."
+  ]
+}
