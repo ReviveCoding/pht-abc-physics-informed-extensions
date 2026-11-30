@@ -20,26 +20,29 @@ jobs:
           cache: pip
       - run: pip install numpy pandas scikit-learn
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
-      - name: Run benchmark and capture log
-        id: experiment
-        continue-on-error: true
+      - name: Patch pandas dtype compatibility
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('scripts/v12/run_cmapss_multiseed.py')
+          s=p.read_text()
+          old="def transform(df,f,sc):\n    x=df.copy();x.loc[:,f]=sc.transform(x[f].astype(float));return x"
+          new="def transform(df,f,sc):\n    x=df.copy(); x[f]=x[f].astype(float); x.loc[:,f]=sc.transform(x[f]); return x"
+          if old not in s:
+              raise SystemExit('transform patch target not found')
+          p.write_text(s.replace(old,new))
+          PY
+      - name: Run benchmark
         shell: bash
         run: |
           set -o pipefail
           mkdir -p selected_results/v12
           python scripts/v12/run_cmapss_multiseed.py 2>&1 | tee selected_results/v12/cmapss_multiseed.log
-          code=${PIPESTATUS[0]}
-          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
-          exit "$code"
-      - name: Commit result or failure log
-        if: always()
+      - name: Commit result
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add -f selected_results/v12/cmapss_multiseed.log
-          if [ -f selected_results/v12/cmapss_multiseed.json ]; then git add -f selected_results/v12/cmapss_multiseed.json; fi
-          git diff --cached --quiet || git commit -m "Record v12 C-MAPSS multiseed run"
+          git add -f selected_results/v12/cmapss_multiseed.log selected_results/v12/cmapss_multiseed.json
+          git diff --cached --quiet || git commit -m "Record v12 C-MAPSS multiseed result"
           git push
-      - name: Enforce experiment success
-        if: always() && steps.experiment.outputs.exit_code != '0'
-        run: exit 1
