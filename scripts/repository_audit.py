@@ -106,7 +106,7 @@ def tracked_files() -> list[Path]:
         if not path.is_file():
             continue
         rel = path.relative_to(ROOT)
-        if any(part in SKIP_DIRS for part in rel.parts):
+        if any(part in SKIP_DIRS or part.endswith(".egg-info") for part in rel.parts):
             continue
         if path.suffix.lower() in SKIP_SUFFIXES:
             continue
