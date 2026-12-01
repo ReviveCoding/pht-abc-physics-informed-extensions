@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "frozen_before_test_metrics": true,
+  "historical_exposure": true,
+  "partition_namespace": "v13-bdd-image-partition-20261130:",
+  "partition_rule": "SHA256 modulo 8: 0..4 fit, 5 tune, 6..7 calibration within historical development only",
+  "partitions": {
+    "fit": {
+      "images": 1318,
+      "objects": 5119,
+      "ids_sha256": "ea9a25ae3e3ec2b8cb6ee4de5d225966c79c258ef605befca5d658987620506b"
+    },
+    "tune": {
+      "images": 273,
+      "objects": 1069,
+      "ids_sha256": "8fe7387f444b3f5f938b064c744fec7ffee3becc5943c5d45950c502cafa047a"
+    },
+    "calibration": {
+      "images": 535,
+      "objects": 2097,
+      "ids_sha256": "8c59a4ecf0267bfeb5d09d27b9fe86a771afbb66d0cb6d811a2217b264606719"
+    },
+    "test": {
+      "images": 2105,
+      "objects": 8225,
+      "ids_sha256": "48bb9fbc4a5625285d006f7eaf1b561dcea253b79355ce9113e1fa854e7413b0"
+    }
+  },
+  "selected_policy": {
+    "kind": "mean_gain",
+    "amount": 0.0,
+    "depth": 2,
+    "margin": 0.0
+  },
+  "candidate_grid": [
+    {
+      "kind": "fixed",
+      "amount": 0.0,
+      "depth": 2,
+      "margin": 0.0,
+      "mean_iou_gain": 0.0,
+      "harm_over_0p05": 0.0,
+      "usage": 0.0,
+      "feasible": true
+    },
+    {
+      "kind": "fixed",
+      "amount": 0.25,
+      "depth": 2,
+      "margin": 0.0,
+      "mean_iou_gain": 0.002187039439192387,
+      "harm_over_0p05": 0.011225444340505144,
+      "usage": 1.0,
+      "feasible": true
+    },
+    {
+      "kind": "fixed",
+      "amount": 0.5,
+      "depth": 2,
+      "margin": 0.0,
+      "mean_iou_gain": 0.002427886918577935,
+      "harm_over_0p05": 0.040224508886810104,
+      "usage": 1.0,
+      "feasible": true
+    },
+    {
+      "kind": "fixed",
+      "amount": 0.75,
+      "depth": 2,
+      "margin": 0.0,
+      "mean_iou_gain": 0.0011652810670335475,
+      "harm_over_0p05": 0.07857811038353602,
+      "usage": 1.0,
+      "feasible": false
+    },
+    {
+      "kind": "fixed",
+      "amount": 1.0,
+      "depth": 2,
+      "margin": 0.0,
+      "mean_iou_gain": -0.0005183141031772674,
+      "harm_over_0p05": 0.10102899906454631,
+      "usage": 1.0,
+      "feasible": false
+    },
+    {
+      "kind": "mean_gain",
+      "amount": 0.0,
+      "depth": 2,
+      "margin": 0.0,
+      "mean_iou_gain": 0.00467235750149087,
+      "harm_over_0p05": 0.03835360149672591,
+      "usage": 0.7904583723105706,
+      "feasible": true
+    },
+    {
+      "kind": "mean_gain",
+      "amount": 0.0,
+      "depth": 2,
+      "margin": 0.0025,
+      "mean_iou_gain": 0.004577082000751019,
+      "harm_over_0p05": 0.03461178671655753,
+      "usage": 0.29653882132834425,
+      "feasible": true
+    },
+    {
+      "kind": "mean_gain",
+      "amount": 0.0,
+      "depth": 2,
+      "margin": 0.005,
+      "mean_iou_gain": 0.0038672617039129877,
+      "harm_over_0p05": 0.026192703461178673,
+      "usage": 0.1449953227315248,
+      "feasible": true
+    },
+    {
+      "kind": "mean_gain",
+      "amount": 0.0,
+      "depth": 2,
+      "margin": 0.01,
+      "mean_iou_gain": 0.0035930494805687923,
+      "harm_over_0p05": 0.013096351730589336,
+      "usage": 0.07951356407857811,
+      "feasible": true
+    },
+    {
+      "kind": "mean_gain",
+      "amount": 0.0,
+      "depth": 3,
+      "margin": 0.0,
+      "mean_iou_gain": 0.004522026001758879,
+      "harm_over_0p05": 0.03086997193638915,
+      "usage": 0.7455565949485501,
+      "feasible": true
+    },
+    {
+      "kind": "mean_gain",
+      "amount": 0.0,
+      "depth": 3,
+      "margin": 0.0025,
+      "mean_iou_gain": 0.004335045641590396,
+      "harm_over_0p05": 0.026192703461178673,
+      "usage": 0.31805425631431244,
+      "feasible": true
+    },
+    {
+      "kind": "mean_gain",
+      "amount": 0.0,
+      "depth": 3,
+      "margin": 0.005,
+      "mean_iou_gain": 0.0037967849351000513,
+      "harm_over_0p05": 0.023386342376052385,
+      "usage": 0.14873713751169318,
+      "feasible": true
+    },
+    {
+      "kind": "mean_gain",
+      "amount": 0.0,
+      "depth": 3,
+      "margin": 0.01,
+      "mean_iou_gain": 0.003327693018499789,
+      "harm_over_0p05": 0.014967259120673527,
+      "usage": 0.07951356407857811,
+      "feasible": true
+    }
+  ],
+  "outer_quantiles": {
+    "five_or_more": {
+      "q": 1.0180469704613564,
+      "n": 186,
+      "rank": 169
+    },
+    "two_to_four": {
+      "q": 0.6099367426444824,
+      "n": 241,
+      "rank": 218
+    },
+    "one": {
+      "q": 0.3323674384782187,
+      "n": 108,
+      "rank": 99
+    }
+  },
+  "hgb_seeds": [
+    4801,
+    4802
+  ],
+  "bootstrap_seed": 4809,
+  "bootstrap_replicates": 1500,
+  "source_sha256": "8820cd98f1919599cc6bddeb2772390bab95952f1ba517c2c0b53d30c90b0e14",
+  "input_sha256": {
+    "matched_predictions": "5aa85e6c6e46ad798fbb9abac4670f80090f7d2cd18bc56ac81f294c8e1cc257",
+    "annotations": "c835be652f0c002897be51e74deedd16a1dcee0b7230f19c0456fba772f694af",
+    "images_zip": "f7bc9be8ba96605bc578d05d0b29f7759b46f93ad624dc00fdc9daacd71c9db2",
+    "firstHalf_train_images.txt": "0c638ff047dd0dbb1128fb4cc14090197a8a75bb10e5679849365315627843e7",
+    "secondHalf_test_images.txt": "b60709753b499d5d345670a8b78a5bd8e02e857079a0c65db40cbb8d7b95c386",
+    "secondHalf_val_images.txt": "83473be0032a79fdf6a56f1c50f353fd261e6bcd44a5a8c30cfc3448b7bb4724"
+  },
+  "inference_uses_ground_truth": false,
+  "matched_training_cohort_selected_using_ground_truth": true,
+  "full_ap_scope": [
+    "person",
+    "bike",
+    "car",
+    "motor",
+    "bus",
+    "truck",
+    "traffic light"
+  ],
+  "coco_max_detections": 100,
+  "confidence_floor": 0.001,
+  "post_correction_class_nms_iou": 0.7,
+  "primary_test_quality_rule": "Quarantine every image in a byte-identical group with conflicting box annotations; retain all images for a separately labeled sensitivity analysis.",
+  "quarantined_image_ids": [
+    "bdae005f-3d4f771f.jpg",
+    "bdae005f-7e7e0f56.jpg"
+  ],
+  "quarantine_evidence": [
+    {
+      "image_ids": [
+        "bdae005f-3d4f771f.jpg",
+        "bdae005f-7e7e0f56.jpg"
+      ],
+      "image_sha256": "e42e849e35e787efbb125a0f40a43e0cff792cbdf97132014b586ae62036e439",
+      "box_annotation_sha256": {
+        "bdae005f-3d4f771f.jpg": "c516e59683a468c74f939270e37cb6119a9506a08f8d9d83fcf16f7ec4ce60ff",
+        "bdae005f-7e7e0f56.jpg": "b434ee5c59a88067a67c8788477682d6a3e8ac8f47356c03516defc3e20e6ef3"
+      },
+      "conflicting_annotations": true
+    }
+  ],
+  "bootstrap_cluster": "Image-content SHA256, grouping duplicate image bytes together",
+  "full_ap_not_official_bdd_ten_class_metric": true
+}

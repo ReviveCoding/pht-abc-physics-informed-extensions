@@ -45,6 +45,8 @@ jobs:
           python -m pip install build
       - name: Audit repository
         run: python scripts/repository_audit.py
+      - name: Verify published experimental evidence
+        run: python scripts/verify_v13.py
       - name: Run cumulative tests
         run: python scripts/run_tests.py
       - name: Build package

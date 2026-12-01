@@ -2,7 +2,7 @@
 
 잔여수명 예측, 객체 위치 보정, 불확실성 보정, 인증 가능한 PDE 계산, 가치 기반 관측 의사결정을 연구하는 비공개 저장소입니다.
 
-현재 체크포인트는 **v0.12.0-private**입니다.
+현재 체크포인트는 **v0.13.0-private**입니다.
 
 ## 연구 구성
 
@@ -10,6 +10,18 @@
 - **ABC 위치 보정**: 신뢰도 기반 box correction, geometry 및 range 진단, NMS-aware 후보 선택, outer-region calibration
 - **인증 가능한 수치 계산**: QoI certificate를 사용하는 sparse PDE solve, pre-solve routing, 안전한 fallback
 - **가치 기반 관측**: 서로 다른 비용과 정보량을 가진 측정 action, uncertainty-aware selection, deadline-aware execution
+
+## v0.13.0 결과
+
+| 실험 | 결과 |
+|---|---|
+| 합성 PHT, 평가 시드 30개 | 전환 규칙을 추가하자 38,400건 중 해로운 전환이 1,696건에서 1,344건으로 줄었고, macro RMSE는 3.414에서 3.426으로 변했습니다. |
+| C-MAPSS, 4개 하위 데이터셋 × 학습 시드 30개 | 평균 RMSE는 수정 전 gate 25.212, 축 수정 후 24.444, HGB 23.179, 검증 엔진에서 전환을 제한한 gate 23.153이었습니다. 마지막 두 방법의 차이에 대한 신뢰구간은 0을 포함합니다. |
+| 합성 ABC joint shift | 개별 shift로 학습한 정책이 복합 shift의 NMS 손실을 0.04339에서 0.02631로 낮췄습니다. 별도로 joint-shift 데이터를 사용해 보정한 영역은 새 장면 2,400개에서 coverage 91.25%, 평균 면적비 2.417을 기록했습니다. |
+| BDD100K 기존 검증 영상 2,498장 | 7개 클래스 AP는 기본 검출기 0.152641, 전체 ABC 0.149248, 개발 영상에서 클래스별 보정량을 선택한 방법 0.153368이었습니다. 매칭 객체의 영역은 90.98%를 포함했으며 평균 면적비는 3.282였습니다. |
+| PDE 4,096 자유도 | 인증을 포함한 전체 요청의 평균 처리시간은 cold 8.688 ms, 고정 warm start 6.924 ms, 학습 라우터 14.424 ms였습니다. 두 실행 모두 4,800건 전체가 허용오차를 충족했습니다. |
+
+[실험별 코드와 근거](docs/v13/EVIDENCE.md) · [성과와 적용 범위](docs/v13/CLAIM_MATRIX.md) · [실데이터 검산](docs/v13/REAL_DATA_AUDIT.json) · [재현 절차](docs/v13/REPRODUCE.md)
 
 ## v0.12.0 핵심 결과
 
@@ -32,10 +44,11 @@ python -m pip install -e .
 
 ```bash
 python scripts/repository_audit.py
+python scripts/verify_v13.py
 python scripts/run_tests.py
 ```
 
-정리된 v1-v12 스냅샷은 **229개 테스트를 통과**합니다.
+v13은 누적 테스트 241개와 결과표 재집계 검증을 수행합니다.
 
 ## v0.12 합성 benchmark 재현
 

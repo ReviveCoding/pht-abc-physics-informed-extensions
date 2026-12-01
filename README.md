@@ -2,7 +2,7 @@
 
 Reliability-first research code for remaining-useful-life prognostics, object-localization correction, calibrated uncertainty, certified PDE routing, and value-aware measurement decisions.
 
-This is a private research repository. The current checkpoint is **v0.12.0-private**.
+This is a private research repository. The current checkpoint is **v0.13.0-private**.
 
 ## Research areas
 
@@ -10,6 +10,18 @@ This is a private research repository. The current checkpoint is **v0.12.0-priva
 - **ABC localization**: confidence-aware box correction, geometry and range diagnostics, NMS-aware candidate selection, and calibrated outer regions.
 - **Certified numerical decisions**: sparse PDE solvers with QoI certificates, pre-solve routing, and safe fallback.
 - **Value-aware observation**: heterogeneous measurement actions, uncertainty-aware selection, and deadline-aware execution.
+
+## v0.13.0 results
+
+| Experiment | Result |
+|---|---|
+| Synthetic PHT, 30 confirmation seeds | The veto reduced harmful switches from 1,696 to 1,344 across 38,400 cases. Macro RMSE changed from 3.414 to 3.426. |
+| C-MAPSS, four subsets and 30 training seeds | Mean RMSE was 25.212 with the historical development axis, 24.444 after correction, 23.179 for HGB, and 23.153 for guarded routing. The paired guarded-minus-HGB interval spans zero. |
+| Synthetic ABC joint shift | Point selection fitted on the separate shifts reduced NMS loss from 0.04339 to 0.02631. A separately calibrated region covered 91.25% of 2,400 fresh joint-shift scenes at an area ratio of 2.417. |
+| Historical BDD100K, 2,498 images | Seven-class AP was 0.152641 for the detector, 0.149248 for full ABC, and 0.153368 for development-selected class fractions. On matched objects, the buffered region covered 90.98% of eligible images at an area ratio of 3.282. |
+| Manufactured PDE, 4,096 DOF | Full-request mean latency was 8.688 ms cold, 6.924 ms with a fixed warm start and 14.424 ms with the learned router. All 4,800 requests in each of two runs met tolerance. |
+
+[Source and experiment index](docs/v13/EVIDENCE.md) · [Claim matrix](docs/v13/CLAIM_MATRIX.md) · [Real-data audit](docs/v13/REAL_DATA_AUDIT.json) · [Reproduction commands](docs/v13/REPRODUCE.md) · [Numerical results](selected_results/v13/summary.json)
 
 ## v0.12.0 highlights
 
@@ -36,10 +48,11 @@ Run the repository audit and all cumulative test suites:
 
 ```bash
 python scripts/repository_audit.py
+python scripts/verify_v13.py
 python scripts/run_tests.py
 ```
 
-The polished v1-v12 snapshot contains **229 passing tests**.
+The current release runs 241 cumulative tests and reconstructs the v13 numerical summary from its result tables.
 
 ## Reproducing the v0.12 synthetic benchmark
 
@@ -67,7 +80,7 @@ External datasets are not distributed in this repository.
 ## Repository layout
 
 ```text
-src/                 Versioned research modules, v1 through v12
+src/                 Versioned research modules, v1 through v13
 tests/               Cumulative regression and contract tests
 benchmarks/          Baseline definitions and frozen reference registries
 scripts/             Test, audit, experiment, and packaging utilities

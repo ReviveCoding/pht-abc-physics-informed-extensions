@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pht-abc-physics-informed-extensions"
-version = "0.12.0"
+version = "0.13.0"
 description = "Reliability-first research code for PHT prognostics, ABC localization, calibrated uncertainty, certified PDE routing, and value-aware decisions."
 readme = "README.md"
 requires-python = ">=3.12"
@@ -30,6 +30,7 @@ dependencies = [
   "scipy>=1.13,<2",
   "scikit-learn>=1.5,<2",
   "pandas>=2.2,<3",
+  "pycocotools==2.0.11",
   "torch>=2.2,<3",
   "xgboost>=2.1,<4",
 ]

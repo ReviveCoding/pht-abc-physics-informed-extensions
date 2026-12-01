@@ -20,8 +20,9 @@ SUITES = [
     "tests/tests_v10",
     "tests/tests_v11",
     "tests/tests_v12",
+    "tests/tests_v13",
 ]
-EXPECTED_TESTS = 229
+EXPECTED_TESTS = 241
 
 
 def main() -> int:
@@ -30,6 +31,8 @@ def main() -> int:
     env.setdefault("OMP_NUM_THREADS", "1")
     env.setdefault("MKL_NUM_THREADS", "1")
     env["PYTHONPATH"] = str(ROOT / "src") + os.pathsep + env.get("PYTHONPATH", "")
+
+    env.setdefault("PHT_ABC_V12_RESULTS", str(ROOT / "selected_results/v12"))
 
     total = 0
     for relative in SUITES:

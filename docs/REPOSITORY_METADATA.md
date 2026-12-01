@@ -14,6 +14,8 @@ Reliability-first research code for PHT prognostics, ABC localization, calibrate
 - conformal-prediction
 - reliability-engineering
 - partial-differential-equations
+- bdd100k
+- cmapss
 - decision-making
 - trustworthy-ai
 

@@ -1,5 +1,7 @@
 # Claim Boundaries
 
+The current v0.13 results include repeated C-MAPSS training, seven-class historical BDD100K AP, new synthetic joint-shift tests and full-request PDE timing. [v0.13 claim matrix](v13/CLAIM_MATRIX.md) · [Experimental sources](v13/EVIDENCE.md)
+
 ## Supported within the declared v0.12 research benchmarks
 
 - Multi-axis failure-mode diagnosis can materially improve specialist routing under the declared synthetic PHT corruption mechanisms.
@@ -9,7 +11,7 @@
 - A pre-solve router can reduce certified solve time on the declared 4,096-DOF manufactured PDE family while retaining cold fallback.
 - Heterogeneous observation actions can make value-aware selection useful in the declared synthetic decision model.
 
-## Not established
+## Boundaries of the v0.12 checkpoint
 
 - Numerical reproduction of the published PHT C-MAPSS results.
 - Superiority on C-MAPSS under repeated training seeds.
