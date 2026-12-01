@@ -1,0 +1,37 @@
+{
+  "status": "completed",
+  "configuration_sha256": "85b4997194ae2fc7f0637d72126fcdd7caed0040d499cab9a9e8224028a0ec75",
+  "shards": [
+    {
+      "cpu": 4,
+      "images": 1667,
+      "detections": 344991,
+      "bootstrap_detections": 1124,
+      "elapsed_seconds": 1085.8668158090004,
+      "prediction_file": "predictions_0.jsonl.gz",
+      "prediction_sha256": "d791cf6592436f7b605a16389d3efaf84f5d1712389641f65db719c67f542d17"
+    },
+    {
+      "cpu": 5,
+      "images": 1667,
+      "detections": 347600,
+      "bootstrap_detections": 1096,
+      "elapsed_seconds": 1052.8892321449966,
+      "prediction_file": "predictions_1.jsonl.gz",
+      "prediction_sha256": "c04d81bb7d1e9f983926bc518c7a42965502870ae3d1d7b1069ca1d8c651b1e6"
+    },
+    {
+      "cpu": 6,
+      "images": 1666,
+      "detections": 341589,
+      "bootstrap_detections": 1093,
+      "elapsed_seconds": 1066.3723027519954,
+      "prediction_file": "predictions_2.jsonl.gz",
+      "prediction_sha256": "dbf578cc5b02d8f92d1a19d85d39ad12343f00a072cf915756c428a728a28517"
+    }
+  ],
+  "images": 5000,
+  "detections": 1034180,
+  "elapsed_seconds": 1086.9181750049975,
+  "prediction_data_location": "External private dataset directory, not redistributed."
+}

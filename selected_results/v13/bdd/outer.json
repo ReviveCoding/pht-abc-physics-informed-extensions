@@ -1,0 +1,58 @@
+{
+  "fit_images": 1740,
+  "calibration_images": 576,
+  "quantiles": {
+    "global": {
+      "all": 0.4346896488577389
+    },
+    "by_count": {
+      "five_or_more": 0.47247517409164363,
+      "one": 0.18543819230750758,
+      "two_to_four": 0.3395060287063223
+    },
+    "directional": {
+      "all": 5.119516313288605
+    },
+    "directional_buffered": {
+      "all": 5.475530912689897
+    }
+  },
+  "metrics": [
+    {
+      "method": "global",
+      "images": 2305,
+      "covered": 2074,
+      "objects": 11771,
+      "area_sum": 40964.85801268169,
+      "coverage": 0.8997830802603037,
+      "mean_area_ratio": 3.480151050266051
+    },
+    {
+      "method": "by_count",
+      "images": 2305,
+      "covered": 2065,
+      "objects": 11771,
+      "area_sum": 42798.82711507453,
+      "coverage": 0.89587852494577,
+      "mean_area_ratio": 3.6359550688195164
+    },
+    {
+      "method": "directional",
+      "images": 2305,
+      "covered": 2052,
+      "objects": 11771,
+      "area_sum": 36388.85737923207,
+      "coverage": 0.8902386117136659,
+      "mean_area_ratio": 3.091398978781078
+    },
+    {
+      "method": "directional_buffered",
+      "images": 2305,
+      "covered": 2097,
+      "objects": 11771,
+      "area_sum": 38635.2466332048,
+      "coverage": 0.909761388286334,
+      "mean_area_ratio": 3.282239965440897
+    }
+  ]
+}

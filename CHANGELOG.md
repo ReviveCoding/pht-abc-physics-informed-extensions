@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.13.0-private (2026-12-01)
+
+- Corrected the development operating-shift axis and reran C-MAPSS on four subsets and 30 training seeds.
+- Verified synthetic PHT switching, ABC generalization, target-calibrated regions and full-request PDE timing on fresh seeds.
+- Rescored the original 5,000-image BDD prediction archive, including primary and sensitivity AP, paired uncertainty and matched-object regions.
+- Added executable evidence verification to CI and per-version release notes and evidence archives. [Source and result index](docs/v13/EVIDENCE.md)
+
 ## 0.12.0-private - Bottleneck Resolution and Repository Release
 
 - Added multi-axis PHT quality diagnostics, specialist routing, and hard load-OOD shields.

@@ -1,0 +1,849 @@
+{
+  "commit": "7ea732794a1760792f3d85418cb358b07fe8ef82",
+  "runner_path": "scripts/v12/run_cmapss_multiseed.py",
+  "source_git_blob": "f518ed8d261bf26af7abc78d3b9f33de06db7b0a",
+  "result_path": "selected_results/v12/cmapss_multiseed.json",
+  "result_git_blob": "677708ba780ad7e8386a1d1df6426d9ace5edc83",
+  "extracted_metrics": [
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 15.39459813444452
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 15.17489549170333
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 23.038829992634124
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 16.640951847386454
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 21.252522040425678
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 18.62235053527866
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 18.912228460391354
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 19.222055759572267
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 14.908022551969182
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 17.498419743017717
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 16.147532016675058
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 16.003398895263672
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 19.624667801179392
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 16.209880828857422
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 21.049349153378575
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 17.764135360717773
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 19.22065620718256
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 19.749250411987305
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 15.922754880598879
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 21.828195571899414
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 14.814435083725844
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 15.118014765759458
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 18.525839372509857
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 15.060100174597284
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 20.876112254525356
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 19.037857914599833
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 18.936560462224556
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 19.188400297097882
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 14.617848818408136
+    },
+    {
+      "dataset": "FD001",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 24.291504751041522
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 18.978197536673324
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 19.713397979736328
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 48.556759145718196
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 26.38911247253418
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 25.99667330716569
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 28.730924606323242
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 20.795917848219926
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 22.827232360839844
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 19.266888639794185
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 36.44142150878906
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 18.22661358316764
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 19.030004501342773
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 43.64451175121773
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 31.9832820892334
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 26.6690454907759
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 26.669044494628906
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 21.198345065881625
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 21.948686599731445
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 18.455168943469968
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 37.91407775878906
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 18.819248330160967
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 19.423686981201172
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 46.31968857224755
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 26.336801528930664
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 26.388202213002764
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 28.927461624145508
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 21.63585778253524
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 22.009010314941406
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 20.024576936707412
+    },
+    {
+      "dataset": "FD002",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 23.70306396484375
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 15.97108869342086
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 17.472331543937702
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 21.78455978041951
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 18.843433742985333
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 22.05690357388477
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 20.77510674204325
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 15.604943886730679
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 18.72553337317113
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 15.86757727042391
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 18.9943624804385
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 17.065506171563353
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 18.368792853632836
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 22.27947476287545
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 21.817877130687325
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 23.187146469352896
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 20.976663506089466
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 16.19723769700646
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 18.81482616081024
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 16.622449440824518
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 20.29219018589297
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 16.544128057389365
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 17.61833957204195
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 20.920365450254362
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 18.430363470763357
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 22.24380828086659
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 21.250922686660296
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 16.506854834737815
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 19.061627923119175
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 16.334316967592155
+    },
+    {
+      "dataset": "FD003",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 18.547809489640336
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 20.298543812279718
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 22.778011322021484
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 49.717312870126555
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 26.661359786987305
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 30.248375695514117
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 35.59414291381836
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 23.74938502602016
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 24.445594787597656
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 20.467414926162675
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1201,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 79.80903625488281
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 21.256660510282238
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 23.285617303184853
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 52.71450954830486
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 40.25703808332716
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 31.717575410861944
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 38.83264434755277
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 24.59876846143635
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 26.148053151830474
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 22.00698557684183
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1202,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 77.12540870346137
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "hgb",
+      "rmse": 20.09288527145613
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "clean",
+      "method": "multi_axis_gate",
+      "rmse": 21.730186721665984
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "hgb",
+      "rmse": 49.11763441564423
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "noisy",
+      "method": "multi_axis_gate",
+      "rmse": 41.95864612226404
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "hgb",
+      "rmse": 30.951167758502923
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "missing",
+      "method": "multi_axis_gate",
+      "rmse": 36.40698896511004
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "short",
+      "method": "hgb",
+      "rmse": 23.950952432508828
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "short",
+      "method": "multi_axis_gate",
+      "rmse": 24.793430533487758
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "hgb",
+      "rmse": 20.26680604306063
+    },
+    {
+      "dataset": "FD004",
+      "seed": 1203,
+      "condition": "opshift",
+      "method": "multi_axis_gate",
+      "rmse": 46.505190139329365
+    }
+  ]
+}

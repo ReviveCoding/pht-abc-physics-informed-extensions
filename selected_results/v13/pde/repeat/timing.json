@@ -1,0 +1,16 @@
+{
+  "timer": "perf_counter_ns",
+  "replicates": 3,
+  "offline_training_seconds": 2.222101893999934,
+  "processor": "x86_64",
+  "platform": "Linux",
+  "numpy": "2.3.5",
+  "cpu_affinity": [
+    7
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

@@ -1,5 +1,7 @@
 # Reproducibility
 
+The current release includes verified real-data inputs, case-level measurements and a replay procedure for each experiment. [v0.13 reproduction](v13/REPRODUCE.md)
+
 ## Supported environments
 
 - Python 3.12

@@ -1,0 +1,38 @@
+{
+  "deterministic_replay": {
+    "bdd": {
+      "file_list_sha256": "d711d3806acddd5909e911b821d8d6eeb5d684c70c902899776a8899117586df",
+      "files": 5
+    },
+    "cmapss": {
+      "file_list_sha256": "77d2f5a052c5797a047c0e1feaa7d57cd3e394c28237c1a947deaa366fd7ea54",
+      "files": 121
+    },
+    "outer": {
+      "file_list_sha256": "32b3b4eaf10e58b82a2736af9145181449d937343966d01c2b4922c125652ffa",
+      "files": 2
+    },
+    "pht": {
+      "file_list_sha256": "b3f1b5881dc6038e61e718d04fd61a77027b987ae1f94d3feaf98fdf9f2ec888",
+      "files": 2
+    },
+    "vision": {
+      "file_list_sha256": "7bb093a61b28d125ae7fe3789fe8e3b4ee1112cd31824a39cc79acceacd69201",
+      "files": 3
+    }
+  },
+  "pde_validation": "Both recorded executions have 4,800 valid certificates on the identical case grid.",
+  "source_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bdd.py": "690c020a4e5b31890dac8171e4af19fd5f5dc69d9a57a2f9b52d0877e529b50e",
+    "bdd_inputs.py": "12a39057be762c5b3a0bbf2348909a121b4cd290a98868a456ee2aea71203963",
+    "cmapss.py": "0aa024644117a9ab98f3bd14327b8ca7702b47f0953cfedc8adc8d42e1e118c7",
+    "cmapss_reference.py": "10aa4c70a6f84b491f944870808b0fe3e0ee792eb86381001f9017d0b7a55189",
+    "evidence_io.py": "0423fdbfbe0d8c9c2ee208618b434ac511614e18a10d5af13c883520ca12f2b9",
+    "outer.py": "5160ece0c28f6eb52b3f9fd5d65ab51582447f242e41fde0e2aa6eff835d3b22",
+    "pde.py": "116e3a5da160e365308cc4a9798a21fd9cc7d7c601ea736c2ce1a6f5efb4c45f",
+    "pht.py": "357eabdd2a09d3de4e74d4511003f8c1df60c713deb1cb6ab4fffa4c5d3b6ac6",
+    "vision.py": "e0b516976ec83f03a133037c2070e92e792e3f1aa63864cee90c00c85fb929a3"
+  },
+  "total_files": 133
+}

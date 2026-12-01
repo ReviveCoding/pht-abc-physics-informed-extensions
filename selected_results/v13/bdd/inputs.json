@@ -1,0 +1,28 @@
+{
+  "archive": "PHT_ABC_v13_BDD_Fresh_Predictions_20261130_PRIVATE.zip",
+  "sha256": "eb7749fd1bfd1b4aac37ff0330291df1753100d629e9a49794d67c317b064fd5",
+  "members": {
+    "predictions_0.jsonl.gz": "d791cf6592436f7b605a16389d3efaf84f5d1712389641f65db719c67f542d17",
+    "predictions_1.jsonl.gz": "c04d81bb7d1e9f983926bc518c7a42965502870ae3d1d7b1069ca1d8c651b1e6",
+    "predictions_2.jsonl.gz": "dbf578cc5b02d8f92d1a19d85d39ad12343f00a072cf915756c428a728a28517",
+    "inference_receipt.json": "1122a181570b4bdd58e314a9e6f3db841cc4b8534b698159a8b5051862d25b39",
+    "detector_frozen_configuration.json": "85b4997194ae2fc7f0637d72126fcdd7caed0040d499cab9a9e8224028a0ec75",
+    "evaluation_frozen_configuration.json": "2c1a0a9e9be223e4e8a1396b821f8cc0cc3880b2effd100908e823e4bda2c6ef"
+  },
+  "raw_input_sha256": {
+    "annotations": "c835be652f0c002897be51e74deedd16a1dcee0b7230f19c0456fba772f694af",
+    "development": "83473be0032a79fdf6a56f1c50f353fd261e6bcd44a5a8c30cfc3448b7bb4724",
+    "test": "b60709753b499d5d345670a8b78a5bd8e02e857079a0c65db40cbb8d7b95c386",
+    "training": "0c638ff047dd0dbb1128fb4cc14090197a8a75bb10e5679849365315627843e7"
+  },
+  "original_inference_runner_sha256": "ec3ba89b5065ed6d299cf8a3250c906510544e2b67a2174fb024f6419fc96743",
+  "original_evaluator_sha256": "8820cd98f1919599cc6bddeb2772390bab95952f1ba517c2c0b53d30c90b0e14",
+  "quarantine": [
+    "bdae005f-3d4f771f.jpg",
+    "bdae005f-7e7e0f56.jpg"
+  ],
+  "inventory": {
+    "images": 5000,
+    "detections": 1034180
+  }
+}

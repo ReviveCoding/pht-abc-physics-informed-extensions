@@ -1,0 +1,114 @@
+{
+  "checkpoint": "v0.13.0-private",
+  "executed_on": "2026-12-01",
+  "cmapss": {
+    "data": "NASA C-MAPSS turbofan run-to-failure benchmark",
+    "source_file_sha256": {
+      "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+      "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+      "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca",
+      "train_FD002.txt": "dac6c4dbc4e7c1bdeb5747da3d313d05c395bb99801b44a002b26a2ba13d788f",
+      "test_FD002.txt": "de7b5bf7e998a985c378488480528b7c02cff1406a46740def362dda8d9b4e02",
+      "RUL_FD002.txt": "c851dd96a6ea6998d3c4a8f834d3c8013aa90e93a6ed950dc826ad0655b2906b",
+      "train_FD003.txt": "2abbe9968cc5e8eb091980f51b20f62bb4127336d3482cb52071d53bf23329e2",
+      "test_FD003.txt": "299babd63c8d987cef079c4a425429f33b3a34797d803bbe2ad48c29dbd0d790",
+      "RUL_FD003.txt": "df1e0566306b174a2de41c67a3e7a51877889598b78643fc3e5685259091b7cb",
+      "train_FD004.txt": "27ef6160b6a1dcb2613a88de9c239f763b223f02cdc41dc5cdedc5dc189b6218",
+      "test_FD004.txt": "1dc675fff0624bac10786927c6715b37d1297657137400d2b1a3138d777a3ba5",
+      "RUL_FD004.txt": "196b836b85a95ac7fdbbf29c5fdf1657382eafa445644d114ffaaf50dc2975e1"
+    },
+    "test_engines": {
+      "FD001": 100,
+      "FD002": 259,
+      "FD003": 100,
+      "FD004": 248
+    },
+    "seeds": [
+      1201,
+      1202,
+      1203,
+      1204,
+      1205,
+      1206,
+      1207,
+      1208,
+      1209,
+      1210,
+      1211,
+      1212,
+      1213,
+      1214,
+      1215,
+      1216,
+      1217,
+      1218,
+      1219,
+      1220,
+      1221,
+      1222,
+      1223,
+      1224,
+      1225,
+      1226,
+      1227,
+      1228,
+      1229,
+      1230
+    ],
+    "seeds_are": "training, engine split and synthetic perturbation repetitions on fixed official test engines",
+    "conditions": [
+      "clean",
+      "noisy",
+      "missing",
+      "short",
+      "opshift"
+    ],
+    "operating_shift": "All time steps, only the three standardized operating-setting channels, additive 1.5. The historical-axis control changes development only.",
+    "target": "Last retained cycle, residual life capped at 125 cycles after the prefix adjustment.",
+    "guard": "Engine-level development holdout; paired conditional upper bounds against HGB.",
+    "paper_architecture": "recurrent proxy in this comparison"
+  },
+  "bdd100k": {
+    "source_file_sha256": {
+      "annotations": "c835be652f0c002897be51e74deedd16a1dcee0b7230f19c0456fba772f694af",
+      "development": "83473be0032a79fdf6a56f1c50f353fd261e6bcd44a5a8c30cfc3448b7bb4724",
+      "test": "b60709753b499d5d345670a8b78a5bd8e02e857079a0c65db40cbb8d7b95c386",
+      "training": "0c638ff047dd0dbb1128fb4cc14090197a8a75bb10e5679849365315627843e7"
+    },
+    "prediction_archive": "PHT_ABC_v13_BDD_Fresh_Predictions_20261130_PRIVATE.zip",
+    "prediction_archive_sha256": "eb7749fd1bfd1b4aac37ff0330291df1753100d629e9a49794d67c317b064fd5",
+    "images": 5000,
+    "detections": 1034180,
+    "development_images": 2500,
+    "test_images": 2500,
+    "primary_images": 2498,
+    "quarantine_ids": [
+      "bdae005f-3d4f771f.jpg",
+      "bdae005f-7e7e0f56.jpg"
+    ],
+    "quarantine_basis": "Quarantine every image in a byte-identical group with conflicting box annotations; retain all images for a separately labeled sensitivity analysis.",
+    "official_original_images_and_weights": "Original detector run is frozen. This release rescored the historical prediction arrays. Original RGB images and weights were not required for scoring.",
+    "data_exposure": "Historical validation images. The inference receipt records no ground truth in prediction generation.",
+    "categories": [
+      "person",
+      "bike",
+      "car",
+      "motor",
+      "bus",
+      "truck",
+      "traffic light"
+    ],
+    "ap_ground_truth_boxes": 37556,
+    "ap_protocol": "COCO AP, all areas, 10 IoU levels from 0.50 to 0.95 in steps of 0.05, maxDet 100 per image per category.",
+    "outer_population": {
+      "primary_matched_images": 2305,
+      "primary_matched_objects": 11771,
+      "definition": "Score >= 0.25 baseline matched to distinct non-crowd objects, same class, IoU >= 0.50."
+    },
+    "original_programs": {
+      "inference_sha256": "ec3ba89b5065ed6d299cf8a3250c906510544e2b67a2174fb024f6419fc96743",
+      "evaluation_sha256": "8820cd98f1919599cc6bddeb2772390bab95952f1ba517c2c0b53d30c90b0e14",
+      "verification": "Digest identifiers recovered. These historical executables were not located; the release scorer is separately versioned."
+    }
+  }
+}
