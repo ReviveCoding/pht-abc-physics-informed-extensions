@@ -29,7 +29,9 @@ def read_predictions(path):
         manifest = {}
         for line in archive.read("SHA256SUMS.txt").decode().splitlines():
             digest, name = line.split()
-            if hashlib.sha256(archive.read(name)).hexdigest() != digest:
+            with archive.open(name) as member:
+                actual = hashlib.file_digest(member, "sha256").hexdigest()
+            if actual != digest:
                 raise ValueError(f"Mismatch in {name}")
             manifest[name] = digest
         receipt = json.loads(archive.read("inference_receipt.json"))
@@ -96,6 +98,14 @@ def keep_nms(box, score, limit=0.7):
 def measure(names, frames, annotations, weights, jackknife=None):
     output = {}
     images = [{"id": i} for i in range(1, len(names) + 1)]
+    if jackknife is not None:
+        order = sorted(
+            range(len(names)),
+            key=lambda i: hashlib.sha256(
+                ("ap-block:" + names[i]).encode()
+            ).digest(),
+        )
+        jackknife_groups = np.array_split(order, 20)
     for cat, label in CATEGORIES.items():
         gt, dt = [], []
         for image_id, name in enumerate(names, 1):
@@ -161,15 +171,9 @@ def measure(names, frames, annotations, weights, jackknife=None):
         )
         if jackknife is not None:
             # One category and one area range leave exactly one entry per image.
-            order = sorted(
-                range(len(names)),
-                key=lambda i: hashlib.sha256(
-                    ("ap-block:" + names[i]).encode()
-                ).digest(),
-            )
             original = ev.evalImgs
             assert len(original) == len(names)
-            for group, index in enumerate(np.array_split(order, 20)):
+            for group, index in enumerate(jackknife_groups):
                 ev.evalImgs = original.copy()
                 for j in index:
                     ev.evalImgs[int(j)] = None
