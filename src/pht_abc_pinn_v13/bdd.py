@@ -95,8 +95,27 @@ def keep_nms(box, score, limit=0.7):
     return np.array(keep, dtype=int)
 
 
-def measure(names, frames, annotations, weights, jackknife=None):
+def prepare_ground_truth(names, annotations):
+    by_category = {cat: [] for cat in CATEGORIES}
+    for image_id, name in enumerate(names, 1):
+        for cat, x1, y1, x2, y2, crowd in annotations[name]:
+            if cat in by_category:
+                category = by_category[cat]
+                category.append(dict(
+                    id=len(category) + 1,
+                    image_id=image_id,
+                    category_id=cat + 1,
+                    iscrowd=crowd,
+                    bbox=[x1, y1, x2 - x1, y2 - y1],
+                    area=(x2 - x1) * (y2 - y1),
+                ))
+    return by_category
+
+
+def measure(names, frames, annotations, weights, jackknife=None, *, ground_truth=None, categories=CATEGORIES):
     output = {}
+    if ground_truth is None:
+        ground_truth = prepare_ground_truth(names, annotations)
     images = [{"id": i} for i in range(1, len(names) + 1)]
     if jackknife is not None:
         order = sorted(
@@ -106,21 +125,11 @@ def measure(names, frames, annotations, weights, jackknife=None):
             ).digest(),
         )
         jackknife_groups = np.array_split(order, 20)
-    for cat, label in CATEGORIES.items():
-        gt, dt = [], []
+    for cat, label in categories.items():
+        # COCOeval assigns an ignore flag to annotations while preparing an evaluation.
+        gt = [annotation.copy() for annotation in ground_truth[cat]]
+        dt = []
         for image_id, name in enumerate(names, 1):
-            for k, x1, y1, x2, y2, crowd in annotations[name]:
-                if k == cat:
-                    gt.append(
-                        dict(
-                            id=len(gt) + 1,
-                            image_id=image_id,
-                            category_id=cat + 1,
-                            iscrowd=crowd,
-                            bbox=[x1, y1, x2 - x1, y2 - y1],
-                            area=(x2 - x1) * (y2 - y1),
-                        )
-                    )
             base, abc, scores, classes = frames[name]
             sel = classes == cat
             boxes = base[sel] + weights[cat] * (abc[sel] - base[sel])
@@ -185,6 +194,34 @@ def measure(names, frames, annotations, weights, jackknife=None):
                 )
             ev.evalImgs = original
     return output
+
+
+def evaluate_policies(names, frames, annotations, policies, *, with_jackknife):
+    # A category's detections only depend on its own blend weight. Results stay
+    # local to this ordered cohort and its jackknife configuration.
+    targets = prepare_ground_truth(names, annotations)
+    by_weight = {}
+    for method, weights in policies:
+        missing = {
+            cat: label for cat, label in CATEGORIES.items()
+            if (cat, weights[cat]) not in by_weight
+        }
+        new_blocks = [] if with_jackknife else None
+        new_stats = measure(
+            names, frames, annotations, weights, new_blocks,
+            ground_truth=targets, categories=missing,
+        ) if missing else {}
+        for cat, stats in new_stats.items():
+            blocks = tuple(
+                r for r in (new_blocks or ()) if r["category"] == CATEGORIES[cat]
+            )
+            by_weight[cat, weights[cat]] = (stats, blocks)
+        stats, blocks = {}, []
+        for cat in CATEGORIES:
+            result, category_blocks = by_weight[cat, weights[cat]]
+            stats[cat] = result
+            blocks.extend(category_blocks)
+        yield method, stats, blocks
 
 
 def dev_bucket(name):
@@ -292,11 +329,12 @@ def outer_measure(fit_ids, calibration, test, frames, annotations, weights):
         ("directional", True, False, 0.90),
         ("directional_buffered", True, False, 0.925),
     ]
+    raw_needs = [float(row[3].max()) for row in cal]
+    directional_needs = [
+        float(np.max(row[3] / edge)) for row, edge in zip(cal, cal_edge)
+    ]
     for label, adaptive, grouped, level in variants:
-        needs = [
-            float(np.max(z[3] / edge)) if adaptive else float(z[3].max())
-            for z, edge in zip(cal, cal_edge)
-        ]
+        needs = directional_needs if adaptive else raw_needs
         if grouped:
             qdict = {
                 g: quantile(
@@ -357,7 +395,12 @@ def run(archive, cache, out):
     tune = sorted(n for n in dev if dev_bucket(n) < 6)
     cal = sorted(set(dev) - set(tune))
     fixed = lambda amount: dict.fromkeys(CATEGORIES, amount)
-    grid = {a: measure(tune, frames, annotations, fixed(a)) for a in GRID}
+    targets = prepare_ground_truth(tune, annotations)
+    grid = {
+        a: measure(tune, frames, annotations, fixed(a), ground_truth=targets)
+        for a in GRID
+    }
+    del targets
     selected = {c: min(GRID, key=lambda a: (-grid[a][c]["ap"], a)) for c in CATEGORIES}
     dump_json(
         out / "policy.json",
@@ -371,15 +414,15 @@ def run(archive, cache, out):
     rows = []
     jackknife = []
     for cohort, ids in (("primary", primary), ("sensitivity", sorted(test))):
-        for method, weights in (
+        policies = (
             ("detector", fixed(0)),
             ("full_abc", fixed(1)),
             ("dev_class_blend", selected),
+        )
+        for method, stats, blocks in evaluate_policies(
+            ids, frames, annotations, policies, with_jackknife=(cohort == "primary")
         ):
-            blocks = [] if cohort == "primary" else None
-            stats = measure(ids, frames, annotations, weights, blocks)
-            if blocks is not None:
-                jackknife.extend(dict(method=method, **row) for row in blocks)
+            jackknife.extend(dict(method=method, **row) for row in blocks)
             rows.extend(
                 dict(
                     cohort=cohort,
