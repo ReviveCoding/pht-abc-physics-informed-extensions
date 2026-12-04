@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import os
 import re
 import sys
 from pathlib import Path
@@ -100,31 +101,43 @@ def contains_provenance_marker(text: str) -> bool:
     return False
 
 
+def inventory() -> tuple[list[Path], list[str]]:
+    files = []
+    problems = []
+    for parent, directories, children in os.walk(ROOT, followlinks=False):
+        if ".git" in directories:
+            directories.remove(".git")
+        for name in directories:
+            if name in {"__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache"}:
+                problems.append(f"Cache directory: {(Path(parent) / name).relative_to(ROOT)}")
+        for name in children:
+            path = Path(parent) / name
+            rel = path.relative_to(ROOT)
+            if ".git" in rel.parts or not path.is_file():
+                continue
+            suffix = path.suffix.lower()
+            if suffix in {".pyc", ".pyo", ".log"}:
+                problems.append(f"Generated or environment-specific file: {rel}")
+            if suffix in SKIP_SUFFIXES or rel.as_posix() == MANIFEST.name:
+                continue
+            if not any(part in SKIP_DIRS or part.endswith(".egg-info") for part in rel.parts):
+                files.append(path)
+    return sorted(files, key=lambda path: path.relative_to(ROOT).as_posix()), problems
+
+
 def tracked_files() -> list[Path]:
-    files: list[Path] = []
-    for path in ROOT.rglob("*"):
-        if not path.is_file():
-            continue
-        rel = path.relative_to(ROOT)
-        if any(part in SKIP_DIRS or part.endswith(".egg-info") for part in rel.parts):
-            continue
-        if path.suffix.lower() in SKIP_SUFFIXES:
-            continue
-        if rel.as_posix() == MANIFEST.name:
-            continue
-        files.append(path)
-    return sorted(files, key=lambda item: item.relative_to(ROOT).as_posix())
+    return inventory()[0]
 
 
-def write_manifest() -> None:
+def write_manifest(files: list[Path] | None = None) -> None:
     lines = []
-    for path in tracked_files():
+    for path in files if files is not None else tracked_files():
         rel = path.relative_to(ROOT).as_posix()
         lines.append(f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {rel}")
     MANIFEST.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def verify_manifest() -> list[str]:
+def verify_manifest(files: list[Path] | None = None) -> list[str]:
     if not MANIFEST.exists():
         return ["SOURCE_MANIFEST.sha256 is missing."]
 
@@ -136,7 +149,7 @@ def verify_manifest() -> list[str]:
         digest, rel = line.split("  ", 1)
         expected[rel] = digest
 
-    actual = {path.relative_to(ROOT).as_posix(): path for path in tracked_files()}
+    actual = {path.relative_to(ROOT).as_posix(): path for path in (files if files is not None else tracked_files())}
     missing = sorted(set(expected) - set(actual))
     extra = sorted(set(actual) - set(expected))
     if missing:
@@ -150,9 +163,9 @@ def verify_manifest() -> list[str]:
     return problems
 
 
-def scan_text() -> list[str]:
+def scan_text(files: list[Path] | None = None) -> list[str]:
     problems: list[str] = []
-    for path in tracked_files():
+    for path in files if files is not None else tracked_files():
         if path.suffix.lower() not in TEXT_SUFFIXES and path.name not in {"LICENSE", "Dockerfile"}:
             continue
         try:
@@ -174,16 +187,7 @@ def scan_text() -> list[str]:
 
 
 def scan_tree() -> list[str]:
-    problems: list[str] = []
-    for path in ROOT.rglob("*"):
-        rel = path.relative_to(ROOT)
-        if ".git" in rel.parts:
-            continue
-        if path.is_dir() and path.name in {"__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache"}:
-            problems.append(f"Cache directory: {rel}")
-        if path.is_file() and path.suffix.lower() in {".pyc", ".pyo", ".log"}:
-            problems.append(f"Generated or environment-specific file: {rel}")
-    return problems
+    return inventory()[1]
 
 
 def main() -> int:
@@ -191,16 +195,17 @@ def main() -> int:
     parser.add_argument("--write-manifest", action="store_true")
     args = parser.parse_args()
 
+    files, tree_problems = inventory()
     if args.write_manifest:
-        write_manifest()
+        write_manifest(files)
 
-    problems = scan_tree() + scan_text() + verify_manifest()
+    problems = tree_problems + scan_text(files) + verify_manifest(files)
     if problems:
         for problem in problems:
             print(problem, file=sys.stderr)
         return 1
 
-    print(f"Repository audit passed for {len(tracked_files())} manifested files.")
+    print(f"Repository audit passed for {len(files)} manifested files.")
     return 0
 
 
