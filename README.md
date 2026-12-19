@@ -54,6 +54,12 @@ python scripts/run_tests.py
 
 The current release runs 241 cumulative tests and reconstructs the v13 numerical summary from its result tables.
 
+## Replaying the v0.13 experiments
+
+The verification command above reads the stored tables. For a fresh replay, follow the [v0.13 execution order](docs/v13/REPRODUCE.md) in a new output directory. Run the vision study before the region study so that the latter reads the newly produced `vision/policy.json`.
+
+The real-data runs require `CMAPSS_DATA` and three BDD inputs, `BDD_VAL_LABELS`, `BDD_MANIFESTS` and the frozen `BDD_PREDICTIONS_ZIP`. Once the studies finish, `python scripts/verify_v13.py --replay "$out"` compares 133 deterministic files. Keep timing measurements separate when comparing machines.
+
 ## Reproducing the v0.12 synthetic benchmark
 
 ```bash
