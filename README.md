@@ -2,7 +2,7 @@
 
 Reliability-first research code for remaining-useful-life prognostics, object-localization correction, calibrated uncertainty, certified PDE routing, and value-aware measurement decisions.
 
-This is a private research repository. The current checkpoint is **v0.13.0-private**.
+The current checkpoint is **v0.13.0-private**.
 
 ## Research areas
 
@@ -100,8 +100,12 @@ The source manifest, environment-independent audit, and CI workflow are document
 
 ## Citation
 
-Citation metadata is provided in `CITATION.cff`. The repository remains private and proprietary.
+Citation metadata is provided in `CITATION.cff`. The project is publicly readable and remains proprietary.
 
 ## License
 
 Copyright 2026 Jinwoo Bae. All rights reserved. No open-source license is granted. See `LICENSE` and `PRIVATE_RESEARCH_STATUS.md`.
+
+## Technical report
+
+[PDF](TECHNICAL_REPORT.pdf) · [LaTeX source](TECHNICAL_REPORT.tex) · [Short report](TECHNICAL_REPORT.md)

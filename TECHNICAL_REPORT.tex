@@ -1,0 +1,197 @@
+% Build with pdfLaTeX. All tables and references are embedded.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage{courier,geometry,booktabs,tabularx,xcolor,graphicx,hyperref}
+\geometry{top=1.08in,bottom=1.02in,left=1.04in,right=1.04in,headheight=16pt,headsep=23pt,footskip=34pt}
+\definecolor{Ink}{HTML}{162F46}
+\definecolor{Teal}{HTML}{006E68}
+\definecolor{Mist}{HTML}{EDF5F3}
+\definecolor{Muted}{HTML}{455D6A}
+\hypersetup{pdftitle={When to override a reference prediction or solver},pdfauthor={Jinwoo Bae},colorlinks=true,urlcolor=Teal,linkcolor=Teal,pdfdisplaydoctitle=true}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.28}
+\setlength{\tabcolsep}{4.5pt}
+\raggedbottom
+\setlength{\emergencystretch}{3em}
+\newcommand{\sub}[1]{\par\medskip{\large\bfseries\sffamily\color{Ink}#1\par}\nobreak}
+\newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{Teal}#1\par}\nobreak}
+\newcommand{\chaptertitle}[2]{\newpage\pdfbookmark[0]{#2}{part\thepage}\kicker{#1}\vspace{1pt}{\raggedright\color{Ink}\sffamily\fontsize{21}{24}\selectfont\bfseries #2\par}\vspace{5pt}}
+\newcommand{\mathline}[1]{\par\begingroup
+\setlength{\fboxsep}{9pt}\sbox0{$\displaystyle #1$}
+\colorbox{Mist}{\makebox[\dimexpr\linewidth-2\fboxsep\relax][c]{\color{Ink}\ifdim\wd0>.92\linewidth\resizebox{.92\linewidth}{!}{\usebox0}\else\usebox0\fi}}\par\endgroup}
+\newcommand{\entry}[2]{\par\noindent\hangindent=2.7em\hangafter=1\makebox[2.7em][l]{\textsf{\bfseries\color{Muted}#1}}#2\par}
+\makeatletter
+\def\ps@research{\def\@oddhead{\hbox to\textwidth{\color{Teal}\rule{15pt}{3pt}\hspace{7pt}\small\sffamily\bfseries RESEARCH\hfill\color{Muted}\footnotesize pht-abc-physics-informed-extensions}}
+\def\@oddfoot{\hbox to\textwidth{\sffamily\footnotesize\color{Muted}Jinwoo Bae\hfill Technical report\quad\textcolor{Teal}{\bfseries\thepage}}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{research}
+\begin{document}
+\color{Ink}
+\linespread{1.075}\selectfont
+
+
+\pdfbookmark[0]{When to override a reference prediction or solver}{opening}
+
+\kicker{01\quad RESEARCH QUESTION}
+
+{\raggedright\fontsize{25}{28}\selectfont\sffamily\bfseries When to override a reference prediction or solver\par}
+
+{\small\sffamily Jinwoo Bae\quad\textcolor{Muted}{25 December 2026}\par}
+
+\textcolor{Teal}{\rule{\linewidth}{.9pt}}
+
+The v0.13.0 experiments test a common decision in three settings. A controller can keep a reference estimate or pay for a change. The relevant loss depends on the application. A harmful switch, a missed object after suppression and a slow certified solve have different denominators.
+
+\sub{Main finding}
+
+The synthetic veto removed 352 harmful switches while increasing macro RMSE. Evaluating the gate requires a price for the errors it prevents and a measure of the useful corrections it withholds.
+
+\sub{Health clocks and specialist selection}
+
+Over 38,400 synthetic cases from 30 evaluation seeds, a veto reduced harmful switches from 1,696 to 1,344. That is 352 fewer, a relative reduction of 20.75\%. Macro RMSE rose from 3.4138 to 3.4260. Both policies retained zero switches in three protected load conditions. Avoiding bad switches also excludes opportunities to improve.
+
+On C-MAPSS, matching the development shift axis to the evaluation problem reduced macro RMSE from 25.2118 to 24.4445. The corrected gate improved 25 of 30 seed means. Guarded routing reached 23.1530 against histogram gradient boosting at 23.1793. The paired interval spans zero. These experiments use a recurrent PHT proxy.
+
+\medskip
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.36\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.4\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.24\dimexpr\linewidth-18pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Comparison & \bfseries\color{Teal} Endpoint & \bfseries\color{Teal} Study scope \\
+\midrule
+Reference, veto and specialist policies & Application-specific loss and runtime & Three domains \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+\vfill{\small\sffamily\color{Muted}Source revision\quad\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/tree/5d34947ad9445d8bd5bead581c9401d22d0c03af}{\texttt{5d34947ad944}}\hfill Recorded evidence \enspace 2\quad Analysis \enspace 3\quad Audit \enspace 4\par}
+
+\normalsize
+
+\chaptertitle{02\quad EVIDENCE}{Experimental record}
+
+\begingroup \small\linespread{1.02}\selectfont 
+
+\sub{Localization after suppression}
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.34\dimexpr\linewidth-27pt\relax}>{\raggedright\arraybackslash}p{0.15\dimexpr\linewidth-27pt\relax}>{\raggedright\arraybackslash}p{0.16\dimexpr\linewidth-27pt\relax}>{\raggedright\arraybackslash}p{0.35\dimexpr\linewidth-27pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Evaluation & \bfseries\color{Teal} Reference & \bfseries\color{Teal} Alternative & \bfseries\color{Teal} Interpretation \\
+\midrule
+Synthetic joint shift, NMS loss & 0.04339 & 0.02631 & Point selector trained on separate shifts \\
+In-domain NMS loss & 0.00400 & 0.00408 & Small increase \\
+BDD100K seven-class AP & 0.152641 & 0.149248 & Full ABC on 2,498 historical images \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+The development-selected class blend reached AP 0.153368. A distinct region experiment used calibration examples from the target shift. It covered 2,190 of 2,400 fresh scenes at mean area ratio 2.4171. That result cannot establish region coverage on an unseen shift. On 2,305 matched BDD100K images, coverage was 90.98\% at area ratio 3.282. Missed detections are outside this conditional denominator.
+
+\sub{Certified computation and observation cost}
+
+At 4,096 degrees of freedom, cold, fixed warm and learned routing averaged 8.688, 6.924 and 14.424 ms per complete request. A second execution measured 9.633 ms cold and 7.658 ms warm. Each execution certified all 4,800 requests. The fixed warm start saved time without requiring the learned decision.
+
+In the separate v0.12 observation simulation, value-aware selection raised shift success from 58.1\% to 92.2\% at budget ten with heterogeneous actions. This result concerns simulated measurement choice and has no direct latency interpretation.
+
+\sub{Numerical check}
+
+\mathline{100(1696-1344)/1696\approx20.75\%}
+
+The denominator for switch prevention is the baseline number of harmful switches. Dividing instead by all 38,400 cases gives a decline of about 0.917 percentage points. Both quantities describe the same 352 cases.
+
+\endgroup
+
+\chaptertitle{03\quad ANALYSIS}{The price of vetoing an inaccurate switch}
+
+Use $R$ for the published macro RMSE and $h$ for harmful switches per thousand synthetic cases. Consider the supplementary criterion $J=R+\lambda h$, with $\lambda$ measured in RMSE units per extra harmful switch per thousand. The original experiments keep the endpoints separate.
+
+\sub{Proposition}
+
+Under this linear preference model, the veto is favored once the price of a unit of switch frequency exceeds about 0.00133.
+
+\mathline{J_{\rm veto}-J_{\rm ref}=0.0122-\lambda\frac{352000}{38400}.}
+
+\textbf{Derivation.} The error change is $3.4260-3.4138$. The change in harmful frequency is $(1344-1696)1000/38400$. Multiplying by the price and adding gives a line with negative slope. Its unique zero is the break-even price. The construction combines two summaries with different averaging conventions and defines a preference over those summaries alone.
+
+\sub{Sensitivity to assumptions}
+
+\par\begingroup\sffamily\small\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.34\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.32\dimexpr\linewidth-18pt\relax}>{\raggedright\arraybackslash}p{0.34\dimexpr\linewidth-18pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Price & \bfseries\color{Teal} RMSE penalty & \bfseries\color{Teal} Net criterion change \\
+\midrule
+0 & 0.0122 & 0.0122 \\
+0.0005 & 0.0122 & 0.007617 \\
+0.001 & 0.0122 & 0.003033 \\
+0.0015 & 0.0122 & \ensuremath{-}0.00155 \\
+0.002 & 0.0122 & \ensuremath{-}0.006133 \\
+0.003 & 0.0122 & \ensuremath{-}0.0153 \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+A price of 0.002 would favor the veto under the illustrated criterion. This calculation uses synthetic switches only. For detection, a suppressed object has no matched box to score. For a solver, the cost includes routing overhead even when the certificate is valid.
+
+\chaptertitle{04\quad VERIFICATION}{Training variation and evaluation variation}
+
+\kicker{Audit unit\quad matched evaluation seed}
+
+Reconstruct harmful and helpful switches on identical cases within seed. Aggregate RMSE exactly as in the seed table before pricing changes. For vision, tabulate unmatched objects separately from conditional region coverage. For solvers, compare wall times only after matching tolerances and certificates.
+
+\sub{Statistical considerations}
+
+Reusing one evaluation panel across training seeds creates two sources of uncertainty. A paired change on unit $i$ under fit $s$ can reflect a difficult unit, a favorable fit or their interaction. Consider the diagnostic crossed-effects model
+
+\mathline{D_{si}=\mu+A_s+B_i+E_{si},\qquad \operatorname{Var}(\bar D)=\frac{\sigma_A^2}{S}+\frac{\sigma_B^2}{N}+\frac{\sigma_E^2}{SN}.}
+
+The variance expression follows when the three centered effects are mutually independent and independent across their own indices. Each fit effect enters the grand mean with weight $1/S$, each unit effect with weight $1/N$ and each residual with weight $1/(SN)$. New fits reduce the first component while leaving the second unchanged.
+
+This model applies directly to additive differences. For nonlinear metrics, rebuild each metric after resampling the units and use identical unit draws across fits. Report the distribution across fits separately. With only a few seeds, fitting all variance components can itself be unstable. A leave-one-fit-out comparison measures leverage without assuming normal seed effects.
+
+\sub{Reproduction}
+
+Use {\small\texttt{python scripts/\allowbreak{}verify\_v13.py}} to check the published evidence. Preserve training splits for prognostics, scene membership for localization and matched case/tolerance pairs for solver comparisons. Keep calibration data separate from the scenes on which coverage is scored.
+
+\chaptertitle{05\quad SOURCES}{Evidence and references}
+
+\sub{pht-abc-physics-informed-extensions}
+
+{\small\sffamily\color{Muted}The repository links below identify the evidence revision. The additional calculations on pages 2 and 3 use the stated inputs and assumptions.\par}
+
+\begingroup\small\raggedright
+
+\entry{R1}{\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/blob/5d34947ad9445d8bd5bead581c9401d22d0c03af/README.md}{Project documentation}}
+
+\entry{R2}{\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/blob/5d34947ad9445d8bd5bead581c9401d22d0c03af/RELEASE_NOTES_v0.13.0-private.md}{RELEASE\_\allowbreak{}NOTES\_\allowbreak{}v0.13.0-private.md}}
+
+\entry{R3}{\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/blob/5d34947ad9445d8bd5bead581c9401d22d0c03af/docs/v13/CLAIM_MATRIX.md}{docs/\allowbreak{}v13/\allowbreak{}CLAIM\_\allowbreak{}MATRIX.md}}
+
+\entry{R4}{\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/blob/5d34947ad9445d8bd5bead581c9401d22d0c03af/docs/v13/REPRODUCE.md}{docs/\allowbreak{}v13/\allowbreak{}REPRODUCE.md}}
+
+\entry{R5}{\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/blob/5d34947ad9445d8bd5bead581c9401d22d0c03af/selected_results/v13/summary.json}{selected\_\allowbreak{}results/\allowbreak{}v13/\allowbreak{}summary.json}}
+
+\endgroup
+
+\sub{Methods and data}
+
+PHT [M1] motivates the prognostics reference. Soft-NMS [M2] provides context for how box suppression changes selected detections. BDD100K [M3] supplies driving imagery. The simulation and solver results use separate populations.
+
+\begingroup\small\raggedright
+
+\entry{M1}{\href{https://doi.org/10.1016/j.ress.2022.108717}{J. Bae and Z. Xi (2022). Learning of physical health timestep using the LSTM network for remaining useful life estimation. Reliability Engineering and System Safety. 10.1016/j.ress.2022.108717}}
+
+\entry{M2}{\href{https://arxiv.org/abs/1704.04503}{Navaneeth Bodla et al. (2017). Soft-NMS Improving Object Detection With One Line of Code. arXiv 1704.04503.}}
+
+\entry{M3}{\href{https://arxiv.org/abs/1805.04687}{Fisher Yu et al. (2018). BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning. arXiv 1805.04687.}}
+
+\entry{M4}{\href{https://doi.org/10.1214/aos/1176344552}{B. Efron (1979). Bootstrap Methods: Another Look at the Jackknife. Annals of Statistics. 10.1214/aos/1176344552}}
+
+\endgroup
+
+\vfill\textcolor{Teal}{\rule{\linewidth}{.5pt}}
+
+{\small\sffamily\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions}{ReviveCoding / pht-abc-physics-informed-extensions}\par}
+
+\end{document}
