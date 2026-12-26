@@ -16,27 +16,33 @@
 \setlength{\tabcolsep}{4.5pt}
 \raggedbottom
 \setlength{\emergencystretch}{3em}
-\newcommand{\sub}[1]{\par\medskip{\large\bfseries\sffamily\color{Ink}#1\par}\nobreak}
+\newcommand{\sub}[1]{\subsection{#1}}
 \newcommand{\kicker}[1]{{\sffamily\bfseries\small\color{Teal}#1\par}\nobreak}
-\newcommand{\chaptertitle}[2]{\newpage\pdfbookmark[0]{#2}{part\thepage}\kicker{#1}\vspace{1pt}{\raggedright\color{Ink}\sffamily\fontsize{21}{24}\selectfont\bfseries #2\par}\vspace{5pt}}
+
 \newcommand{\mathline}[1]{\par\begingroup
 \setlength{\fboxsep}{9pt}\sbox0{$\displaystyle #1$}
 \colorbox{Mist}{\makebox[\dimexpr\linewidth-2\fboxsep\relax][c]{\color{Ink}\ifdim\wd0>.92\linewidth\resizebox{.92\linewidth}{!}{\usebox0}\else\usebox0\fi}}\par\endgroup}
 \newcommand{\entry}[2]{\par\noindent\hangindent=2.7em\hangafter=1\makebox[2.7em][l]{\textsf{\bfseries\color{Muted}#1}}#2\par}
+\setcounter{secnumdepth}{1}
+\clubpenalty=7000\widowpenalty=7000\displaywidowpenalty=7000
 \makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-2.6ex plus -.6ex minus -.1ex}{.7ex}{\raggedright\color{Ink}\LARGE\sffamily\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-1.6ex plus -.2ex}{.2ex}{\raggedright\color{Teal}\large\sffamily\bfseries}}
 \def\ps@research{\def\@oddhead{\hbox to\textwidth{\color{Teal}\rule{15pt}{3pt}\hspace{7pt}\small\sffamily\bfseries RESEARCH\hfill\color{Muted}\footnotesize pht-abc-physics-informed-extensions}}
 \def\@oddfoot{\hbox to\textwidth{\sffamily\footnotesize\color{Muted}Jinwoo Bae\hfill Technical report\quad\textcolor{Teal}{\bfseries\thepage}}}
 \let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
 \makeatother
 \pagestyle{research}
 \begin{document}
+
+
 \color{Ink}
 \linespread{1.075}\selectfont
 
 
 \pdfbookmark[0]{When to override a reference prediction or solver}{opening}
 
-\kicker{01\quad RESEARCH QUESTION}
+\kicker{RESEARCH QUESTION}
 
 {\raggedright\fontsize{25}{28}\selectfont\sffamily\bfseries When to override a reference prediction or solver\par}
 
@@ -46,11 +52,11 @@
 
 The v0.13.0 experiments test a common decision in three settings. A controller can keep a reference estimate or pay for a change. The relevant loss depends on the application. A harmful switch, a missed object after suppression and a slow certified solve have different denominators.
 
-\sub{Main finding}
+\textsf{\bfseries\color{Teal}Principal finding.}\enspace
 
 The synthetic veto removed 352 harmful switches while increasing macro RMSE. Evaluating the gate requires a price for the errors it prevents and a measure of the useful corrections it withholds.
 
-\sub{Health clocks and specialist selection}
+\section{Health clocks and specialist selection}
 
 Over 38,400 synthetic cases from 30 evaluation seeds, a veto reduced harmful switches from 1,696 to 1,344. That is 352 fewer, a relative reduction of 20.75\%. Macro RMSE rose from 3.4138 to 3.4260. Both policies retained zero switches in three protected load conditions. Avoiding bad switches also excludes opportunities to improve.
 
@@ -67,13 +73,33 @@ Reference, veto and specialist policies & Application-specific loss and runtime 
 \bottomrule
 \end{tabular}\par\endgroup
 
-\vfill{\small\sffamily\color{Muted}Source revision\quad\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/tree/5d34947ad9445d8bd5bead581c9401d22d0c03af}{\texttt{5d34947ad944}}\hfill Recorded evidence \enspace 2\quad Analysis \enspace 3\quad Audit \enspace 4\par}
+
 
 \normalsize
 
-\chaptertitle{02\quad EVIDENCE}{Experimental record}
 
-\begingroup \small\linespread{1.02}\selectfont 
+
+\section{Linking each transformation to its evaluation unit}
+
+\subsection{Changing clocks in a physical loss}
+
+Let health time be $\tau(t)=\int_0^t a(\ell(u))\,du$ with positive load-dependent rate. For damage $D=d_0+k\tau$, the failure threshold one corresponds to $\tau_f=(1-d_0)/k$ for $k>0$. Converting remaining health time into future calendar time requires solving
+
+\mathline{\int_t^{t+R}a(\ell(u))\,du=\tau_f-\tau(t).}
+
+Positivity gives uniqueness on the reachable range. If the future rate lies between $a_{\min}>0$ and $a_{\max}$, the calendar interval is bounded by the remaining health time divided by $a_{\max}$ and $a_{\min}$ respectively. A better estimate of current health alone cannot identify the future rate path.
+
+For a residual $r_t=a r_\tau$, substitution of $dt=d\tau/a$ gives $\int r_t^2\,dt=\int a r_\tau^2\,d\tau$. Omitting the factor changes the objective. Comparing clock variants requires equal physical units or a matched Jacobian, especially when load is itself a predictor.
+
+\subsection{Why local box improvement can change a distant detection}
+
+In a fixed score order let A suppress B and B overlap C above the threshold, while A and C have low overlap. Initially NMS retains A and C. Move A just enough to release B without changing its score. B now suppresses C even though C never changed. Three boxes suffice to refute an update restricted to the directly moved box. A correct incremental implementation must revisit reachable lower-score decisions or recompute the affected component.
+
+For an edge expansion $q s_{oj}$ with positive scale, reference containment on every evaluated object is equivalent to $q\geq\max_{o,j} h_{oj}/s_{oj}$. Each inequality is necessary by division by a positive scale and sufficient by multiplication. This equivalence applies to a specified matched set. It does not recover a missing detection.
+
+\section{Results for the specified comparison}
+
+\begingroup 
 
 \sub{Localization after suppression}
 
@@ -104,7 +130,76 @@ The denominator for switch prevention is the baseline number of harmful switches
 
 \endgroup
 
-\chaptertitle{03\quad ANALYSIS}{The price of vetoing an inaccurate switch}
+
+
+\section{A paired reconstruction of the suppression experiment}
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.11\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.14\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.14\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.14\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.21\dimexpr\linewidth-45pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Regime & \bfseries\color{Teal} Seeds & \bfseries\color{Teal} ID fit & \bfseries\color{Teal} ABC & \bfseries\color{Teal} Shift fit & \bfseries\color{Teal} ABC minus ID \\
+\midrule
+id & 30 & 0.00400 & 0.00400 & 0.00408 & 0 \\
+detection range shift & 30 & 0.02839 & 0.11764 & 0.01697 & 0.08925 \\
+geometry bias & 30 & 0.00447 & 0.00564 & 0.00439 & 0.00117 \\
+joint shift & 30 & 0.04339 & 0.17853 & 0.02631 & 0.13514 \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+The source contains 360 aggregate rows. Each of 30 seeds contributes four regimes and three methods, with 80 scenes per cell. Dividing each loss sum by its scene count and averaging over seeds yields the table. The joint-shift comparison uses the selector trained on separate shifts in the headline result. The ABC column is a distinct alternative. Pair by seed and regime before forming uncertainty intervals. Reusing the reference for two challengers induces covariance.
+
+\subsection{Numerical residuals and uncertainty bounds}
+
+For a linear system $Ax=b$ with nonsingular $A$ and approximation $\hat x$, the exact error is $A^{-1}(b-A\hat x)$. Submultiplicativity gives $\|x-\hat x\|\leq\|A^{-1}\|\|b-A\hat x\|$. A small residual alone is inconclusive near a singular system. A stopping condition that includes a verified bound on the inverse norm can certify a specified numerical tolerance. This guarantee has different premises from an empirical prediction interval over new engines.
+
+For censored lifetime $T\geq a$ and positive scale $s$, monotonicity of the positive part yields $(\hat y-T)_+/s\leq(\hat y-a)_+/s$. Replacing all censored calibration scores by these upper bounds can only increase a fixed order statistic. The coverage interpretation still depends on the calibration and prediction units being exchangeable under the stated procedure. A policy that selects which assets to inspect changes the sampling question.
+
+\section{Engine degradation and solver timing by condition}
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.19388\dimexpr\linewidth-54pt\relax}>{\raggedright\arraybackslash}p{0.13265\dimexpr\linewidth-54pt\relax}>{\raggedright\arraybackslash}p{0.16327\dimexpr\linewidth-54pt\relax}>{\raggedright\arraybackslash}p{0.14286\dimexpr\linewidth-54pt\relax}>{\raggedright\arraybackslash}p{0.12245\dimexpr\linewidth-54pt\relax}>{\raggedright\arraybackslash}p{0.12245\dimexpr\linewidth-54pt\relax}>{\raggedright\arraybackslash}p{0.12245\dimexpr\linewidth-54pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Condition & \bfseries\color{Teal} Old axis & \bfseries\color{Teal} Corrected & \bfseries\color{Teal} Guarded & \bfseries\color{Teal} GRU & \bfseries\color{Teal} HGB & \bfseries\color{Teal} LSTM \\
+\midrule
+clean & 19.323 & 18.955 & 17.868 & 20.036 & 17.807 & 20.069 \\
+missing & 25.077 & 25.077 & 25.245 & 28.164 & 25.245 & 27.892 \\
+noisy & 24.615 & 26.010 & 34.186 & 21.273 & 34.726 & 21.303 \\
+opshift & 35.830 & 30.968 & 18.197 & 42.089 & 17.885 & 39.639 \\
+short & 21.214 & 21.212 & 20.269 & 22.271 & 20.234 & 22.514 \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+In the clean arm the corrected axis reduces the old-axis error by 0.3674 cycles but still trails histogram boosting. Missing observations give identical old-axis and corrected scores at displayed precision. With noisy observations even the corrected score of 26.010 is above the GRU result of 21.273. This isolates the intervention against its own control and avoids substituting a cross-architecture ranking for a shift-axis comparison.
+
+\subsection{Time to reach a prescribed numerical tolerance}
+
+\par\begingroup\sffamily\footnotesize\setlength{\parskip}{0pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.16667\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.16667\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.16667\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.16667\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.16667\dimexpr\linewidth-45pt\relax}>{\raggedright\arraybackslash}p{0.16667\dimexpr\linewidth-45pt\relax}@{}}
+\toprule
+\bfseries\color{Teal} Run & \bfseries\color{Teal} Tolerance & \bfseries\color{Teal} Cold & \bfseries\color{Teal} Warm & \bfseries\color{Teal} Residual & \bfseries\color{Teal} Learned \\
+\midrule
+pde & 0.0001 & 3.989 & 4.539 & 4.674 & 11.319 \\
+pde & 1e-05 & 4.190 & 4.643 & 4.779 & 11.705 \\
+pde & 1e-06 & 7.142 & 6.052 & 6.158 & 14.836 \\
+pde & 1e-07 & 10.893 & 6.129 & 6.218 & 13.626 \\
+pde & 1e-08 & 10.966 & 6.867 & 7.026 & 15.021 \\
+pde & 1e-09 & 10.794 & 7.491 & 7.687 & 15.326 \\
+pde & 1e-10 & 10.849 & 8.103 & 8.409 & 15.782 \\
+pde & 1e-12 & 10.680 & 11.570 & 12.044 & 17.775 \\
+repeat & 0.0001 & 4.432 & 5.180 & 5.216 & 13.099 \\
+repeat & 1e-05 & 4.568 & 5.035 & 5.155 & 12.942 \\
+repeat & 1e-06 & 7.601 & 6.726 & 6.745 & 14.811 \\
+repeat & 1e-07 & 11.906 & 6.850 & 6.748 & 14.860 \\
+repeat & 1e-08 & 11.743 & 7.428 & 7.409 & 15.945 \\
+repeat & 1e-09 & 12.513 & 8.365 & 8.681 & 16.707 \\
+repeat & 1e-10 & 12.180 & 8.790 & 8.962 & 17.236 \\
+repeat & 1e-12 & 12.124 & 12.888 & 13.189 & 19.908 \\
+\bottomrule
+\end{tabular}\par\endgroup
+
+Entries are milliseconds from the two recorded solver evaluations. The first run at tolerance 0.0001 takes 3.989 ms cold and 4.539 ms warm. At $10^{-7}$ this order reverses, with 10.893 and 6.129 ms respectively. Startup and selection overhead affect the crossover. The learned router's wall time includes work beyond the numerical iterations. A reduction in iteration count alone would overstate the savings when a cold solve already terminates quickly.
+
+\section{The price of vetoing an inaccurate switch}
 
 Use $R$ for the published macro RMSE and $h$ for harmful switches per thousand synthetic cases. Consider the supplementary criterion $J=R+\lambda h$, with $\lambda$ measured in RMSE units per extra harmful switch per thousand. The original experiments keep the endpoints separate.
 
@@ -134,33 +229,127 @@ Under this linear preference model, the veto is favored once the price of a unit
 
 A price of 0.002 would favor the veto under the illustrated criterion. This calculation uses synthetic switches only. For detection, a suppressed object has no matched box to score. For a solver, the cost includes routing overhead even when the certificate is valid.
 
-\chaptertitle{04\quad VERIFICATION}{Training variation and evaluation variation}
+
+
+\section{Evidence across the three application tracks}
+
+\subsection{Which physical quantities are available}
+
+{\small\sffamily\color{Muted}A1, pp. 3, 4, 5\par}\nopagebreak
+
+An engine mechanic needs the remaining life of a specific engine under its anticipated load. A vision system must retain the right objects after overlapping boxes compete. In a numerical service, the consumer needs a particular answer within a tolerance and a time budget. In all three settings, a component can improve its own metric while making the final decision worse. A box with greater overlap, for example, can suppress a neighboring detection. The project measures the output at the point where the proposed change takes effect.
+
+Bae and Xi's 2022 work inferred a physical health timestep from sensor sequences with long short-term memory (LSTM) networks and evaluated it on lithium-ion batteries and C-MAPSS engines. Their 2024 probability-based box method used suppressed candidates and their confidence to infer missing object boundaries. Those papers have their own datasets, splits and reported results. This report attributes its quantitative results to the versioned experiments in this project. The original three-network PHT design, synthetic health clock and NASA proxy use different inputs and objectives. Sections 4 and 5 specify each implementation.
+
+The initial NumPy implementation includes forward and backward propagation, Adam, finite-difference gradient checks and parameter restoration. Later modules use PyTorch recurrent networks, histogram gradient boosting in scikit-learn, CPU XGBoost, SciPy sparse linear algebra and COCOeval. Project code implements the health clock, prediction selection, box transforms, matching policies, calibration scores, solver stopping and retry, and experiment aggregation. The NASA writer atomically replaces a completed subset/seed file, supporting restart after partial execution. Hashes, row counts, array checks and explicit exclusions protect the evaluation inputs.
+
+The v10 preregistration compared standard, internal and oracle controls. For models under its common training budget, tuning used two trials, initialization 17, at most 35 epochs and patience 5. v8 introduced nonoverlapping training, tuning, calibration and test seeds. v11 and v12 reused confirmation seed IDs 2101- 2110 across versions. The early v1 initializations shared test examples. Per-model compute parity, a complete early failure ledger and a study-wide multiplicity adjustment are undocumented.
+
+\subsection{Learning the clock across load conditions}
+
+{\small\sffamily\color{Muted}A1, pp. 6, 7\par}\nopagebreak
+
+Calendar cycles measure elapsed use. If high load advances damage more rapidly, identical elapsed times can imply different remaining lives. Let $\ell$(t) denote load, a($\ell$) a positive rate and $\tau$ accumulated physical time. For the simple synthetic degradation law, let $d_0$ be initial damage and k \textgreater{} 0 its growth rate. The failure threshold is d = 1.
+
+The three-regime physical predictor is the starting estimate. Gradient-boosted predictors specialize in noisy or missing measurements. A gated recurrent unit (GRU) handles short histories. For specialist j, the training target is the difference in squared error from the physical prediction.
+
+At inference, the outcome y is unknown. Boosted regressors predict r${}_j$ from observable diagnostics and add a calibrated residual offset. The best candidate must have a favorable upper estimate. Observable past-or future-load support flags can keep the physical prediction. The per-specialist classifiers use error-sign labels. At inference, the relevant classifier estimates the probability that the proposed switch hurts. Diagnostics include signal differences, missing fraction, observed history span, load support and disagreements among predictors. Development chose calibration quantile 0.70, veto threshold 0.45 and blend weight 1.0. Seven risk thresholds and three weights were tried. The 8\% harm and 1.10-times-upstream RMSE filters guided tuning. Their test performance is measured on the next page.
+
+The risk test distinguishes two objectives. The first policy uses boosted absolute-error regressors to estimate typical excess squared error and adds an upper residual quantile before choosing a specialist. The second can decline a proposed switch when it is likely to hurt the individual asset. All policies saw the same 38,400 synthetic cases. Evaluation varied trajectories across 30 seeds after the expert system had been fitted once.
+
+\subsection{Engine cohorts and a worked endpoint}
+
+{\small\sffamily\color{Muted}A1, p. 8\par}\nopagebreak
+
+C-MAPSS provides external, simulated turbofan run-to-failure histories. Training histories end at failure. Test histories stop earlier, with one supplied remaining-life label per engine. Each of the 26 columns identifies the engine, cycle, three operating settings or one of 21 sensors. Engine IDs are local to a subset and file. A training window's uncapped target is final cycle minus current cycle.
+
+For FD001 test engine 1, the last observed cycle is 31 and the supplied remaining life is 112 cycles. Removing seven cycles moves the endpoint to cycle 24. Earliest-row padding forms a 30-step input, and the correct target becomes min(125, 112 + 7) = 119. The retained result record aggregates errors across engines, so it cannot identify this engine's predicted value.
+
+\subsection{Local changes before nonmaximum suppression}
+
+{\small\sffamily\color{Muted}A1, pp. 10, 11\par}\nopagebreak
+
+A detector can place an edge inside the true object even when it finds the correct class. The simulator projects rectangular objects using camera intrinsics, variable true dimensions and noisy position/range observations. Asymmetric clipping perturbs the candidate boxes. Nominal class dimensions supply a geometry estimate that can disagree with the true box. ABC uses the locations and confidence of candidate boxes to adjust edges individually. In the synthetic experiment, a residual predictor learned on ordinary scenes supplies a reference point box $B_0$. Candidate A averages three ABC models. Candidate G uses a geometry correction informed by an observable estimate of sensor bias. Each scene has three objects and eight simulated sensor frames. Range shift increases observation noise and geometry shift biases the measurement process.
+
+Same-class hard NMS uses IoU 0.30. For the resulting set, a same-class Hungarian assignment maximizes total IoU against ground truth. A match counts as a true positive at IoU $\geq$ 0.50. Scene loss is (FP + FN)/(retained detections + reference objects). Its denominators and score treatment differ from COCO AP. There were 80 scenes per condition and seed, 30 confirmation seeds and 2,400 scenes per regime.
+
+A point box estimates location. An outer box is evaluated by whether every relevant object in the scene fits within its assigned enclosure. An arbitrarily large box could cover nearly everything, so coverage and area are measured jointly. The recorded targets were at least 90\% complete-scene coverage and mean outer-to-reference area ratio at most 3.
+
+\subsection{Calibration under target shift}
+
+{\small\sffamily\color{Muted}A1, pp. 11, 12\par}\nopagebreak
+
+For object o and edge j, let $h_{oj}$ be the positive distance by which the point box misses the reference edge and $s_{oj}$ \textgreater{} 0 an estimated scale. The scene score is the maximum normalized shortfall. One scalar q then expands every side of its corresponding point box by q times that side's scale.
+
+For a fixed scoring rule and exchangeable calibration and future scenes, the rank of a fresh score gives a finite-sample marginal coverage statement when k is available, with the usual conservative handling of ties. The maximum makes a scene the calibration unit. This argument alone gives no guarantee for every distance, class, selected rule or unseen joint shift. Separate tuning and fresh evaluation measure the performance of the actual selected policy.
+
+The frozen prediction archive contains 1,034,180 detections from 5,000 real road keyframes in three shards. Of 2,500 development images, 1,876 selected class correction strengths and 624 were assigned to region calibration. Development and test IDs were disjoint. The test set contained two byte-identical images with conflicting box annotations. Excluding both left 2,498 primary images and 37,556 ground-truth objects. Restoring both furnishes a sensitivity analysis. Historical reuse and unresolved sequence overlap limit transport to a new driving cohort. BDD100K's original benchmark has a broader scope.
+
+The frozen detector configuration used image size 640, confidence floor 0.001 and up to 300 detections per image. ABC modifies coordinates only for scores $\geq$ 0.25. The scorer preserves category and confidence and uses classwise NMS at 0.70. COCOeval averages precision over IoU thresholds 0.50 to 0.95 in 0.05 increments, 101 recall levels, all object areas and up to 100 detections per image/category. The seven mapped classes receive equal weight. Development chose blend fractions by class, using AP on the assigned tuning images. The original frozen configurations record per-edge model and feature-scaler digests. The evaluation below starts from their archived predicted coordinates. Values below are AP points on a 0-100 scale.
+
+\subsection{Starting a certified solve}
+
+{\small\sffamily\color{Muted}A1, pp. 14, 15\par}\nopagebreak
+
+A numerical consumer may need one quantity to a requested tolerance even when approximating the entire field to high precision would cost more. The test problem is a two-dimensional nonlinear reaction-diffusion equation with zero Dirichlet boundary values on a 64 $\times$ 64 grid. An exact discrete solution is manufactured and used to construct forcing f. The solver receives f and the model parameters. The exact solution is retained for evaluation.
+
+A cold request starts at zero. A fixed warm request predicts basis coefficients by ridge regression and constructs an initial field. A residual policy checks whether a previous or zero field already meets the current tolerance before building a learned start. A more elaborate policy constructs zero, learned, proper orthogonal decomposition (POD) and previous-field candidates, estimates success and time, then selects an eligible start. The Newton correction uses diagonally preconditioned conjugate gradients. A failed iterative linear step can fall back to a direct solve. An unaccepted warm path can restart cold. In an earlier shifted-input certificate test, retaining the old radius missed the true solution at 285 of 288 centers. Recomputing it for the new input yielded zero misses. A previous solution is a useful initial guess only after the new residual has been evaluated for certification.
+
+The timer starts before preparing the start or evaluating a selection policy. It includes residual evaluations, iterations, certification and any cold restart. Reference generation, forcing construction and offline fitting are outside the online request. Ten seeds supplied 50 cases across ordinary, shifted, random-field and sequential inputs. Each received eight tolerances from $10^{-4}$ to $10^{-12}$, three repetitions and four policies in randomized order. The two runs reused the same 400 case/tolerance pairs on a single pinned Linux CPU thread.
+
+\subsection{Inspection and sequential measurement}
+
+{\small\sffamily\color{Muted}A1, pp. 16, 17\par}\nopagebreak
+
+An inspection is valuable when its result can change a decision before the budget expires. The v12 simulation chooses one of 24 assets whose remaining life should exceed 10 units. Each asset has a latent lifetime, an uncertain initial estimate and a sensor-quality score. Shift changes the mixture fraction of higher-life assets from 0.38 to 0.25, increases lifetime variation, inflates initial prediction noise by a factor of 1.25, and introduces a -1.8 bias. The simulator knows the true lifetime for scoring.
+
+Given current mean $\mu$ and variance v, an observation z with noise variance r yields a conjugate-normal update. The decision uses the lower estimate $\mu$ - 2.638257$\sqrt{v}$. Success requires this lower estimate to reach 10 for the selected asset and its actual lifetime to be at least 10.
+
+\mathline{v^+=(v^{-1}+r^{-1})^{-1},\qquad \mu^+=v^+(\mu/v+z/r),\qquad v,r>0.}
+
+Four action types cost 1, 2, 4 and 6 units. Their noise standard deviations are 3 for a short observation, 1.6/max(quality, 0.25) for a sensor reading, 1 for a long observation and 0.45 for an inspection. Each asset/action pair is available once. The myopic value-of-information (VOI) policy ranks affordable actions by the predictive probability of crossing the threshold per cost, breaking ties with information gain per cost. Selection stops when a bound qualifies, the budget is exhausted or no action is available.
+
+An asset still working at its last observation time a provides the information T $\geq$ a about its true lifetime T. For a fixed lifetime predictor $\hat y$ and positive scale s, the one-sided score max(($\hat y$ - a)/s, 0) upper-bounds max(($\hat y$ - T)/s, 0). Calibrating with these observable upper bounds can make a lower prediction bound conservative under the stated sampling assumptions. This construction deals with incomplete observation at calibration. In the separate v12 action experiment, informativeness and cost follow an explicit observation model. A deterministic numerical residual certificate, an exchangeability-based coverage statement and a model-based lower estimate therefore have different interpretations.
+
+The scheduling studies assign benefit, duration and cost to optional computations. A candidate can expire or lose value while waiting. Policies can check feasibility before starting and recheck it on completion. In the v10 experiment, the mean-duration rule missed 124 deadlines in 1,892 started tasks (6.55\%). the rule based on the 80th percentile missed 14 in 1,875 (0.75\%). Mean net utility over all 3,000 scenarios rose from 0.4929 to 0.5003. The miss denominator includes starts only. Mean utility uses every scenario. A policy can change both the set of tasks attempted and their likelihood of finishing.
+
+With sequential observations, separately choosing the most favorable mass at each stage can produce an impossible posterior. The project constructs a linear program with a shared prior, node and edge masses, inflow equalities and selected likelihood and transition constraints. For evidence mass Z \textgreater{} 0, deciding whether N/Z \textgreater{} c reduces to the sign of N - cZ, where N is failure-and-evidence mass. An unresolved outcome is appropriate if the feasible interval crosses the decision threshold or evidence positivity cannot be established.
+
+A controlled finite benchmark enumerated 360 prior atoms. At an eight-cell budget, splitting by both failure event and likelihood reduced mean interval width from 0.7545 to 0.3759 compared with likelihood-only refinement. Decisive threshold outcomes increased from 2/12 to 8/12. Gains belong to that refinement comparison. The project verified the small problem against enumeration. Multiple partition sizes reuse the same cases. Evidence for broad combinatorial scalability would require different experiments.
+
+\subsection{Development of the reference methods}
+
+{\small\sffamily\color{Muted}A1, p. 21\par}\nopagebreak
+
+The v1 simulator used a known clock rate a($\ell$) = exp(0.7$\ell$), six observed sensor points per unit, initial damage between 0.05 and 0.20, and damage rates between 0.02 and 0.06. There were 480 training units, 160 validation units and 500 units in each of the ordinary and shifted tests. The three neural initializations reused those test units. Under shifted loads, physical least squares scored 0.7561 RMSE in simulator time units, compared with 2.4356 for a physics-structured multilayer perceptron. It is possible to satisfy the damage equation while estimating the initial damage or rate poorly. This result motivated the later experiments with misspecification, sensor damage and candidate-specific routing.
+
+A clock transformation also changes the units of a residual integral. With $r_t$ = a $r_{\tau}$ and d$\tau$ = a dt, the squared-residual integral in physical time equals the integral of a $r_{\tau}$ ${}^2$ in health time. Scaling the clock by 1, 10 and 100 gave unweighted residual integrals of 1, 0.1 and 0.01 in a unit test. Including the proper Jacobian returned 1 in all three cases. Apparent improvements from changing time units are therefore detectable.
+
+Early box networks used a quadratic projection-consistency term in normalized center and log-size coordinates. Algebraically, adding $\lambda$ times its loss is equivalent to fitting the weighted target (label + $\lambda$ $\times$ geometry)/(1 + $\lambda$). Matching the observations given to each control separates the effect of the extra target from the effect of receiving geometry features. In local suppression, the implementation bounds pairwise overlap along allowed affine edge movements. It recomputes changed boxes and reachable lower-score neighbors, with a full-recomputation fallback. Fixed class, score order and the declared movement family define the scope of exactness.
+
+An early four-coefficient numerical problem compared signed corrections with Newton steps. For 72 shifted problems evaluated under two initializations, mean squared L2 error fell from 0.012936 for the neural prediction to 0.0060484 for the signed correction. One Newton step reached 0.00012843. The signed method tested whether a move could be justified against an exact reference in evaluation. Newton provided a stronger solver control on this small system.
+
+The v2 monitoring experiment consumed a frozen PHT checkpoint and fitted its scale on a separate 120-unit ordinary sample. Its evaluation recorded 450 unique cohorts, 2,700 policy/budget rows and 12,500 simulated follow-up queries. This establishes an executable transfer of predictions into a downstream decision study. The later 2,000-cohort-per-setting VOI study has its own generator and observation model.
+
+\section{Reproducing the comparison}
 
 \kicker{Audit unit\quad matched evaluation seed}
 
 Reconstruct harmful and helpful switches on identical cases within seed. Aggregate RMSE exactly as in the seed table before pricing changes. For vision, tabulate unmatched objects separately from conditional region coverage. For solvers, compare wall times only after matching tolerances and certificates.
 
-\sub{Statistical considerations}
-
-Reusing one evaluation panel across training seeds creates two sources of uncertainty. A paired change on unit $i$ under fit $s$ can reflect a difficult unit, a favorable fit or their interaction. Consider the diagnostic crossed-effects model
-
-\mathline{D_{si}=\mu+A_s+B_i+E_{si},\qquad \operatorname{Var}(\bar D)=\frac{\sigma_A^2}{S}+\frac{\sigma_B^2}{N}+\frac{\sigma_E^2}{SN}.}
-
-The variance expression follows when the three centered effects are mutually independent and independent across their own indices. Each fit effect enters the grand mean with weight $1/S$, each unit effect with weight $1/N$ and each residual with weight $1/(SN)$. New fits reduce the first component while leaving the second unchanged.
-
-This model applies directly to additive differences. For nonlinear metrics, rebuild each metric after resampling the units and use identical unit draws across fits. Report the distribution across fits separately. With only a few seeds, fitting all variance components can itself be unstable. A leave-one-fit-out comparison measures leverage without assuming normal seed effects.
-
 \sub{Reproduction}
 
 Use {\small\texttt{python scripts/\allowbreak{}verify\_v13.py}} to check the published evidence. Preserve training splits for prognostics, scene membership for localization and matched case/tolerance pairs for solver comparisons. Keep calibration data separate from the scenes on which coverage is scored.
 
-\chaptertitle{05\quad SOURCES}{Evidence and references}
 
-\sub{pht-abc-physics-informed-extensions}
 
-{\small\sffamily\color{Muted}The repository links below identify the evidence revision. The additional calculations on pages 2 and 3 use the stated inputs and assumptions.\par}
+\section{Study records and references}
+
+\subsection{Source files at the evidence revision}
 
 \begingroup\small\raggedright
+
+
 
 \entry{R1}{\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/blob/5d34947ad9445d8bd5bead581c9401d22d0c03af/README.md}{Project documentation}}
 
@@ -172,13 +361,27 @@ Use {\small\texttt{python scripts/\allowbreak{}verify\_v13.py}} to check the pub
 
 \entry{R5}{\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/blob/5d34947ad9445d8bd5bead581c9401d22d0c03af/selected_results/v13/summary.json}{selected\_\allowbreak{}results/\allowbreak{}v13/\allowbreak{}summary.json}}
 
+
+
+\entry{E1}{\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions/blob/5d34947ad9445d8bd5bead581c9401d22d0c03af/selected_results/v13/vision/nms.csv}{selected\_\allowbreak{}results/\allowbreak{}v13/\allowbreak{}vision/\allowbreak{}nms.csv}}
+
+\entry{A1}{Jinwoo Bae. \emph{PHT and ABC, versions 1 through 13}. Author archive. Page references identify the material adapted in the experimental account.}
+
 \endgroup
 
-\sub{Methods and data}
+\subsection{Methods and data}
+
+
 
 PHT [M1] motivates the prognostics reference. Soft-NMS [M2] provides context for how box suppression changes selected detections. BDD100K [M3] supplies driving imagery. The simulation and solver results use separate populations.
 
+
+
+\textsf{\color{Teal}[S1]} A forecast of remaining life and a downstream inspection decision need separate loss functions.
+
 \begingroup\small\raggedright
+
+
 
 \entry{M1}{\href{https://doi.org/10.1016/j.ress.2022.108717}{J. Bae and Z. Xi (2022). Learning of physical health timestep using the LSTM network for remaining useful life estimation. Reliability Engineering and System Safety. 10.1016/j.ress.2022.108717}}
 
@@ -188,9 +391,15 @@ PHT [M1] motivates the prognostics reference. Soft-NMS [M2] provides context for
 
 \entry{M4}{\href{https://doi.org/10.1214/aos/1176344552}{B. Efron (1979). Bootstrap Methods: Another Look at the Jackknife. Annals of Statistics. 10.1214/aos/1176344552}}
 
+
+
+\entry{S1}{\href{https://doi.org/10.1198/016214506000001437}{Tilmann Gneiting and Adrian E. Raftery (2007). Strictly proper scoring rules, prediction, and estimation. Journal of the American Statistical Association 102, 359-378.}}
+
 \endgroup
 
-\vfill\textcolor{Teal}{\rule{\linewidth}{.5pt}}
+\medskip\textcolor{Teal}{\rule{\linewidth}{.5pt}}
+
+
 
 {\small\sffamily\href{https://github.com/ReviveCoding/pht-abc-physics-informed-extensions}{ReviveCoding / pht-abc-physics-informed-extensions}\par}
 
