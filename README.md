@@ -15,7 +15,7 @@ The current checkpoint is **v0.13.0-private**.
 
 | Experiment | Result |
 |---|---|
-| Synthetic PHT, 30 confirmation seeds | The veto reduced harmful switches from 1,696 to 1,344 across 38,400 cases. Macro RMSE changed from 3.414 to 3.426. |
+| Synthetic PHT, 30 confirmation seeds | The veto reduced harmful switches from 1,696 to 1,344 across 38,400 cases, preventing a net 352 harmful switches (20.75%). Macro RMSE changed from 3.414 to 3.426. |
 | C-MAPSS, four subsets and 30 training seeds | Mean RMSE was 25.212 with the historical development axis, 24.444 after correction, 23.179 for HGB, and 23.153 for guarded routing. The paired guarded-minus-HGB interval spans zero. |
 | Synthetic ABC joint shift | Point selection fitted on the separate shifts reduced NMS loss from 0.04339 to 0.02631. A separately calibrated region covered 91.25% of 2,400 fresh joint-shift scenes at an area ratio of 2.417. |
 | Historical BDD100K, 2,498 images | Seven-class AP was 0.152641 for the detector, 0.149248 for full ABC, and 0.153368 for development-selected class fractions. On matched objects, the buffered region covered 90.98% of eligible images at an area ratio of 3.282. |
