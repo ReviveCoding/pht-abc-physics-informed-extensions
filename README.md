@@ -1,8 +1,10 @@
 # PHT-ABC Physics-Informed Extensions
 
-Reliability-first research code for remaining-useful-life prognostics, object-localization correction, calibrated uncertainty, certified PDE routing, and value-aware measurement decisions.
+When should a model leave a prediction alone? This study tests corrections to remaining useful life estimates, object localization and numerical solutions, including when to measure again or veto an update.
 
-The current checkpoint is **v0.13.0-private**.
+In 38,400 synthetic prognostics cases, the veto reduced harmful switches from 1,696 to 1,344 (20.75%) while macro RMSE rose from 3.414 to 3.426. [Results and limitations](docs/v13/CLAIM_MATRIX.md)
+
+This public repository preserves the original checkpoint identifier `v0.13.0-private`.
 
 ## Research areas
 
